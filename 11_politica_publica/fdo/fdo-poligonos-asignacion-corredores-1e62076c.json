@@ -1,0 +1,87 @@
+{
+  "tipo": "poligonos",
+  "nombre": "asignacion_corredores",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e05_seleccion.py",
+      "sha256": "3f9287fa87cf8f8d6ddfe023d0e0c479ddd6064a873b6eabd6c6d039b23683b2"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-resultado-asociacion-p-trees-robos-e9619771",
+      "fdo-codigo-e05-seleccion-py-30aaaa84"
+    ]
+  },
+  "simple": "El programa ficticio elige 30 corredores (29.7 km) donde hay más robos registrados, menos árboles y peores banquetas; entran en 3 oleadas. 199 corredores sirven de comparación.",
+  "experto": "Puntaje = z(robos/mes) - z(p_trees) - z(banqueta completa); top 30, oleadas de 10 en meses {1: 0, 2: 6, 3: 12}; controles a > 500 m. Balance: [{'index': 'controles', 'n': 199, 'robos_reales_mes': 0.851, 'p_trees': 0.042, 'banqueta': 0.72, 'marginalidad': 2.661, 'largo_m': 990.522}, {'index': 'excluidos', 'n': 17, 'robos_reales_mes': 1.167, 'p_trees': 0.035, 'banqueta': 0.733, 'marginalidad': 2.379, 'largo_m': 933.676}, {'index': 'tratados', 'n': 30, 'robos_reales_mes': 2.343, 'p_trees': 0.032, 'banqueta': 0.394, 'marginalidad': 3.018, 'largo_m': 990.592}]",
+  "indicador": {
+    "tratados": 30,
+    "controles": 199,
+    "excluidos_contagio": 17,
+    "km_tratados": 29.717770828088067
+  },
+  "implicacion": "Los tratados son distintos de los controles por diseño (selección por necesidad): una comparación ingenua estará sesgada. Justificación preregistrada: Razón de política: el programa se dirige a donde el problema es mayor (más robos, menos verde, peores banquetas). Razón estadística: con más robos de base el cambio porcentual se mide con más precisión. Costo metodológico: los elegidos no se parecen al resto (sesgo de selección) y, como se eligen en un momento de muchos robos, tienden a bajar solos (regresión a la media). Por eso se evalúa con diferencias en diferencias contra corredores de comparación, con base de 12 meses, prueba de tendencias previas y una asignación aleatoria de referencia.",
+  "limites": "La asignación es SINTÉTICA sobre corredores reales; ninguna calle real recibió el programa. El puntaje usa datos reales de registro.",
+  "padres": [
+    "fdo-poligonos-corredores-candidatos-65b234b5",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-resultado-asociacion-p-trees-robos-e9619771",
+    "fdo-codigo-e05-seleccion-py-30aaaa84"
+  ],
+  "padres_json": [
+    "fdo-poligonos-corredores-candidatos-65b234b5.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-resultado-asociacion-p-trees-robos-e9619771.json",
+    "fdo-codigo-e05-seleccion-py-30aaaa84.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "politica/asignacion_necesidad.csv",
+      "sha256": "4d4dbe23d6ba31e2bb9f59eb3d92a18cb126ef7b7486371f1886054776cf6216",
+      "bytes": 59006
+    },
+    {
+      "ruta": "politica/asignacion_aleatoria.csv",
+      "sha256": "49fc24e5ce2e61fbd032eae5546233dd17fcfd6802128ac6715a6c8b498a03f8",
+      "bytes": 22066
+    },
+    {
+      "ruta": "politica/balance_necesidad.csv",
+      "sha256": "f5e82b0b71c67ad545ec2cf7a28b57f040722bda64760326d8107ea91650b8d3",
+      "bytes": 192
+    },
+    {
+      "ruta": "politica/qa_seleccion.json",
+      "sha256": "1f27a62fab272c211c83783cecbf7a2486f0b469c1f65fbaaa51caaf2e84659f",
+      "bytes": 821
+    }
+  ],
+  "parametros": {
+    "tratados": 30,
+    "oleadas": {
+      "1": 0,
+      "2": 6,
+      "3": 12
+    }
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:25-06:00",
+  "fdo_id": "fdo-poligonos-asignacion-corredores-1e62076c",
+  "id": "cartovisor:PS:r03:poligonos:asignacion-corredores",
+  "pid": "urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d",
+  "huella": "1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d"
+}

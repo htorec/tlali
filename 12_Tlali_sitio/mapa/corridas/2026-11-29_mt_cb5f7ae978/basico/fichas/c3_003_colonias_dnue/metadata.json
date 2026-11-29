@@ -1,0 +1,116 @@
+{
+  "id": "c3_003_colonias_dnue",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c3_003_colonias_dnue",
+  "version": "1.0.0",
+  "clave_inventario": "C3-003",
+  "fila_excel": 43,
+  "titulo_inventario": "Número de unidades económicas por colonia",
+  "titulo_portal": "Número de unidades económicas por colonia",
+  "tema": "3. Desarrollo urbano (Instituto de Planeación / SEDUVI)",
+  "subtema": "Actividad económica y centralidades",
+  "descripcion_oficial": "Número de unidades económicas por colonia  a partir del DENUE  en la Ciudad de México",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/dnue-colonias",
+  "productor": "DENUE, INEGI",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:23.724034+00:00",
+      "2026-11-19T00:27:24.274155+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:42:31.041575",
+    "metadata_modified": "2026-09-01T23:03:42.510803",
+    "version_declarada": "2020",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C3-003",
+    "modo": "archivo",
+    "ruta": "extraidos/C3-003/60e8fdf4-7803-4262-8968-49fd951b3f3f/dnue_colonia/colonias_dnue.shp",
+    "recurso": "60e8fdf4-7803-4262-8968-49fd951b3f3f",
+    "id": "c3_003_colonias_dnue"
+  },
+  "entrada_sha256": "f8b0a5e2d6117f98ad0bce101b08661b5fa5072f8e893950ea2b31f493a7b4cd",
+  "recursos_originales": [
+    {
+      "clave": "C3-003",
+      "fila_excel": 43,
+      "tema": "3. Desarrollo urbano (Instituto de Planeación / SEDUVI)",
+      "titulo_conjunto": "Número de unidades económicas por colonia",
+      "id_conjunto": "0e8a47ce-9309-4881-9027-89472b27d69a",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/dnue-colonias",
+      "id_recurso": "58213fce-a420-447a-b2aa-c6362a0449ec",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 3730,
+      "url": "https://datos.cdmx.gob.mx/dataset/0e8a47ce-9309-4881-9027-89472b27d69a/resource/58213fce-a420-447a-b2aa-c6362a0449ec/download/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "ruta": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "estado": "descargado",
+      "bytes": 3730,
+      "tamano_coincide_ficha": true,
+      "sha256": "1dd70a57f1522cca39b7194158250f17ae08ab7dfd7288182aaae442397a1236",
+      "md5": "9e6dec6db5aa4746bfeaa260d5ed2d4c",
+      "fecha_recepcion_utc": "2026-11-19T00:27:23.724034+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "436c61766520537562736973"
+    },
+    {
+      "clave": "C3-003",
+      "fila_excel": 43,
+      "tema": "3. Desarrollo urbano (Instituto de Planeación / SEDUVI)",
+      "titulo_conjunto": "Número de unidades económicas por colonia",
+      "id_conjunto": "0e8a47ce-9309-4881-9027-89472b27d69a",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/dnue-colonias",
+      "id_recurso": "60e8fdf4-7803-4262-8968-49fd951b3f3f",
+      "nombre_recurso": "DENUE por colonias",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1610937,
+      "url": "https://datos.cdmx.gob.mx/dataset/0e8a47ce-9309-4881-9027-89472b27d69a/resource/60e8fdf4-7803-4262-8968-49fd951b3f3f/download/60e8fdf4-7803-4262-8968-49fd951b3f3f.zip",
+      "ruta": "entradas/C3-003/60e8fdf4-7803-4262-8968-49fd951b3f3f.zip",
+      "estado": "descargado",
+      "bytes": 1610937,
+      "tamano_coincide_ficha": true,
+      "sha256": "615c179239ca2c86f9c721a1118a674f2a44b2fb5ee25c11fadb1525e607f298",
+      "md5": "454bd68b2b45b71514ae67a87a4cd645",
+      "fecha_recepcion_utc": "2026-11-19T00:27:24.274155+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000001974"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "FID_1": "fid_1",
+    "nombre": "nombre",
+    "entidad": "entidad",
+    "cve_alc": "cve_alc",
+    "alcaldia": "alcaldia",
+    "cve_col": "cve_col",
+    "ue": "ue",
+    "ind": "ind",
+    "com": "com",
+    "serv": "serv",
+    "sup_ha": "sup_ha"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "1804 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente.",
+    "4 registros conservados en revision, fuera de la capa dibujable. No se inventó ubicación.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

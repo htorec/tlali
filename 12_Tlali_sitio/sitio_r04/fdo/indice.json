@@ -1,0 +1,18 @@
+{
+ "vigentes": [
+  "fdo-tl4-medio-podcast-mapas-confiables-c7c03c77.json",
+  "fdo-tl4-medio-video-presentacion-a8b21f32.json",
+  "fdo-tl4-reporte-hallazgos-articulos-974d22eb.json",
+  "fdo-tl4-reporte-sitio-tlali-r04-0e0a4788.json",
+  "fdo-tl4-resultado-puntos-ilustrativos-robos-simulados-63d037f5.json"
+ ],
+ "padres_en_sitio_r03": [
+  "fdo-tl-reporte-hallazgos-3ba25929.json"
+ ],
+ "obsoletos": [
+  "fdo-tl4-medio-podcast-mapas-confiables-67fa234b.json",
+  "fdo-tl4-medio-video-presentacion-6d045c14.json",
+  "fdo-tl4-reporte-sitio-tlali-r04-daede97d.json"
+ ],
+ "nota": "Los FDO obsoletos describen armados anteriores; se conservan para la trazabilidad."
+}

@@ -1,0 +1,46 @@
+{
+  "tipo": "fuente",
+  "nombre": "metrobus",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "repo-comun/05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/C4_procesados.zip -> c4_014_metrobus_estaciones.gpkg",
+        "sha256": "d3c24e21de51315bbce0b468141c4a5bb871c15cadc23fb69ae206c3f30fa407",
+        "bytes": 172032
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e01_extraer.py",
+      "sha256": "ffdb6b1a1db212c0430a91e7011a4228e72790d13c2fe9ed2d49b463c98d0f92"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": []
+  },
+  "simple": "Insumo real registrado: C4-014 Estaciones de Metrobús.",
+  "experto": "1 archivo(s) con SHA-256; origen repo-comun/05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/C4_procesados.zip; creador Metrobús / portal Datos Abiertos CDMX.",
+  "indicador": null,
+  "implicacion": "Cualquier resultado que use este insumo puede rastrearse hasta estos bytes.",
+  "limites": "La huella prueba identidad de bytes, no exactitud, vigencia ni completitud del registro.",
+  "padres": [],
+  "salidas": [],
+  "parametros": {
+    "clave": "metrobus"
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "Libre uso MX",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:24:37-06:00",
+  "fdo_id": "fdo-fuente-metrobus-19efffbf",
+  "id": "cartovisor:PS:r01:fuente:metrobus",
+  "pid": "urn:x-cartovisor:fdo:sha256:19efffbf399e4232043ce8d3764db470330d8c41d4ebb94e5e642c61d44a209e",
+  "huella": "19efffbf399e4232043ce8d3764db470330d8c41d4ebb94e5e642c61d44a209e"
+}

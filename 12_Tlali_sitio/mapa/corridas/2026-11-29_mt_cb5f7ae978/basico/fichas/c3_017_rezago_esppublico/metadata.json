@@ -1,0 +1,110 @@
+{
+  "id": "c3_017_rezago_esppublico",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c3_017_rezago_esppublico",
+  "version": "1.0.0",
+  "clave_inventario": "C3-017",
+  "fila_excel": 57,
+  "titulo_inventario": "Rezago de espacio público por colonia",
+  "titulo_portal": "Rezago de espacio público por colonia",
+  "tema": "3. Desarrollo urbano (Instituto de Planeación / SEDUVI)",
+  "subtema": "Espacio público",
+  "descripcion_oficial": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; Integración espacial local; Total de delitos por habitantes; Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/rezago-de-espacio-publico-por-colonia",
+  "productor": "INEGI; Gobierno de la Ciudad de México; CentroGeo; e Instituto Mexicano del transporte",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:24.210527+00:00",
+      "2026-11-19T00:27:25.008717+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:42:04.527377",
+    "metadata_modified": "2026-09-01T23:01:19.034332",
+    "version_declarada": "(2010, 2015, 2019); (2020); (2020)",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C3-017",
+    "modo": "archivo",
+    "ruta": "extraidos/C3-017/1d320f6f-8c60-4076-8aa2-c0db8429a90e/Ana╠ülisis multicriterio Rezago de espacio pu╠üblico/rezago_esppublico.shp",
+    "recurso": "1d320f6f-8c60-4076-8aa2-c0db8429a90e",
+    "id": "c3_017_rezago_esppublico"
+  },
+  "entrada_sha256": "011f31d445e305ff0d61b1e75f7ca7ad501a65f26a8cb65ea3c7ab7251930991",
+  "recursos_originales": [
+    {
+      "clave": "C3-017",
+      "fila_excel": 57,
+      "tema": "3. Desarrollo urbano (Instituto de Planeación / SEDUVI)",
+      "titulo_conjunto": "Rezago de espacio público por colonia",
+      "id_conjunto": "d350f365-9bda-4b36-a722-dd157ccfb6cf",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/rezago-de-espacio-publico-por-colonia",
+      "id_recurso": "1171da95-2c39-46ba-af99-c94c11660ed1",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 5283,
+      "url": "https://datos.cdmx.gob.mx/dataset/d350f365-9bda-4b36-a722-dd157ccfb6cf/resource/1171da95-2c39-46ba-af99-c94c11660ed1/download/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+      "ruta": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+      "estado": "descargado",
+      "bytes": 5283,
+      "tamano_coincide_ficha": true,
+      "sha256": "a8e571ec218e20058a3f8058733e211cb762c04c31027676dbb7dd88dd37e7a8",
+      "md5": "31c0defba588e3a0c3118ddb5b191ad1",
+      "fecha_recepcion_utc": "2026-11-19T00:27:24.210527+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "43617465676f72ed612c4e6f"
+    },
+    {
+      "clave": "C3-017",
+      "fila_excel": 57,
+      "tema": "3. Desarrollo urbano (Instituto de Planeación / SEDUVI)",
+      "titulo_conjunto": "Rezago de espacio público por colonia",
+      "id_conjunto": "d350f365-9bda-4b36-a722-dd157ccfb6cf",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/rezago-de-espacio-publico-por-colonia",
+      "id_recurso": "1d320f6f-8c60-4076-8aa2-c0db8429a90e",
+      "nombre_recurso": "Análisis multicriterio Rezago de espacio público",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1647524,
+      "url": "https://datos.cdmx.gob.mx/dataset/d350f365-9bda-4b36-a722-dd157ccfb6cf/resource/1d320f6f-8c60-4076-8aa2-c0db8429a90e/download/1d320f6f-8c60-4076-8aa2-c0db8429a90e.zip",
+      "ruta": "entradas/C3-017/1d320f6f-8c60-4076-8aa2-c0db8429a90e.zip",
+      "estado": "descargado",
+      "bytes": 1647524,
+      "tamano_coincide_ficha": true,
+      "sha256": "d626e2cc7e9ac662cec5a93c8cd1c9e5299c1daebb8c8699c87d62e36993b0a6",
+      "md5": "245bbffb09f598cce38a6b092a3208f1",
+      "fecha_recepcion_utc": "2026-11-19T00:27:25.008717+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000008566"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "FID_1": "fid_1",
+    "nom_mun": "nom_mun",
+    "municipio": "municipio",
+    "nombre": "nombre",
+    "entidad": "entidad",
+    "sumaval": "sumaval"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

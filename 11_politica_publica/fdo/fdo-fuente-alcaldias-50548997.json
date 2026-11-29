@@ -1,0 +1,46 @@
+{
+  "tipo": "fuente",
+  "nombre": "alcaldias",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "Cartovisor_Reproducible_I38_r01.zip::contexto/ -> INEGI_AGEM09_diciembre2025.geojson",
+        "sha256": "44de7357f6ac7eea5f1d351aaaaf20c726f7c0096e14f8f7b9ced24e417b915c",
+        "bytes": 485219
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e01_extraer.py",
+      "sha256": "ffdb6b1a1db212c0430a91e7011a4228e72790d13c2fe9ed2d49b463c98d0f92"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": []
+  },
+  "simple": "Insumo real registrado: Áreas geoestadísticas municipales CDMX, INEGI diciembre 2025.",
+  "experto": "1 archivo(s) con SHA-256; origen Cartovisor_Reproducible_I38_r01.zip::contexto/; creador INEGI.",
+  "indicador": null,
+  "implicacion": "Cualquier resultado que use este insumo puede rastrearse hasta estos bytes.",
+  "limites": "La huella prueba identidad de bytes, no exactitud, vigencia ni completitud del registro.",
+  "padres": [],
+  "salidas": [],
+  "parametros": {
+    "clave": "alcaldias"
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "Términos de libre uso de la información del INEGI",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:24:36-06:00",
+  "fdo_id": "fdo-fuente-alcaldias-50548997",
+  "id": "cartovisor:PS:r01:fuente:alcaldias",
+  "pid": "urn:x-cartovisor:fdo:sha256:50548997431d5a00ac7c943958e02bebab536429d84e9127c24eb4aa48a9a01a",
+  "huella": "50548997431d5a00ac7c943958e02bebab536429d84e9127c24eb4aa48a9a01a"
+}

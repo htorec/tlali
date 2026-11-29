@@ -1,0 +1,109 @@
+{
+  "campos": [
+    {
+      "campo_origen": "alc",
+      "campo_entrega": "alc",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "loc",
+      "campo_entrega": "loc",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "amb_loc",
+      "campo_entrega": "amb_loc",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "ageb",
+      "campo_entrega": "ageb",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_pc",
+      "campo_entrega": "vph_pc",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 16,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_cel",
+      "campo_entrega": "vph_cel",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 13,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_ntr",
+      "campo_entrega": "vph_ntr",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 15,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_pc",
+      "campo_entrega": "p_vph_pc",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 35,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_cl",
+      "campo_entrega": "p_vph_cl",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 32,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_n",
+      "campo_entrega": "p_vph_n",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 34,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    }
+  ],
+  "declaraciones_documentales": [],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

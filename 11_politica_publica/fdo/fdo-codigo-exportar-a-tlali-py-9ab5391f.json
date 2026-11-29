@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "exportar_a_tlali.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/tlali_fuente/exportar_a_tlali.py»: exportar_a_tlali.py · genera data_politica_s.js para el sitio Tlali A PARTIR DEL PAQUETE DE CONSUMO.",
+  "experto": "127 líneas; SHA-256 33a99363929f3e9509868a4ec890cd5fc41311e4ebd1661e3037d1dd40134a78; copia en codigo_usado/codigo/tlali_fuente/exportar_a_tlali.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/tlali_fuente/exportar_a_tlali.py",
+      "sha256": "33a99363929f3e9509868a4ec890cd5fc41311e4ebd1661e3037d1dd40134a78",
+      "bytes": 7070
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/tlali_fuente/exportar_a_tlali.py",
+    "lineas": 127
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-exportar-a-tlali-py-9ab5391f",
+  "id": "cartovisor:PS:r03:codigo:exportar-a-tlali-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:9ab5391faa14415f301aad620bb70c4f6b0636a65fe57e84367ef6857ab9ea5b",
+  "huella": "9ab5391faa14415f301aad620bb70c4f6b0636a65fe57e84367ef6857ab9ea5b"
+}

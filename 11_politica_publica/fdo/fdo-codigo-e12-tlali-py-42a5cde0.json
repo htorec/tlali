@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "e12_tlali.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/e12_tlali.py»: e12_tlali.py · datos de la Política S para el sitio Tlali_r03 (PS_r03).",
+  "experto": "41 líneas; SHA-256 daa62a6fb0901c4b629db3dbbb9c457ecf63df3a027c2ab2454fac5b32184e99; copia en codigo_usado/codigo/pipeline/e12_tlali.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/e12_tlali.py",
+      "sha256": "daa62a6fb0901c4b629db3dbbb9c457ecf63df3a027c2ab2454fac5b32184e99",
+      "bytes": 2986
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/e12_tlali.py",
+    "lineas": 41
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-e12-tlali-py-42a5cde0",
+  "id": "cartovisor:PS:r03:codigo:e12-tlali-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:42a5cde060cde446cc2f60575026cd0c5af4108cde66f45649a183369d32985e",
+  "huella": "42a5cde060cde446cc2f60575026cd0c5af4108cde66f45649a183369d32985e"
+}

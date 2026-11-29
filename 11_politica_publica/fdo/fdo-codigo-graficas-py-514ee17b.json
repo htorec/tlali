@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "graficas.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/graficas.py»: graficas.py · gráficas SVG autocontenidas (sin dependencias) para fichas y anexo · PS_r02.",
+  "experto": "149 líneas; SHA-256 a49ba062b090a0bb3845f73439b9dff363ee0ef815cee74296839d665f63cb6c; copia en codigo_usado/codigo/pipeline/graficas.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/graficas.py",
+      "sha256": "a49ba062b090a0bb3845f73439b9dff363ee0ef815cee74296839d665f63cb6c",
+      "bytes": 9808
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/graficas.py",
+    "lineas": 149
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-graficas-py-514ee17b",
+  "id": "cartovisor:PS:r03:codigo:graficas-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:514ee17b027233b9fa431c9ba2e79a5357988a799bfd8503c585fdec3585e691",
+  "huella": "514ee17b027233b9fa431c9ba2e79a5357988a799bfd8503c585fdec3585e691"
+}

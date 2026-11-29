@@ -1,0 +1,61 @@
+{
+  "tipo": "fuente",
+  "nombre": "ndvi_dir",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I37/12_Recepcion_y_Consumo_Optico_I37_r06/Cartovisor_Consumo_Optico_I37_r06.zip::capas/I37_r06_2022_ndvi_60.tif",
+        "sha256": "f0e2a7e0314ef9e9177aef1d97227c6722cf8fdd7076d81ed1be70357ad6704b",
+        "bytes": 109803
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I37/12_Recepcion_y_Consumo_Optico_I37_r06/Cartovisor_Consumo_Optico_I37_r06.zip::capas/I37_r06_2022_valid_equiv_days_60.tif",
+        "sha256": "20314be43506a19cd41caed2a0d6c467ca06f43244e089bdef1b80a67a91ebbc",
+        "bytes": 74066
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I37/12_Recepcion_y_Consumo_Optico_I37_r06/Cartovisor_Consumo_Optico_I37_r06.zip::capas/I37_r06_2023_ndvi_60.tif",
+        "sha256": "ed53a7d5117be3be679f953572eba24818965b3f466a9015ccbc555dfa4b9adf",
+        "bytes": 109755
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I37/12_Recepcion_y_Consumo_Optico_I37_r06/Cartovisor_Consumo_Optico_I37_r06.zip::capas/I37_r06_2023_valid_equiv_days_60.tif",
+        "sha256": "5dc0c6f5d7c62315272bc00ad8ffb9c866807da3981fc6c5e28db6e35c4f88ab",
+        "bytes": 73525
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e01_extraer.py",
+      "sha256": "ffdb6b1a1db212c0430a91e7011a4228e72790d13c2fe9ed2d49b463c98d0f92"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": []
+  },
+  "simple": "Insumo real registrado: NDVI Sentinel-2 SR + Cloud Score+ marzo-mayo 2022/2023 (I37 r06).",
+  "experto": "4 archivo(s) con SHA-256; origen Cartovisor_Intercambio_GEE/03_Iteraciones/I37/12_Recepcion_y_Consumo_Optico_I37_r06/Cartovisor_Consumo_Optico_I37_r06.zip::capas/; creador Copernicus Sentinel-2; procesado por el equipo (I37 r06).",
+  "indicador": null,
+  "implicacion": "Cualquier resultado que use este insumo puede rastrearse hasta estos bytes.",
+  "limites": "La huella prueba identidad de bytes, no exactitud, vigencia ni completitud del registro.",
+  "padres": [],
+  "salidas": [],
+  "parametros": {
+    "clave": "ndvi_dir"
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "Copernicus (libre y abierto)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:24:36-06:00",
+  "fdo_id": "fdo-fuente-ndvi-dir-a432f3e2",
+  "id": "cartovisor:PS:r01:fuente:ndvi-dir",
+  "pid": "urn:x-cartovisor:fdo:sha256:a432f3e27221dfeb745dc38475bf1967e05bb2c97d6d19c56d3501bc1626687c",
+  "huella": "a432f3e27221dfeb745dc38475bf1967e05bb2c97d6d19c56d3501bc1626687c"
+}

@@ -1,0 +1,96 @@
+{
+  "tipo": "prueba",
+  "nombre": "bateria_calibracion_did",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e08_bateria.py",
+      "sha256": "fd50a004ac5089f80486c569b7d8b7fd80adc049fa8cd14c7e5a215a9aca5eb5"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-generador-sintetico-52757b5f",
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-codigo-e08-bateria-py-81c7af73",
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-codigo-e06-simular-py-31d5e50e"
+    ]
+  },
+  "simple": "Calibración del método: en 200 repeticiones con efecto conocido, el estimador acierta en promedio (sesgo +0.3 puntos) y su intervalo de 90% contiene el valor correcto 96% de las veces en el escenario principal.",
+  "experto": "[{\"asignacion\":\"necesidad\",\"escenario\":\"nulo\",\"n\":200,\"verdad_media_pct\":0.0,\"did_medio_pct\":0.4511031683,\"sesgo_pp\":0.4511031683,\"rmse_pp\":5.263194277,\"cobertura_ic90\":0.9,\"tasa_rechazo_h0\":0.1,\"falsas_alarmas_pretendencia\":0.16,\"sesgo_ingenuo_tvsc_pp\":132.6797367796,\"sesgo_ingenuo_antes_despues_pp\":-11.0019160514,\"sesgo_twfe_pp\":-7.5781783714,\"rd2_tasa_activacion\":0.35,\"deteccion_desplazamiento_seg3\":0.065,\"anillos_sesgo_pp\":0.2674489954,\"anillos_verdad_media_pct\":0.0,\"anillos_post_media_pct\":2.7511380686,\"I1_sesgo_pp\":0.0627019942,\"I1_cobertura\":0.88,\"I1_tasa_deteccion\":0.06},{\"asignacion\":\"necesidad\",\"escenario\":\"beneficio\",\"n\":200,\"verdad_media_pct\":-24.724478581,\"did_medio_pct\":-24.3780971785,\"sesgo_pp\":0.3463814025,\"rmse_pp\":3.9748653447,\"cobertura_ic90\":0.95,\"tasa_rechazo_h0\":0.995,\"falsas_alarmas_pretendencia\":0.16,\"sesgo_ingenuo_tvsc_pp\":104.6128670054,\"sesgo_ingenuo_antes_despues_pp\":-8.2026861486,\"sesgo_twfe_pp\":-4.1108539177,\"rd2_tasa_activacion\":0.35,\"deteccion_desplazamiento_seg3\":0.065,\"anillos_sesgo_pp\":null,\"anillos_verdad_media_pct\":null,\"anillos_post_media_pct\":null,\"I1_sesgo_pp\":0.0701822738,\"I1_cobertura\":0.995,\"I1_tasa_deteccion\":1.0},{\"asignacion\":\"necesidad\",\"escenario\":\"adverso\",\"n\":200,\"verdad_media_pct\":9.9447570219,\"did_medio_pct\":10.4327775368,\"sesgo_pp\":0.4880205149,\"rmse_pp\":5.7740150564,\"cobertura_ic90\":0.9,\"tasa_rechazo_h0\":0.545,\"falsas_alarmas_pretendencia\":0.16,\"sesgo_ingenuo_tvsc_pp\":143.9624221503,\"sesgo_ingenuo_antes_despues_pp\":-12.1316607516,\"sesgo_twfe_pp\":-9.240753667,\"rd2_tasa_activacion\":0.35,\"deteccion_desplazamiento_seg3\":0.065,\"anillos_sesgo_pp\":null,\"anillos_verdad_media_pct\":null,\"anillos_post_media_pct\":null,\"I1_sesgo_pp\":0.0602085677,\"I1_cobertura\":0.92,\"I1_tasa_deteccion\":0.0},{\"asignacion\":\"necesidad\",\"escenario\":\"interferencia\",\"n\":200,\"verdad_media_pct\":-24.788155229,\"did_medio_pct\":-24.442636747,\"sesgo_pp\":0.345518482,\"rmse_pp\":3.9636574003,\"cobertura_ic90\":0.955,\"tasa_rechazo_h0\":1.0,\"falsas_alarmas_pretendencia\":0.16,\"sesgo_ingenuo_tvsc_pp\":104.5424230284,\"sesgo_ingenuo_antes_despues_pp\":-8.1937670529,\"sesgo_twfe_pp\":-4.1024156325,\"rd2_tasa_activacion\":0.985,\"deteccion_desplazamiento_seg3\":0.62,\"anillos_sesgo_pp\":0.2664155322,\"anillos_verdad_media_pct\":9.3580579451,\"anillos_post_media_pct\":4.099037004,\"I1_sesgo_pp\":0.0701822738,\"I1_cobertura\":0.995,\"I1_tasa_deteccion\":1.0},{\"asignacion\":\"aleatoria\",\"escenario\":\"beneficio\",\"n\":200,\"verdad_media_pct\":-22.4542516785,\"did_medio_pct\":-22.7577804612,\"sesgo_pp\":-0.3035287827,\"rmse_pp\":4.8742273498,\"cobertura_ic90\":0.95,\"tasa_rechazo_h0\":0.975,\"falsas_alarmas_pretendencia\":0.155,\"sesgo_ingenuo_tvsc_pp\":8.5685769235,\"sesgo_ingenuo_antes_despues_pp\":-8.7558338318,\"sesgo_twfe_pp\":-1.8862026285,\"rd2_tasa_activacion\":0.375,\"deteccion_desplazamiento_seg3\":0.045,\"anillos_sesgo_pp\":null,\"anillos_verdad_media_pct\":null,\"anillos_post_media_pct\":null,\"I1_sesgo_pp\":null,\"I1_cobertura\":null,\"I1_tasa_deteccion\":null},{\"asignacion\":\"aleatoria\",\"escenario\":\"interferencia\",\"n\":200,\"verdad_media_pct\":-22.4806723658,\"did_medio_pct\":-22.7703060664,\"sesgo_pp\":-0.2896337006,\"rmse_pp\":4.8840410583,\"cobertura_ic90\":0.945,\"tasa_rechazo_h0\":0.97,\"falsas_alarmas_pretendencia\":0.155,\"sesgo_ingenuo_tvsc_pp\":8.5756398049,\"sesgo_ingenuo_antes_despues_pp\":-8.7491722211,\"sesgo_twfe_pp\":-1.881013575,\"rd2_tasa_activacion\":0.9,\"deteccion_desplazamiento_seg3\":0.26,\"anillos_sesgo_pp\":0.2391843664,\"anillos_verdad_media_pct\":7.4821848931,\"anillos_post_media_pct\":4.5045262199,\"I1_sesgo_pp\":null,\"I1_cobertura\":null,\"I1_tasa_deteccion\":null}]",
+  "indicador": {
+    "evaluacion_criterios": {
+      "cobertura_en_rango": false,
+      "sesgo_relativo_max_ok": true
+    },
+    "cobertura_principal": 0.955,
+    "sesgo_principal_pp": 0.3455184820023088
+  },
+  "implicacion": "Respalda (o no) que las cifras de una sola evaluación pueden leerse con sus intervalos.",
+  "limites": "Calibración dentro del mundo simulado; no garantiza el desempeño con datos reales cuyo proceso generador sea distinto.",
+  "padres": [
+    "fdo-metodo-generador-sintetico-52757b5f",
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-codigo-e08-bateria-py-81c7af73",
+    "fdo-codigo-estimadores-py-0f10f239",
+    "fdo-codigo-e06-simular-py-31d5e50e"
+  ],
+  "padres_json": [
+    "fdo-metodo-generador-sintetico-52757b5f.json",
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-codigo-e08-bateria-py-81c7af73.json",
+    "fdo-codigo-estimadores-py-0f10f239.json",
+    "fdo-codigo-e06-simular-py-31d5e50e.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "bateria/bateria_resultados.csv",
+      "sha256": "df92b2351f1f9c005a20fac0ec0d3699621a279ce12ba058d06f49dad24f52a5",
+      "bytes": 350852
+    },
+    {
+      "ruta": "bateria/bateria_resumen.csv",
+      "sha256": "61611853b6ad9d26b67900658169bfc940de94605a9df2a1dbe524a5a7ec7c2c",
+      "bytes": 1735
+    },
+    {
+      "ruta": "bateria/bateria_resumen.json",
+      "sha256": "e186fe618705e812c5d5bdfcd6a6d96f178c64a700f30f95808c41f494950f9e",
+      "bytes": 4692
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": {
+    "criterios": {
+      "cobertura_ic90_aceptable": [
+        0.85,
+        0.95
+      ],
+      "sesgo_relativo_max": 0.15
+    },
+    "resultado": {
+      "cobertura_en_rango": false,
+      "sesgo_relativo_max_ok": true
+    },
+    "estado": "fallida"
+  },
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:46:31-06:00",
+  "fdo_id": "fdo-prueba-bateria-calibracion-did-4757608f",
+  "id": "cartovisor:PS:r03:prueba:bateria-calibracion-did",
+  "pid": "urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5",
+  "huella": "4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5"
+}

@@ -1,0 +1,86 @@
+{
+  "tipo": "resultado",
+  "nombre": "efecto_programa_final",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07_evaluar.py",
+      "sha256": "5d9220767f0337e05c237a499dbe935d9ac81b8362f37d869cdcd1a03a73795a"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Al final (mes +48), el programa redujo 26.3% los robos en los corredores (IC90 -31.3 a -21.2); robos evitados netos 598.",
+  "experto": "ATT=-26.25% verdad=-24.94% error=-1.32 pp; D1=1.21% (verdad 9.28%); D1 post=-2.4073185110278557; I1=12.009144311293745 (verdad 12.79198487821264); WDQ=0.05237275826711268; ingenuo tvsc=72.9%; TWFE=-32.185324068777845",
+  "indicador": {
+    "att_pct": -26.252490032764225,
+    "ic90": [
+      -31.258381643238035,
+      -21.246598422290415
+    ],
+    "verdad_att_pct": -24.93660185967878
+  },
+  "implicacion": "La reducción es clara y sostenida y no hay desplazamiento significativo después del ajuste: escalar el programa a nuevos corredores.",
+  "limites": "Datos simulados: efecto inventado por diseño para probar el sistema; no es evidencia sobre la CDMX real.",
+  "padres": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+    "fdo-resultado-panel-sintetico-observado-12d7711f",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-poligonos-asignacion-corredores-1e62076c",
+    "fdo-poligonos-corredores-candidatos-65b234b5",
+    "fdo-codigo-e07-evaluar-py-78872603",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31.json",
+    "fdo-resultado-panel-sintetico-observado-12d7711f.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-poligonos-asignacion-corredores-1e62076c.json",
+    "fdo-poligonos-corredores-candidatos-65b234b5.json",
+    "fdo-codigo-e07-evaluar-py-78872603.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "evaluacion/indicadores_por_corte.csv",
+      "sha256": "a7fca5fdbdee20bc196df827b1eca6d78968539244b15bc35c56fddb800dd23b",
+      "bytes": 47513
+    },
+    {
+      "ruta": "evaluacion/indicadores_por_corte.json",
+      "sha256": "d9028b6d24347e1c68c3dcc338646e20c90626c0d40f01c7a8f3c58f146c44f4",
+      "bytes": 146972
+    },
+    {
+      "ruta": "evaluacion/estudio_eventos.json",
+      "sha256": "8d0e236f836e932f0dced6221b45b50774345bbb448b38d5ca40501252b72c75",
+      "bytes": 87827
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:34-06:00",
+  "fdo_id": "fdo-resultado-efecto-programa-final-cc48bf16",
+  "id": "cartovisor:PS:r03:resultado:efecto-programa-final",
+  "pid": "urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4",
+  "huella": "cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4"
+}

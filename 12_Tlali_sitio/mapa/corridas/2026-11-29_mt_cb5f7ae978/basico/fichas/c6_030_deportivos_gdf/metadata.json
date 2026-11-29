@@ -1,0 +1,107 @@
+{
+  "id": "c6_030_deportivos_gdf",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c6_030_deportivos_gdf",
+  "version": "1.0.0",
+  "clave_inventario": "C6-030",
+  "fila_excel": 195,
+  "titulo_inventario": "Instalaciones deportivas",
+  "titulo_portal": "Instalaciones deportivas",
+  "tema": "6. Infraestructura, agua, equipamiento y obras",
+  "subtema": "Equipamiento urbano",
+  "descripcion_oficial": "Contiene 32 deportivos de las Alcaldías de Azcapotzalco, Álvaro Obregón, Coyoacán, Gustavo A. Madero, Iztacalco, Iztapalapa, Tlalpan y Xochimilco de la Ciudad de México, con nombre y domicilio.",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/instalaciones-deportivas",
+  "productor": "INEGI",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:31.188995+00:00",
+      "2026-11-19T00:27:31.678673+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:41:57.467750",
+    "metadata_modified": "2026-09-01T23:05:55.102484",
+    "version_declarada": "2010",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C6-030",
+    "modo": "archivo",
+    "ruta": "extraidos/C6-030/6be403b5-72bb-433e-a9e4-e142f926a970/deportivos_gdf.shp",
+    "recurso": "6be403b5-72bb-433e-a9e4-e142f926a970",
+    "id": "c6_030_deportivos_gdf"
+  },
+  "entrada_sha256": "7e0cc6efd675cd31ab83313444e3bb5b8ebd6cfbecafc65b9b793eb963255e3b",
+  "recursos_originales": [
+    {
+      "clave": "C6-030",
+      "fila_excel": 195,
+      "tema": "6. Infraestructura, agua, equipamiento y obras",
+      "titulo_conjunto": "Instalaciones deportivas",
+      "id_conjunto": "ba47a454-3035-4e0c-9b08-9d7e81b197e3",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/instalaciones-deportivas",
+      "id_recurso": "89aa3526-53e1-4f0d-8fb4-d39b350df560",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 2314,
+      "url": "https://datos.cdmx.gob.mx/dataset/ba47a454-3035-4e0c-9b08-9d7e81b197e3/resource/89aa3526-53e1-4f0d-8fb4-d39b350df560/download/89aa3526-53e1-4f0d-8fb4-d39b350df560.csv",
+      "ruta": "entradas/C6-030/89aa3526-53e1-4f0d-8fb4-d39b350df560.csv",
+      "estado": "descargado",
+      "bytes": 2314,
+      "tamano_coincide_ficha": true,
+      "sha256": "2cca894e147f0a83d634e61337e4e9d9f2ef84b8b39f0338f5a4e1df52b1554c",
+      "md5": "75ca434aa97bd60e2f5b408f41281d13",
+      "fecha_recepcion_utc": "2026-11-19T00:27:31.188995+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "43617465676f72ed612c4e6f"
+    },
+    {
+      "clave": "C6-030",
+      "fila_excel": 195,
+      "tema": "6. Infraestructura, agua, equipamiento y obras",
+      "titulo_conjunto": "Instalaciones deportivas",
+      "id_conjunto": "ba47a454-3035-4e0c-9b08-9d7e81b197e3",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/instalaciones-deportivas",
+      "id_recurso": "6be403b5-72bb-433e-a9e4-e142f926a970",
+      "nombre_recurso": "Instalaciones deportivas",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 7132,
+      "url": "https://datos.cdmx.gob.mx/dataset/ba47a454-3035-4e0c-9b08-9d7e81b197e3/resource/6be403b5-72bb-433e-a9e4-e142f926a970/download/6be403b5-72bb-433e-a9e4-e142f926a970.zip",
+      "ruta": "entradas/C6-030/6be403b5-72bb-433e-a9e4-e142f926a970.zip",
+      "estado": "descargado",
+      "bytes": 7132,
+      "tamano_coincide_ficha": true,
+      "sha256": "20e80380833f0959e5be86eedf228a0a600338e3badfff6f85b38ca4dc3ba4d5",
+      "md5": "95883b96edda58395e2d2a092a88a301",
+      "fecha_recepcion_utc": "2026-11-19T00:27:31.678673+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000008009990"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "no": "no",
+    "ALCALDIA": "alcaldia",
+    "NOM_INSTA": "nom_insta",
+    "DIRECCION": "direccion"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

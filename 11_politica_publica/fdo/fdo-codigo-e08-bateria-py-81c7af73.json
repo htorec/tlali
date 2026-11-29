@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "e08_bateria.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/e08_bateria.py»: e08_bateria.py · batería de simulaciones con verdad conocida (calibración del método) · PS_r02.",
+  "experto": "148 líneas; SHA-256 fd50a004ac5089f80486c569b7d8b7fd80adc049fa8cd14c7e5a215a9aca5eb5; copia en codigo_usado/codigo/pipeline/e08_bateria.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/e08_bateria.py",
+      "sha256": "fd50a004ac5089f80486c569b7d8b7fd80adc049fa8cd14c7e5a215a9aca5eb5",
+      "bytes": 9453
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/e08_bateria.py",
+    "lineas": 148
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-e08-bateria-py-81c7af73",
+  "id": "cartovisor:PS:r03:codigo:e08-bateria-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:81c7af73436837a657676b02e4492849e17747cb000e5b38d6a00310cd4b1120",
+  "huella": "81c7af73436837a657676b02e4492849e17747cb000e5b38d6a00310cd4b1120"
+}

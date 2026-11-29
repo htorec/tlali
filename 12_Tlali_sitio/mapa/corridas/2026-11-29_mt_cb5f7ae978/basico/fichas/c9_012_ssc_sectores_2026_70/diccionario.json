@@ -1,0 +1,69 @@
+{
+  "campos": [
+    {
+      "campo_origen": "Alcaldia",
+      "campo_entrega": "alcaldia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "Zona",
+      "campo_entrega": "zona",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "Cve_Zona",
+      "campo_entrega": "cve_zona",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "Consec_Reg",
+      "campo_entrega": "consec_reg",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "Consec_Sec",
+      "campo_entrega": "consec_sec",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "Nombre_Sec",
+      "campo_entrega": "nombre_sec",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    }
+  ],
+  "declaraciones_documentales": [],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

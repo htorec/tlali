@@ -1,0 +1,3168 @@
+{
+  "campos": [
+    {
+      "campo_origen": "FID_1",
+      "campo_entrega": "fid_1",
+      "tipo_origen": "int32",
+      "tipo_entrega": "int32",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "FID_1",
+          "definicion": "Identificador asignado de forma aleatoria",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "FID_1",
+            "Descripció de Campo": "Identificador asignado de forma aleatoria",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "cve_ent",
+      "campo_entrega": "cve_ent",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "cve_ent",
+          "definicion": "Clave de Entidad",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "cve_ent",
+            "Descripció de Campo": "Clave de Entidad",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener 2 dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "alcaldia",
+      "campo_entrega": "alcaldia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "alcaldia",
+          "definicion": "Nombre de la Alcaldía",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "alcaldia",
+            "Descripció de Campo": "Nombre de la Alcaldía",
+            "Tipo de dato\n": "Alfanumérico",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas municipales, INEGI",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo MUN, de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "cve_col",
+      "campo_entrega": "cve_col",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "cve_col",
+          "definicion": "Clave de la Colonia",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "cve_col",
+            "Descripció de Campo": "Clave de la Colonia",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "Claves de las Unidades Territoriales a partir del Instituto Electoral de la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener 5 dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "colonia",
+      "campo_entrega": "colonia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "colonia",
+          "definicion": "Nombre de la Colonia",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "colonia",
+            "Descripció de Campo": "Nombre de la Colonia",
+            "Tipo de dato\n": "Alfanumérico",
+            "Rango o valores que permite el campo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Instituto Electoral de la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Catalogo  de Unidades Territoriales a partir del Instituto Electoral de la Ciudad de México",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "pob_2010",
+      "campo_entrega": "pob_2010",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "pob_2010",
+          "definicion": "Población 2010",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "pob_2010",
+            "Descripció de Campo": "Población 2010",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "SUP_COL_M2",
+      "campo_entrega": "sup_col_m2",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "SUP_COL_M2",
+          "definicion": "Superficie de colonias en m2",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "SUP_COL_M2",
+            "Descripció de Campo": "Superficie de colonias en m2",
+            "Tipo de dato\n": "Número con decimales",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "POB_2020",
+      "campo_entrega": "pob_2020",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "POB_2020",
+          "definicion": "Población 2020",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "POB_2020",
+            "Descripció de Campo": "Población 2020",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VIVTOT",
+      "campo_entrega": "vivtot",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VIVTOT",
+          "definicion": "Total de viviendas",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VIVTOT",
+            "Descripció de Campo": "Total de viviendas",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "TVIVHAB",
+      "campo_entrega": "tvivhab",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "TVIVHAB",
+          "definicion": "Total de viviendas habitadas",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "TVIVHAB",
+            "Descripció de Campo": "Total de viviendas habitadas",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "TVIVPAR",
+      "campo_entrega": "tvivpar",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "TVIVPAR",
+          "definicion": "Total de viviendas particulares",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "TVIVPAR",
+            "Descripció de Campo": "Total de viviendas particulares",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VIVPAR_HAB",
+      "campo_entrega": "vivpar_hab",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VIVPAR_HAB",
+          "definicion": "Viviendas particulares habitadas",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VIVPAR_HAB",
+            "Descripció de Campo": "Viviendas particulares habitadas",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "TVIVPARHAB",
+      "campo_entrega": "tvivparhab",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "TVIVPARHAB",
+          "definicion": "Total de viviendas particulares habitadas",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "TVIVPARHAB",
+            "Descripció de Campo": "Total de viviendas particulares habitadas",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VIVPAR_DES",
+      "campo_entrega": "vivpar_des",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VIVPAR_DES",
+          "definicion": "Viviendas particulares deshabitadas",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VIVPAR_DES",
+            "Descripció de Campo": "Viviendas particulares deshabitadas",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VIVPAR_UT",
+      "campo_entrega": "vivpar_ut",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VIVPAR_UT",
+          "definicion": "Viviendas particulares de uso temporal",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VIVPAR_UT",
+            "Descripció de Campo": "Viviendas particulares de uso temporal",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "OCUPVIVPAR",
+      "campo_entrega": "ocupvivpar",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "OCUPVIVPAR",
+          "definicion": "Ocupantes en viviendas particulares habitadas",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "OCUPVIVPAR",
+            "Descripció de Campo": "Ocupantes en viviendas particulares habitadas",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "PROM_OCUP",
+      "campo_entrega": "prom_ocup",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "PROM_OCUP",
+          "definicion": "Promedio de ocupantes en viviendas particulares habitadas",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "PROM_OCUP",
+            "Descripció de Campo": "Promedio de ocupantes en viviendas particulares habitadas",
+            "Tipo de dato\n": "Número con decimales",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "PRO_OCUP_C",
+      "campo_entrega": "pro_ocup_c",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "PRO_OCUP_C",
+          "definicion": "Promedio de ocupantes por cuarto en viviendas particulares habitadas",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "PRO_OCUP_C",
+            "Descripció de Campo": "Promedio de ocupantes por cuarto en viviendas particulares habitadas",
+            "Tipo de dato\n": "Número con decimales",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_PISODT",
+      "campo_entrega": "vph_pisodt",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_PISODT",
+          "definicion": "Viviendas particulares habitadas con piso de material diferente de tierra",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_PISODT",
+            "Descripció de Campo": "Viviendas particulares habitadas con piso de material diferente de tierra",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_PISOTI",
+      "campo_entrega": "vph_pisoti",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_PISOTI",
+          "definicion": "Viviendas particulares habitadas con piso de tierra",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_PISOTI",
+            "Descripció de Campo": "Viviendas particulares habitadas con piso de tierra",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_1DOR",
+      "campo_entrega": "vph_1dor",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_1DOR",
+          "definicion": "Viviendas particulares habitadas con un dormitorio",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_1DOR",
+            "Descripció de Campo": "Viviendas particulares habitadas con un dormitorio",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_2YMASD",
+      "campo_entrega": "vph_2ymasd",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_2YMASD",
+          "definicion": "Viviendas particulares habitadas con dos dormitorios y más",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_2YMASD",
+            "Descripció de Campo": "Viviendas particulares habitadas con dos dormitorios y más",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_1CUART",
+      "campo_entrega": "vph_1cuart",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_1CUART",
+          "definicion": "Viviendas particulares habitadas con sólo un cuarto",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_1CUART",
+            "Descripció de Campo": "Viviendas particulares habitadas con sólo un cuarto",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_2CUART",
+      "campo_entrega": "vph_2cuart",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_2CUART",
+          "definicion": "Viviendas particulares habitadas con dos cuartos",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_2CUART",
+            "Descripció de Campo": "Viviendas particulares habitadas con dos cuartos",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_3YMASC",
+      "campo_entrega": "vph_3ymasc",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_3YMASC",
+          "definicion": "Viviendas particulares habitadas con 3 cuartos y más",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_3YMASC",
+            "Descripció de Campo": "Viviendas particulares habitadas con 3 cuartos y más",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_C_ELEC",
+      "campo_entrega": "vph_c_elec",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_C_ELEC",
+          "definicion": "Viviendas particulares habitadas que disponen de energía eléctrica",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_C_ELEC",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de energía eléctrica",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_S_ELEC",
+      "campo_entrega": "vph_s_elec",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_S_ELEC",
+          "definicion": "Viviendas particulares habitadas que no disponen de energía eléctrica",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_S_ELEC",
+            "Descripció de Campo": "Viviendas particulares habitadas que no disponen de energía eléctrica",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_AGUADV",
+      "campo_entrega": "vph_aguadv",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_AGUADV",
+          "definicion": "Viviendas particulares habitadas que disponen de agua entubada en el ámbito de la vivienda",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_AGUADV",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de agua entubada en el ámbito de la vivienda",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_AEASP",
+      "campo_entrega": "vph_aeasp",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_AEASP",
+          "definicion": "Viviendas particulares habitadas que disponen de agua entubada y se abastecen del servicio público de agua",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_AEASP",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de agua entubada y se abastecen del servicio público de agua",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_AGUAFV",
+      "campo_entrega": "vph_aguafv",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_AGUAFV",
+          "definicion": "Viviendas particulares habitadas que no disponen de agua entubada en el ámbito de la vivienda",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_AGUAFV",
+            "Descripció de Campo": "Viviendas particulares habitadas que no disponen de agua entubada en el ámbito de la vivienda",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_TINACO",
+      "campo_entrega": "vph_tinaco",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_TINACO",
+          "definicion": "Viviendas particulares habitadas que disponen de tinaco",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_TINACO",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de tinaco",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_CISTER",
+      "campo_entrega": "vph_cister",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_CISTER",
+          "definicion": "Viviendas particulares habitadas que disponen de cisterna o aljibe",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_CISTER",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de cisterna o aljibe",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_EXCSA",
+      "campo_entrega": "vph_excsa",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_EXCSA",
+          "definicion": "Viviendas particulares habitadas que disponen de excusado o sanitario",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_EXCSA",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de excusado o sanitario",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_LETR",
+      "campo_entrega": "vph_letr",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_LETR",
+          "definicion": "Viviendas particulares habitadas que disponen de letrina (pozo u hoyo)",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_LETR",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de letrina (pozo u hoyo)",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_DRENAJ",
+      "campo_entrega": "vph_drenaj",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_DRENAJ",
+          "definicion": "Viviendas particulares habitadas que disponen de drenaje",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_DRENAJ",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de drenaje",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_NODREN",
+      "campo_entrega": "vph_nodren",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_NODREN",
+          "definicion": "Viviendas particulares habitadas que no disponen de drenaje",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_NODREN",
+            "Descripció de Campo": "Viviendas particulares habitadas que no disponen de drenaje",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "0, 1 a 8, 9 a 18, 19 a 31, 32 a 51",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_C_SERV",
+      "campo_entrega": "vph_c_serv",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_C_SERV",
+          "definicion": "Viviendas particulares habitadas que disponen de energía eléctrica, agua entubada de la red pública y drenaje",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_C_SERV",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de energía eléctrica, agua entubada de la red pública y drenaje",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_NDEAED",
+      "campo_entrega": "vph_ndeaed",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_NDEAED",
+          "definicion": "Viviendas particulares habitadas que no disponen de energía eléctrica, agua entubada, ni drenaje",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_NDEAED",
+            "Descripció de Campo": "Viviendas particulares habitadas que no disponen de energía eléctrica, agua entubada, ni drenaje",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_DSADMA",
+      "campo_entrega": "vph_dsadma",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_DSADMA",
+          "definicion": "Viviendas particulares que disponen de drenaje y sanitario con admisión de agua",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_DSADMA",
+            "Descripció de Campo": "Viviendas particulares que disponen de drenaje y sanitario con admisión de agua",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_NDACMM",
+      "campo_entrega": "vph_ndacmm",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_NDACMM",
+          "definicion": "Viviendas particulares habitadas que no disponen de automóvil o camioneta, ni de motocicleta o motoneta",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_NDACMM",
+            "Descripció de Campo": "Viviendas particulares habitadas que no disponen de automóvil o camioneta, ni de motocicleta o motoneta",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_SNBIEN",
+      "campo_entrega": "vph_snbien",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_SNBIEN",
+          "definicion": "Viviendas particulares habitadas sin ningún bien",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_SNBIEN",
+            "Descripció de Campo": "Viviendas particulares habitadas sin ningún bien",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_REFRI",
+      "campo_entrega": "vph_refri",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_REFRI",
+          "definicion": "Viviendas particulares habitadas que disponen de refrigerador",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_REFRI",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de refrigerador",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_LAVAD",
+      "campo_entrega": "vph_lavad",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_LAVAD",
+          "definicion": "Viviendas particulares habitadas que disponen de lavadora",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_LAVAD",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de lavadora",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_HMICRO",
+      "campo_entrega": "vph_hmicro",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_HMICRO",
+          "definicion": "Viviendas particulares habitadas que disponen de horno de microondas",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_HMICRO",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de horno de microondas",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_AUTOM",
+      "campo_entrega": "vph_autom",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_AUTOM",
+          "definicion": "Viviendas particulares habitadas que disponen de automóvil o camioneta",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_AUTOM",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de automóvil o camioneta",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_MOTO",
+      "campo_entrega": "vph_moto",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_MOTO",
+          "definicion": "Viviendas particulares habitadas que disponen de motocicleta o motoneta",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_MOTO",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de motocicleta o motoneta",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_BICI",
+      "campo_entrega": "vph_bici",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_BICI",
+          "definicion": "Viviendas particulares habitadas que disponen de bicicleta como medio de transporte",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_BICI",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de bicicleta como medio de transporte",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_RADIO",
+      "campo_entrega": "vph_radio",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_RADIO",
+          "definicion": "Viviendas particulares habitadas que disponen de radio",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_RADIO",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de radio",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_TV",
+      "campo_entrega": "vph_tv",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_TV",
+          "definicion": "Viviendas particulares habitadas que disponen de televisor",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_TV",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de televisor",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_PC",
+      "campo_entrega": "vph_pc",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_PC",
+          "definicion": "Viviendas particulares habitadas que disponen de computadora, laptop o tablet",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_PC",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de computadora, laptop o tablet",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_TELEF",
+      "campo_entrega": "vph_telef",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_TELEF",
+          "definicion": "Viviendas particulares habitadas que disponen de línea telefónica fija",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_TELEF",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de línea telefónica fija",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_CEL",
+      "campo_entrega": "vph_cel",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_CEL",
+          "definicion": "Viviendas particulares habitadas que disponen de teléfono celular",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_CEL",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de teléfono celular",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_INTER",
+      "campo_entrega": "vph_inter",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_INTER",
+          "definicion": "Viviendas particulares habitadas que disponen de Internet",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_INTER",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de Internet",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_STVP",
+      "campo_entrega": "vph_stvp",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_STVP",
+          "definicion": "Viviendas particulares habitadas que disponen de servicio de televisión de paga",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_STVP",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de servicio de televisión de paga",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_SPMVPI",
+      "campo_entrega": "vph_spmvpi",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_SPMVPI",
+          "definicion": "Viviendas particulares habitadas que disponen de servicio de películas, música o videos de paga por Internet",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_SPMVPI",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de servicio de películas, música o videos de paga por Internet",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_CVJ",
+      "campo_entrega": "vph_cvj",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_CVJ",
+          "definicion": "Viviendas particulares habitadas que disponen de consola de videojuegos",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_CVJ",
+            "Descripció de Campo": "Viviendas particulares habitadas que disponen de consola de videojuegos",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_SINRTV",
+      "campo_entrega": "vph_sinrtv",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_SINRTV",
+          "definicion": "Viviendas particulares habitadas sin radio ni televisor",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_SINRTV",
+            "Descripció de Campo": "Viviendas particulares habitadas sin radio ni televisor",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_SINLTC",
+      "campo_entrega": "vph_sinltc",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_SINLTC",
+          "definicion": "Viviendas particulares habitadas sin línea telefónica fija ni teléfono celular",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_SINLTC",
+            "Descripció de Campo": "Viviendas particulares habitadas sin línea telefónica fija ni teléfono celular",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VPH_SINCIN",
+      "campo_entrega": "vph_sincin",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "VPH_SINTIC",
+      "campo_entrega": "vph_sintic",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VPH_SINTIC",
+          "definicion": "Viviendas particulares habitadas sin tecnologías de la información y de la comunicación (TIC)",
+          "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+            "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+            "Etiqueta del campo o variable": "VPH_SINTIC",
+            "Descripció de Campo": "Viviendas particulares habitadas sin tecnologías de la información y de la comunicación (TIC)",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "FID_1",
+      "definicion": "Identificador asignado de forma aleatoria",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "FID_1",
+        "Descripció de Campo": "Identificador asignado de forma aleatoria",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "cve_ent",
+      "definicion": "Clave de Entidad",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "cve_ent",
+        "Descripció de Campo": "Clave de Entidad",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener 2 dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "alcaldia",
+      "definicion": "Nombre de la Alcaldía",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "alcaldia",
+        "Descripció de Campo": "Nombre de la Alcaldía",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas municipales, INEGI",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo MUN, de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "cve_col",
+      "definicion": "Clave de la Colonia",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "cve_col",
+        "Descripció de Campo": "Clave de la Colonia",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "Claves de las Unidades Territoriales a partir del Instituto Electoral de la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener 5 dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "colonia",
+      "definicion": "Nombre de la Colonia",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "colonia",
+        "Descripció de Campo": "Nombre de la Colonia",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Instituto Electoral de la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Catalogo  de Unidades Territoriales a partir del Instituto Electoral de la Ciudad de México",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "pob_2010",
+      "definicion": "Población 2010",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "pob_2010",
+        "Descripció de Campo": "Población 2010",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "SUP_COL_M2",
+      "definicion": "Superficie de colonias en m2",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "SUP_COL_M2",
+        "Descripció de Campo": "Superficie de colonias en m2",
+        "Tipo de dato\n": "Número con decimales",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "POB_2020",
+      "definicion": "Población 2020",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "POB_2020",
+        "Descripció de Campo": "Población 2020",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VIVTOT",
+      "definicion": "Total de viviendas",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VIVTOT",
+        "Descripció de Campo": "Total de viviendas",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "TVIVHAB",
+      "definicion": "Total de viviendas habitadas",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "TVIVHAB",
+        "Descripció de Campo": "Total de viviendas habitadas",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "TVIVPAR",
+      "definicion": "Total de viviendas particulares",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "TVIVPAR",
+        "Descripció de Campo": "Total de viviendas particulares",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VIVPAR_HAB",
+      "definicion": "Viviendas particulares habitadas",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VIVPAR_HAB",
+        "Descripció de Campo": "Viviendas particulares habitadas",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "TVIVPARHAB",
+      "definicion": "Total de viviendas particulares habitadas",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "TVIVPARHAB",
+        "Descripció de Campo": "Total de viviendas particulares habitadas",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VIVPAR_DES",
+      "definicion": "Viviendas particulares deshabitadas",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VIVPAR_DES",
+        "Descripció de Campo": "Viviendas particulares deshabitadas",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VIVPAR_UT",
+      "definicion": "Viviendas particulares de uso temporal",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VIVPAR_UT",
+        "Descripció de Campo": "Viviendas particulares de uso temporal",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "OCUPVIVPAR",
+      "definicion": "Ocupantes en viviendas particulares habitadas",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "OCUPVIVPAR",
+        "Descripció de Campo": "Ocupantes en viviendas particulares habitadas",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "PROM_OCUP",
+      "definicion": "Promedio de ocupantes en viviendas particulares habitadas",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "PROM_OCUP",
+        "Descripció de Campo": "Promedio de ocupantes en viviendas particulares habitadas",
+        "Tipo de dato\n": "Número con decimales",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "PRO_OCUP_C",
+      "definicion": "Promedio de ocupantes por cuarto en viviendas particulares habitadas",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "PRO_OCUP_C",
+        "Descripció de Campo": "Promedio de ocupantes por cuarto en viviendas particulares habitadas",
+        "Tipo de dato\n": "Número con decimales",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_PISODT",
+      "definicion": "Viviendas particulares habitadas con piso de material diferente de tierra",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_PISODT",
+        "Descripció de Campo": "Viviendas particulares habitadas con piso de material diferente de tierra",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_PISOTI",
+      "definicion": "Viviendas particulares habitadas con piso de tierra",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_PISOTI",
+        "Descripció de Campo": "Viviendas particulares habitadas con piso de tierra",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_1DOR",
+      "definicion": "Viviendas particulares habitadas con un dormitorio",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_1DOR",
+        "Descripció de Campo": "Viviendas particulares habitadas con un dormitorio",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_2YMASD",
+      "definicion": "Viviendas particulares habitadas con dos dormitorios y más",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_2YMASD",
+        "Descripció de Campo": "Viviendas particulares habitadas con dos dormitorios y más",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_1CUART",
+      "definicion": "Viviendas particulares habitadas con sólo un cuarto",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_1CUART",
+        "Descripció de Campo": "Viviendas particulares habitadas con sólo un cuarto",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_2CUART",
+      "definicion": "Viviendas particulares habitadas con dos cuartos",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_2CUART",
+        "Descripció de Campo": "Viviendas particulares habitadas con dos cuartos",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_3YMASC",
+      "definicion": "Viviendas particulares habitadas con 3 cuartos y más",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_3YMASC",
+        "Descripció de Campo": "Viviendas particulares habitadas con 3 cuartos y más",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_C_ELEC",
+      "definicion": "Viviendas particulares habitadas que disponen de energía eléctrica",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_C_ELEC",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de energía eléctrica",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_S_ELEC",
+      "definicion": "Viviendas particulares habitadas que no disponen de energía eléctrica",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_S_ELEC",
+        "Descripció de Campo": "Viviendas particulares habitadas que no disponen de energía eléctrica",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_AGUADV",
+      "definicion": "Viviendas particulares habitadas que disponen de agua entubada en el ámbito de la vivienda",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_AGUADV",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de agua entubada en el ámbito de la vivienda",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_AEASP",
+      "definicion": "Viviendas particulares habitadas que disponen de agua entubada y se abastecen del servicio público de agua",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_AEASP",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de agua entubada y se abastecen del servicio público de agua",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_AGUAFV",
+      "definicion": "Viviendas particulares habitadas que no disponen de agua entubada en el ámbito de la vivienda",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_AGUAFV",
+        "Descripció de Campo": "Viviendas particulares habitadas que no disponen de agua entubada en el ámbito de la vivienda",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_TINACO",
+      "definicion": "Viviendas particulares habitadas que disponen de tinaco",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_TINACO",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de tinaco",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_CISTER",
+      "definicion": "Viviendas particulares habitadas que disponen de cisterna o aljibe",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_CISTER",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de cisterna o aljibe",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_EXCSA",
+      "definicion": "Viviendas particulares habitadas que disponen de excusado o sanitario",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_EXCSA",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de excusado o sanitario",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_LETR",
+      "definicion": "Viviendas particulares habitadas que disponen de letrina (pozo u hoyo)",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_LETR",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de letrina (pozo u hoyo)",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_DRENAJ",
+      "definicion": "Viviendas particulares habitadas que disponen de drenaje",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_DRENAJ",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de drenaje",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_NODREN",
+      "definicion": "Viviendas particulares habitadas que no disponen de drenaje",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_NODREN",
+        "Descripció de Campo": "Viviendas particulares habitadas que no disponen de drenaje",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "0, 1 a 8, 9 a 18, 19 a 31, 32 a 51",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_C_SERV",
+      "definicion": "Viviendas particulares habitadas que disponen de energía eléctrica, agua entubada de la red pública y drenaje",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_C_SERV",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de energía eléctrica, agua entubada de la red pública y drenaje",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_NDEAED",
+      "definicion": "Viviendas particulares habitadas que no disponen de energía eléctrica, agua entubada, ni drenaje",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_NDEAED",
+        "Descripció de Campo": "Viviendas particulares habitadas que no disponen de energía eléctrica, agua entubada, ni drenaje",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_DSADMA",
+      "definicion": "Viviendas particulares que disponen de drenaje y sanitario con admisión de agua",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_DSADMA",
+        "Descripció de Campo": "Viviendas particulares que disponen de drenaje y sanitario con admisión de agua",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_NDACMM",
+      "definicion": "Viviendas particulares habitadas que no disponen de automóvil o camioneta, ni de motocicleta o motoneta",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_NDACMM",
+        "Descripció de Campo": "Viviendas particulares habitadas que no disponen de automóvil o camioneta, ni de motocicleta o motoneta",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_SNBIEN",
+      "definicion": "Viviendas particulares habitadas sin ningún bien",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_SNBIEN",
+        "Descripció de Campo": "Viviendas particulares habitadas sin ningún bien",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_REFRI",
+      "definicion": "Viviendas particulares habitadas que disponen de refrigerador",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_REFRI",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de refrigerador",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_LAVAD",
+      "definicion": "Viviendas particulares habitadas que disponen de lavadora",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_LAVAD",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de lavadora",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_HMICRO",
+      "definicion": "Viviendas particulares habitadas que disponen de horno de microondas",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_HMICRO",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de horno de microondas",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_AUTOM",
+      "definicion": "Viviendas particulares habitadas que disponen de automóvil o camioneta",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_AUTOM",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de automóvil o camioneta",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_MOTO",
+      "definicion": "Viviendas particulares habitadas que disponen de motocicleta o motoneta",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_MOTO",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de motocicleta o motoneta",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_BICI",
+      "definicion": "Viviendas particulares habitadas que disponen de bicicleta como medio de transporte",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_BICI",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de bicicleta como medio de transporte",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_RADIO",
+      "definicion": "Viviendas particulares habitadas que disponen de radio",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_RADIO",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de radio",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_TV",
+      "definicion": "Viviendas particulares habitadas que disponen de televisor",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_TV",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de televisor",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_PC",
+      "definicion": "Viviendas particulares habitadas que disponen de computadora, laptop o tablet",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_PC",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de computadora, laptop o tablet",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_TELEF",
+      "definicion": "Viviendas particulares habitadas que disponen de línea telefónica fija",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_TELEF",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de línea telefónica fija",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_CEL",
+      "definicion": "Viviendas particulares habitadas que disponen de teléfono celular",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_CEL",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de teléfono celular",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_INTER",
+      "definicion": "Viviendas particulares habitadas que disponen de Internet",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_INTER",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de Internet",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_STVP",
+      "definicion": "Viviendas particulares habitadas que disponen de servicio de televisión de paga",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_STVP",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de servicio de televisión de paga",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_SPMVPI",
+      "definicion": "Viviendas particulares habitadas que disponen de servicio de películas, música o videos de paga por Internet",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_SPMVPI",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de servicio de películas, música o videos de paga por Internet",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_CVJ",
+      "definicion": "Viviendas particulares habitadas que disponen de consola de videojuegos",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_CVJ",
+        "Descripció de Campo": "Viviendas particulares habitadas que disponen de consola de videojuegos",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_SINRTV",
+      "definicion": "Viviendas particulares habitadas sin radio ni televisor",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_SINRTV",
+        "Descripció de Campo": "Viviendas particulares habitadas sin radio ni televisor",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_SINLTC",
+      "definicion": "Viviendas particulares habitadas sin línea telefónica fija ni teléfono celular",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_SINLTC",
+        "Descripció de Campo": "Viviendas particulares habitadas sin línea telefónica fija ni teléfono celular",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_SINCINT",
+      "definicion": "Viviendas particulares habitadas sin computadora ni Internet",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_SINCINT",
+        "Descripció de Campo": "Viviendas particulares habitadas sin computadora ni Internet",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VPH_SINTIC",
+      "definicion": "Viviendas particulares habitadas sin tecnologías de la información y de la comunicación (TIC)",
+      "documento": "entradas/C2-022/15482bf8-bec2-482f-ae74-4fcb734d22d3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "Viv_sin_drenaje",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Viviendas que no disponen de drenaje",
+        "Descripción de capa": "Contiene la distribución de viviendas que no disponen de servicio de drenaje en la Ciudad de Méxicocon datos como la población, PEA (población económicamente activa), alcaldía, etc.",
+        "Etiqueta del campo o variable": "VPH_SINTIC",
+        "Descripció de Campo": "Viviendas particulares habitadas sin tecnologías de la información y de la comunicación (TIC)",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

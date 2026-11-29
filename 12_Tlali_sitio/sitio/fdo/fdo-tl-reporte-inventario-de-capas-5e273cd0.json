@@ -1,0 +1,133 @@
+{
+ "tipo": "reporte",
+ "nombre": "inventario_de_capas",
+ "release": "Tlali_r03",
+ "version_esquema": "TL-1.0 (JANUS 6 campos + huellas SHA-256; compatible con PS-1.1)",
+ "data_kind": "real",
+ "fuente_traza": {
+  "insumos": [
+   {
+    "clave": "catalogo_capas",
+    "ruta": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.csv",
+    "sha256": "b32d3ab647d3da7292ff7a8631919cc88c66a3eb1ff557166915f80f2474bb98",
+    "bytes": 30631,
+    "autoria": "equipo (pipeline de versionamiento, etapa 01)",
+    "release": "Alta v1.0.0"
+   },
+   {
+    "clave": "i27",
+    "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/Historial_hasta_I30/I27/Cartovisor_Frontend_Reportes_I27_v1.zip",
+    "sha256": "186661e8a49b3347efc6829a4e93abc8e609a804bdd5594c912cb3604aff1484",
+    "bytes": 35741380,
+    "autoria": "Ricardo (pipeline del equipo)",
+    "release": "I27_v1"
+   },
+   {
+    "clave": "i58",
+    "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/I58_r01_Corte_Agregado/Cartovisor_Corte_Agregado_I58_r01.zip",
+    "sha256": "7a46f92b88c60261f07eddb78314fe77de21cf1aee0985aca062a0c3de126646",
+    "bytes": 76851739,
+    "autoria": "Ricardo (pipeline del equipo)",
+    "release": "I58_r01 (incluye I54-I57)"
+   },
+   {
+    "clave": "i32",
+    "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/I32_I33_Consumo_aire_sismo/Cartovisor_Consumo_Aire_I32_v1.zip",
+    "sha256": "429e6e9c0e85cd881c7a868f9dbecb8d15835219e7c9cd45f8a0387d970efa2f",
+    "bytes": 1263659,
+    "autoria": "Ricardo",
+    "release": "I32_v1"
+   },
+   {
+    "clave": "i33",
+    "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/I32_I33_Consumo_aire_sismo/Cartovisor_Consumo_Sismo_I33_v1.zip",
+    "sha256": "4b02139469c8a0039534a8dd8f867dd6b939d46400c9568d66c034fa38f9e4b5",
+    "bytes": 7569885,
+    "autoria": "Ricardo",
+    "release": "I33_v1"
+   },
+   {
+    "clave": "ps_paquete",
+    "ruta": "11_politica_publica/consumo_visor/Tlali_Consumo_PoliticaS_PS_r03.zip",
+    "sha256": "d6a8240749cd8a75ed96bf72c12bd32f9f0a08764fcfba8458fdfd07c6d925f1",
+    "bytes": 1719565,
+    "autoria": "equipo de Hector (Política S)",
+    "release": "PS_r03"
+   },
+   {
+    "clave": "visor_manifiesto",
+    "ruta": "08_Codigo_y_cartovisor/Cartovisor_v12_I58_2026-11-27/Cartovisor/tests/MANIFIESTO_CONSUMO.json",
+    "sha256": "8214dd33390d12d62fd90b2de7447a627222d7b79c59a7b9b61e247466e680d6",
+    "bytes": 58496,
+    "autoria": "Emilio (Carto-Visor v12)",
+    "release": "v12 / corte I58"
+   }
+  ],
+  "script": {
+   "ruta": "12_Tlali_sitio/generadores/exportar_capas.py",
+   "sha256": "756074fdf5a91a4185b1df56b04a3b2ecea88dfc3789e872fa11f5fbd1e186e9"
+  }
+ },
+ "simple": "Inventario de lo que tiene la plataforma: 64 capas base en 9 temas, 18 productos del pipeline (I27, I32, I33 y 14 familias de I54) y 51 capas de la Política S.",
+ "experto": "Generado desde el catálogo Alta v1.0.0, el índice de productos I27, el catálogo consolidado I54, los paquetes I32/I33, el catálogo del paquete PS_r03 y el manifiesto de consumo del visor v12.",
+ "indicador": null,
+ "implicacion": "Pestaña 1 de Tlali: qué datos hay, de dónde vienen, en qué estado están y dónde se usan.",
+ "limites": "Las capas base están «preparadas técnicamente» con revisión humana pendiente. Ninguna entrega del pipeline tiene autorización de publicación.",
+ "padres": [
+  {
+   "release": "Alta v1.0.0",
+   "sha256": "b32d3ab647d3da7292ff7a8631919cc88c66a3eb1ff557166915f80f2474bb98",
+   "ruta": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.csv"
+  },
+  {
+   "release": "I27_v1",
+   "sha256": "186661e8a49b3347efc6829a4e93abc8e609a804bdd5594c912cb3604aff1484",
+   "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/Historial_hasta_I30/I27/Cartovisor_Frontend_Reportes_I27_v1.zip"
+  },
+  {
+   "release": "I58_r01 (incluye I54-I57)",
+   "sha256": "7a46f92b88c60261f07eddb78314fe77de21cf1aee0985aca062a0c3de126646",
+   "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/I58_r01_Corte_Agregado/Cartovisor_Corte_Agregado_I58_r01.zip"
+  },
+  {
+   "release": "I32_v1",
+   "sha256": "429e6e9c0e85cd881c7a868f9dbecb8d15835219e7c9cd45f8a0387d970efa2f",
+   "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/I32_I33_Consumo_aire_sismo/Cartovisor_Consumo_Aire_I32_v1.zip"
+  },
+  {
+   "release": "I33_v1",
+   "sha256": "4b02139469c8a0039534a8dd8f867dd6b939d46400c9568d66c034fa38f9e4b5",
+   "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/I32_I33_Consumo_aire_sismo/Cartovisor_Consumo_Sismo_I33_v1.zip"
+  },
+  {
+   "release": "PS_r03",
+   "sha256": "d6a8240749cd8a75ed96bf72c12bd32f9f0a08764fcfba8458fdfd07c6d925f1",
+   "ruta": "11_politica_publica/consumo_visor/Tlali_Consumo_PoliticaS_PS_r03.zip"
+  },
+  {
+   "release": "v12 / corte I58",
+   "sha256": "8214dd33390d12d62fd90b2de7447a627222d7b79c59a7b9b61e247466e680d6",
+   "ruta": "08_Codigo_y_cartovisor/Cartovisor_v12_I58_2026-11-27/Cartovisor/tests/MANIFIESTO_CONSUMO.json"
+  }
+ ],
+ "salidas": [
+  {
+   "ruta": "12_Tlali_sitio/datos/data_capas.js",
+   "sha256": "ad5f7caec878998e3bdb764e3ac629649509a7248e78b547264d034b2b7ec29b",
+   "bytes": 33569
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "ver insumos (uso académico interno)",
+ "acceso": "restringido",
+ "creado": "2026-11-28T17:47:53-06:00",
+ "fdo_id": "fdo-tl-reporte-inventario-de-capas-5e273cd0",
+ "id": "tlali:r03:reporte:inventario-de-capas",
+ "pid": "urn:x-cartovisor:fdo:sha256:5e273cd06032c297ab7267ca3d7ddaa18f80c6a2d3d93f5ead5b34c42f1f1e78",
+ "huella": "5e273cd06032c297ab7267ca3d7ddaa18f80c6a2d3d93f5ead5b34c42f1f1e78"
+}

@@ -1,0 +1,436 @@
+flowchart LR
+  n0["armonizacion<br/>celdas_covariables_300m"]
+  style n0 fill:#f0f0f0
+  n1["calidad<br/>fgj_robo_transeunte_localizacion"]
+  style n1 fill:#f0f0f0
+  n2["codigo<br/>config.yaml"]
+  style n2 fill:#f5f5f5
+  n3["codigo<br/>correr.py"]
+  style n3 fill:#f5f5f5
+  n4["codigo<br/>e00_codigo.py"]
+  style n4 fill:#f5f5f5
+  n5["codigo<br/>e00_heredar.py"]
+  style n5 fill:#f5f5f5
+  n6["codigo<br/>e01_extraer.py"]
+  style n6 fill:#f5f5f5
+  n7["codigo<br/>e01b_preregistro.py"]
+  style n7 fill:#f5f5f5
+  n8["codigo<br/>e02_unificar_panel_real.py"]
+  style n8 fill:#f5f5f5
+  n9["codigo<br/>e03_corredores.py"]
+  style n9 fill:#f5f5f5
+  n10["codigo<br/>e04_analizar_real.py"]
+  style n10 fill:#f5f5f5
+  n11["codigo<br/>e05_seleccion.py"]
+  style n11 fill:#f5f5f5
+  n12["codigo<br/>e06_simular.py"]
+  style n12 fill:#f5f5f5
+  n13["codigo<br/>e06b_encuesta.py"]
+  style n13 fill:#f5f5f5
+  n14["codigo<br/>e07_evaluar.py"]
+  style n14 fill:#f5f5f5
+  n15["codigo<br/>e07b_percepcion.py"]
+  style n15 fill:#f5f5f5
+  n16["codigo<br/>e07c_aprendizajes_y_voz.py"]
+  style n16 fill:#f5f5f5
+  n17["codigo<br/>e08_bateria.py"]
+  style n17 fill:#f5f5f5
+  n18["codigo<br/>e09_envolver.py"]
+  style n18 fill:#f5f5f5
+  n19["codigo<br/>e10_paquete_visor.py"]
+  style n19 fill:#f5f5f5
+  n20["codigo<br/>e11_reportes.py"]
+  style n20 fill:#f5f5f5
+  n21["codigo<br/>e12_tlali.py"]
+  style n21 fill:#f5f5f5
+  n22["codigo<br/>e13_publicar.py"]
+  style n22 fill:#f5f5f5
+  n23["codigo<br/>estimadores.py"]
+  style n23 fill:#f5f5f5
+  n24["codigo<br/>exportar_a_tlali.py"]
+  style n24 fill:#f5f5f5
+  n25["codigo<br/>glosario.py"]
+  style n25 fill:#f5f5f5
+  n26["codigo<br/>graficas.py"]
+  style n26 fill:#f5f5f5
+  n27["codigo<br/>nucleo.py"]
+  style n27 fill:#f5f5f5
+  n28["codigo<br/>plan_politica_s.csv"]
+  style n28 fill:#f5f5f5
+  n29["codigo<br/>politica_s.css"]
+  style n29 fill:#f5f5f5
+  n30["codigo<br/>politica_s.js"]
+  style n30 fill:#f5f5f5
+  n31["codigo<br/>requirements.txt"]
+  style n31 fill:#f5f5f5
+  n32["codigo<br/>reunir_insumos.py"]
+  style n32 fill:#f5f5f5
+  n33["codigo<br/>seccion_evalua.html"]
+  style n33 fill:#f5f5f5
+  n34["documento_politica<br/>estrategia_experimental"]
+  style n34 fill:#fdf0d5
+  n35["documento_politica<br/>teoria_de_cambio"]
+  style n35 fill:#fdf0d5
+  n36["fuente<br/>alcaldias"]
+  style n36 fill:#e8f1fb
+  n37["fuente<br/>areas_verdes"]
+  style n37 fill:#e8f1fb
+  n38["fuente<br/>banquetas"]
+  style n38 fill:#e8f1fb
+  n39["fuente<br/>dsm_csv"]
+  style n39 fill:#e8f1fb
+  n40["fuente<br/>dw_dir"]
+  style n40 fill:#e8f1fb
+  n41["fuente<br/>fgj_2022"]
+  style n41 fill:#e8f1fb
+  n42["fuente<br/>fgj_2023"]
+  style n42 fill:#e8f1fb
+  n43["fuente<br/>marginalidad"]
+  style n43 fill:#e8f1fb
+  n44["fuente<br/>mercados"]
+  style n44 fill:#e8f1fb
+  n45["fuente<br/>metro"]
+  style n45 fill:#e8f1fb
+  n46["fuente<br/>metrobus"]
+  style n46 fill:#e8f1fb
+  n47["fuente<br/>ndvi_dir"]
+  style n47 fill:#e8f1fb
+  n48["fuente<br/>red_primaria"]
+  style n48 fill:#e8f1fb
+  n49["fuente<br/>vialidades"]
+  style n49 fill:#e8f1fb
+  n50["indicador<br/>mir_corte_final<br/>SINTÉTICO"]
+  style n50 fill:#f3e8fd
+  n51["indicador<br/>mir_corte_linea_base<br/>SINTÉTICO"]
+  style n51 fill:#f3e8fd
+  n52["indicador<br/>mir_corte_seguimiento_1<br/>SINTÉTICO"]
+  style n52 fill:#f3e8fd
+  n53["indicador<br/>mir_corte_seguimiento_2<br/>SINTÉTICO"]
+  style n53 fill:#f3e8fd
+  n54["indicador<br/>mir_corte_seguimiento_3<br/>SINTÉTICO"]
+  style n54 fill:#f3e8fd
+  n55["indicador<br/>mir_corte_seguimiento_4<br/>SINTÉTICO"]
+  style n55 fill:#f3e8fd
+  n56["metodo<br/>did_encuesta_percepcion"]
+  style n56 fill:#eee
+  n57["metodo<br/>did_escalonado_y_estudio_de_evento"]
+  style n57 fill:#eee
+  n58["metodo<br/>generador_encuesta_percepcion<br/>SINTÉTICO"]
+  style n58 fill:#eee
+  n59["metodo<br/>generador_sintetico<br/>SINTÉTICO"]
+  style n59 fill:#eee
+  n60["metodo<br/>nb_asociacion_ecologica"]
+  style n60 fill:#eee
+  n61["poligonos<br/>asignacion_corredores<br/>SINTÉTICO"]
+  style n61 fill:#e0f7f4
+  n62["poligonos<br/>corredores_candidatos"]
+  style n62 fill:#e0f7f4
+  n63["prueba<br/>bateria_calibracion_did<br/>SINTÉTICO"]
+  style n63 fill:#fde8e8
+  n64["prueba<br/>herencia_etapas"]
+  style n64 fill:#fde8e8
+  n65["prueba<br/>integridad_cadena_fdo"]
+  style n65 fill:#fde8e8
+  n66["prueba<br/>percepcion_vs_verdad<br/>SINTÉTICO"]
+  style n66 fill:#fde8e8
+  n67["prueba<br/>prueba_P1<br/>SINTÉTICO"]
+  style n67 fill:#fde8e8
+  n68["prueba<br/>prueba_P2<br/>SINTÉTICO"]
+  style n68 fill:#fde8e8
+  n69["prueba<br/>prueba_P3<br/>SINTÉTICO"]
+  style n69 fill:#fde8e8
+  n70["prueba<br/>prueba_P4<br/>SINTÉTICO"]
+  style n70 fill:#fde8e8
+  n71["prueba<br/>prueba_P5<br/>SINTÉTICO"]
+  style n71 fill:#fde8e8
+  n72["prueba<br/>prueba_P6<br/>SINTÉTICO"]
+  style n72 fill:#fde8e8
+  n73["prueba<br/>prueba_P7<br/>SINTÉTICO"]
+  style n73 fill:#fde8e8
+  n74["prueba<br/>prueba_P8<br/>SINTÉTICO"]
+  style n74 fill:#fde8e8
+  n75["prueba<br/>prueba_P9<br/>SINTÉTICO"]
+  style n75 fill:#fde8e8
+  n76["reporte<br/>datos_politica_s_para_tlali"]
+  style n76 fill:#fff
+  n77["reporte<br/>fichas_ejecutivas_y_anexo"]
+  style n77 fill:#fff
+  n78["reporte<br/>paquete_consumo_visor"]
+  style n78 fill:#fff
+  n79["resultado<br/>aprendizajes<br/>SINTÉTICO"]
+  style n79 fill:#e6f4ea
+  n80["resultado<br/>asociacion_p_trees_robos"]
+  style n80 fill:#e6f4ea
+  n81["resultado<br/>decisiones_y_aprendizajes<br/>SINTÉTICO"]
+  style n81 fill:#e6f4ea
+  n82["resultado<br/>efecto_por_geometria<br/>SINTÉTICO"]
+  style n82 fill:#e6f4ea
+  n83["resultado<br/>efecto_programa_final<br/>SINTÉTICO"]
+  style n83 fill:#e6f4ea
+  n84["resultado<br/>encuesta_percepcion_observada<br/>SINTÉTICO"]
+  style n84 fill:#e6f4ea
+  n85["resultado<br/>encuesta_verdad<br/>SINTÉTICO"]
+  style n85 fill:#e6f4ea
+  n86["resultado<br/>panel_sintetico_observado<br/>SINTÉTICO"]
+  style n86 fill:#e6f4ea
+  n87["resultado<br/>percepcion_por_corte<br/>SINTÉTICO"]
+  style n87 fill:#e6f4ea
+  n88["resultado<br/>verdad_sintetica<br/>SINTÉTICO"]
+  style n88 fill:#e6f4ea
+  n89["resultado<br/>voz_ciudadana_agregado<br/>SINTÉTICO"]
+  style n89 fill:#e6f4ea
+  n41 --> n0
+  n42 --> n0
+  n36 --> n0
+  n40 --> n0
+  n47 --> n0
+  n39 --> n0
+  n45 --> n0
+  n46 --> n0
+  n44 --> n0
+  n37 --> n0
+  n38 --> n0
+  n43 --> n0
+  n41 --> n1
+  n42 --> n1
+  n36 --> n1
+  n7 --> n34
+  n7 --> n35
+  n57 --> n50
+  n86 --> n50
+  n34 --> n50
+  n61 --> n50
+  n62 --> n50
+  n14 --> n50
+  n23 --> n50
+  n57 --> n51
+  n86 --> n51
+  n34 --> n51
+  n61 --> n51
+  n62 --> n51
+  n14 --> n51
+  n23 --> n51
+  n57 --> n52
+  n86 --> n52
+  n34 --> n52
+  n61 --> n52
+  n62 --> n52
+  n14 --> n52
+  n23 --> n52
+  n57 --> n53
+  n86 --> n53
+  n34 --> n53
+  n61 --> n53
+  n62 --> n53
+  n14 --> n53
+  n23 --> n53
+  n57 --> n54
+  n86 --> n54
+  n34 --> n54
+  n61 --> n54
+  n62 --> n54
+  n14 --> n54
+  n23 --> n54
+  n57 --> n55
+  n86 --> n55
+  n34 --> n55
+  n61 --> n55
+  n62 --> n55
+  n14 --> n55
+  n23 --> n55
+  n84 --> n56
+  n34 --> n56
+  n35 --> n56
+  n15 --> n56
+  n23 --> n56
+  n86 --> n57
+  n34 --> n57
+  n61 --> n57
+  n62 --> n57
+  n23 --> n57
+  n34 --> n58
+  n35 --> n58
+  n86 --> n58
+  n61 --> n58
+  n13 --> n58
+  n12 --> n58
+  n61 --> n59
+  n80 --> n59
+  n0 --> n59
+  n34 --> n59
+  n35 --> n59
+  n12 --> n59
+  n23 --> n59
+  n0 --> n60
+  n1 --> n60
+  n35 --> n60
+  n10 --> n60
+  n62 --> n61
+  n34 --> n61
+  n80 --> n61
+  n11 --> n61
+  n49 --> n62
+  n48 --> n62
+  n45 --> n62
+  n46 --> n62
+  n44 --> n62
+  n0 --> n62
+  n59 --> n63
+  n57 --> n63
+  n34 --> n63
+  n17 --> n63
+  n23 --> n63
+  n12 --> n63
+  n0 --> n64
+  n1 --> n64
+  n36 --> n64
+  n37 --> n64
+  n38 --> n64
+  n39 --> n64
+  n40 --> n64
+  n41 --> n64
+  n42 --> n64
+  n43 --> n64
+  n44 --> n64
+  n45 --> n64
+  n46 --> n64
+  n47 --> n64
+  n48 --> n64
+  n49 --> n64
+  n62 --> n64
+  n5 --> n64
+  n67 --> n65
+  n68 --> n65
+  n69 --> n65
+  n70 --> n65
+  n71 --> n65
+  n72 --> n65
+  n73 --> n65
+  n74 --> n65
+  n75 --> n65
+  n18 --> n65
+  n25 --> n65
+  n56 --> n66
+  n85 --> n66
+  n15 --> n66
+  n23 --> n66
+  n83 --> n67
+  n34 --> n67
+  n63 --> n67
+  n18 --> n67
+  n25 --> n67
+  n83 --> n68
+  n34 --> n68
+  n63 --> n68
+  n18 --> n68
+  n25 --> n68
+  n83 --> n69
+  n34 --> n69
+  n63 --> n69
+  n18 --> n69
+  n25 --> n69
+  n83 --> n70
+  n34 --> n70
+  n63 --> n70
+  n18 --> n70
+  n25 --> n70
+  n83 --> n71
+  n34 --> n71
+  n63 --> n71
+  n18 --> n71
+  n25 --> n71
+  n83 --> n72
+  n34 --> n72
+  n63 --> n72
+  n18 --> n72
+  n25 --> n72
+  n83 --> n73
+  n34 --> n73
+  n63 --> n73
+  n18 --> n73
+  n25 --> n73
+  n83 --> n74
+  n34 --> n74
+  n63 --> n74
+  n18 --> n74
+  n25 --> n74
+  n83 --> n75
+  n34 --> n75
+  n63 --> n75
+  n18 --> n75
+  n25 --> n75
+  n78 --> n76
+  n77 --> n76
+  n21 --> n76
+  n24 --> n76
+  n50 --> n77
+  n83 --> n77
+  n65 --> n77
+  n63 --> n77
+  n81 --> n77
+  n79 --> n77
+  n87 --> n77
+  n20 --> n77
+  n26 --> n77
+  n25 --> n77
+  n65 --> n78
+  n83 --> n78
+  n82 --> n78
+  n19 --> n78
+  n81 --> n79
+  n87 --> n79
+  n83 --> n79
+  n16 --> n79
+  n0 --> n80
+  n1 --> n80
+  n35 --> n80
+  n60 --> n80
+  n10 --> n80
+  n57 --> n81
+  n86 --> n81
+  n34 --> n81
+  n61 --> n81
+  n62 --> n81
+  n14 --> n81
+  n23 --> n81
+  n57 --> n82
+  n86 --> n82
+  n34 --> n82
+  n61 --> n82
+  n62 --> n82
+  n14 --> n82
+  n23 --> n82
+  n57 --> n83
+  n86 --> n83
+  n34 --> n83
+  n61 --> n83
+  n62 --> n83
+  n14 --> n83
+  n23 --> n83
+  n58 --> n84
+  n34 --> n84
+  n35 --> n84
+  n86 --> n84
+  n61 --> n84
+  n13 --> n84
+  n12 --> n84
+  n58 --> n85
+  n13 --> n85
+  n12 --> n85
+  n59 --> n86
+  n12 --> n86
+  n23 --> n86
+  n56 --> n87
+  n84 --> n87
+  n34 --> n87
+  n35 --> n87
+  n15 --> n87
+  n23 --> n87
+  n59 --> n88
+  n12 --> n88
+  n23 --> n88
+  n81 --> n89
+  n87 --> n89
+  n83 --> n89
+  n34 --> n89
+  n16 --> n89

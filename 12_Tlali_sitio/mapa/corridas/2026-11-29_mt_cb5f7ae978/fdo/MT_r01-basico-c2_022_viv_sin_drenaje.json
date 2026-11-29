@@ -1,0 +1,98 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c2_022_viv_sin_drenaje",
+ "titulo": "Viviendas que no disponen de drenaje — Viv_sin_drenaje",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C2-022",
+  "paquete": "C2_procesados.zip",
+  "paquete_sha256": "c40a1ec7c8dfba7deb6f4ed150ede8f3dc6ae71cea589a8962d0d475223bf4f0",
+  "gpkg": "capas/c2_022_viv_sin_drenaje/c2_022_viv_sin_drenaje.gpkg",
+  "gpkg_sha256": "9992a1a1aacbd60b7cd073a79453ebf3c07dd0e2d0b3467ba8ffb740f2447528",
+  "geojson": "capas/c2_022_viv_sin_drenaje/c2_022_viv_sin_drenaje.geojson",
+  "geojson_sha256": "e339ce1b6bf32c39206c1b8bf3c24d5b71fc6383c261991ad1cbe6b4f59e15d7",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/viviendas-que-no-disponen-de-drenaje",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "simplificacion",
+   "tolerancia_m": 1.0,
+   "crs": "EPSG:32614",
+   "preserva_topologia_por_registro": true,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 1.375,
+   "desviacion_maxima_declarada_m": 2.0
+  }
+ ],
+ "simple": "Viviendas que no disponen de drenaje — Viv_sin_drenaje: 1,814 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C2-022 v1.0.0 (capas/c2_022_viv_sin_drenaje/c2_022_viv_sin_drenaje.gpkg); dibujo simplificado; atributos originales por registro_id.",
+ "limites": "1810 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c2_022_viv_sin_drenaje/ficha.html",
+   "sha256": "4dda4f4602d4a080f2fc521077ed61019e701862e742614b54fcec651370b266",
+   "bytes": 11012
+  },
+  {
+   "ruta": "basico/fichas/c2_022_viv_sin_drenaje/metadata.json",
+   "sha256": "694104150ffc1730c23efd54571f29ff52516517c94ecd2803f05580523d4335",
+   "bytes": 7075
+  },
+  {
+   "ruta": "basico/fichas/c2_022_viv_sin_drenaje/diccionario.json",
+   "sha256": "967780c733f38c6285f639762a33dffc4628bca2c74875de5feef0de4f880ae1",
+   "bytes": 171158
+  },
+  {
+   "ruta": "basico/geometrias/c2_022_viv_sin_drenaje.js",
+   "sha256": "5be69e1e501f6889e81089f995d9e7896aac6557db953e3038085c0c82955c25",
+   "bytes": 1815807
+  },
+  {
+   "ruta": "basico/atributos/c2_022_viv_sin_drenaje.js",
+   "sha256": "68ef9d1e60f5f12ce5210235299b458b3255868d86e1dd95219ead7b3076f700",
+   "bytes": 647038
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c2_022_viv_sin_drenaje",
+ "pid": "urn:x-cartovisor:fdo:sha256:74f48d2f6ca2a90f0f997702487035534b1b7ae69a173578169a70ee71e6b625",
+ "huella": "74f48d2f6ca2a90f0f997702487035534b1b7ae69a173578169a70ee71e6b625",
+ "creado": "2026-11-29T05:03:37-06:00"
+}

@@ -1,0 +1,94 @@
+{
+  "tipo": "documento_politica",
+  "nombre": "estrategia_experimental",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "/home/claude/ps/salidas/2026-11-28_politica-s_885a99179b18/extraidos/politica/estrategia_experimental.yaml",
+        "sha256": "b1dbbf059077a074f3a7679248eed6bd8865c91f771a4f55747e055338d30019",
+        "bytes": 8896
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e01b_preregistro.py",
+      "sha256": "e05971a6b384eba27237e90992729db13e06fdc01de0f23809f2e33f7db88891"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-codigo-e01b-preregistro-py-8fab6067"
+    ]
+  },
+  "simple": "Estrategia preregistrada: 30 corredores en 3 oleadas (meses [0, 6, 12]), seguimiento hasta el mes +48, cortes [-1, 6, 12, 24, 36, 48], reglas de decisión ['RD1_implementacion', 'RD2_desplazamiento', 'RD3_escalamiento'].",
+  "experto": "Estimador: DiD escalonado tipo Callaway-Sant'Anna, comparación con nunca tratados, base de 12 meses, agregación por tiempo relativo, en razón (multiplicativo). Escenarios ['nulo', 'beneficio', 'adverso', 'interferencia']; principal interferencia. Implementación: {'fraccion_con_falla_inicial': 0.2, 'fraccion_sin_efecto_permanente': 0.05, 'inspeccion_meses_tras_entrada': 6, 'reparacion_meses_tras_inspeccion': 3, 'nota': 'La falla de obra la observa el monitoreo (G3). Los corredores con falla se reparan; en una parte la reparación no funciona y quedan sin efecto.'}. Costos: {'inversion_por_km': 4000000, 'mantenimiento_por_km_anual': 300000, 'reparacion_por_km': 1000000, 'ampliacion_calles_vecinas_por_km_de_corredor': 1500000}. Justificación de la selección: Razón de política: el programa se dirige a donde el problema es mayor (más robos, menos verde, peores banquetas). Razón estadística: con más robos de base el cambio porcentual se mide con más precisión. Costo metodológico: los elegidos no se parecen al resto (sesgo de selección) y, como se eligen en un momento de muchos robos, tienden a bajar solos (regresión a la media). Por eso se evalúa con diferencias en diferencias contra corredores de comparación, con base de 12 meses, prueba de tendencias previas y una asignación aleatoria de referencia.",
+  "indicador": null,
+  "implicacion": "Los resultados de la corrida dependen de este documento; si se edita después, su huella cambia y con ella la de todo lo que depende de él.",
+  "limites": "El pipeline revisa la estructura del documento, no su validez teórica. Programa ficticio con resultados simulados. Riesgos declarados: Regresión a la media por seleccionar corredores con muchos robos de base. | Pocos conglomerados por oleada (10): la inferencia se hace por corredor. | Interferencia: las calles vecinas de tratados se excluyen como controles. | La ampliación a calles vecinas (RD2) cambia el tratamiento de esas calles: después de ella, D1 mide desplazamiento menos el efecto de la ampliación.",
+  "padres": [
+    "fdo-codigo-e01b-preregistro-py-8fab6067"
+  ],
+  "padres_json": [
+    "fdo-codigo-e01b-preregistro-py-8fab6067.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "extraidos/politica/estrategia_experimental.yaml",
+      "sha256": "b1dbbf059077a074f3a7679248eed6bd8865c91f771a4f55747e055338d30019",
+      "bytes": 8896
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": {
+    "P1": {
+      "enunciado": "En el escenario beneficio, el ATT final estimado es <= -10%",
+      "estado": "pendiente"
+    },
+    "P2": {
+      "enunciado": "Tendencias previas: el efecto placebo promedio de los 12 meses previos no es significativo al 10% (escenario principal, corte final)",
+      "estado": "pendiente"
+    },
+    "P3": {
+      "enunciado": "El IC 90% del ATT final contiene el ATT verdadero (escenario principal)",
+      "estado": "pendiente"
+    },
+    "P4": {
+      "enunciado": "En el seguimiento 3 (primera revisión de RD2, antes de cualquier ajuste) se detecta aumento en calles vecinas 0-500 m (IC 90% excluye 0 hacia arriba)",
+      "estado": "pendiente"
+    },
+    "P5": {
+      "enunciado": "En el escenario nulo el IC 90% del ATT final contiene 0",
+      "estado": "pendiente"
+    },
+    "P6": {
+      "enunciado": "Bajo selección por necesidad, el estimador ingenuo tratados-vs-no-tratados tiene un error absoluto mayor que el del DiD",
+      "estado": "pendiente"
+    },
+    "P7": {
+      "enunciado": "El error del DiD frente al ATT verdadero (que incluye corredores sin efecto) es menor a 5 puntos porcentuales",
+      "estado": "pendiente"
+    },
+    "P8": {
+      "enunciado": "Si RD2 se activó: en la ventana posterior al ajuste el efecto estimado en calles vecinas es menor que el que activó la regla y su IC 90% incluye 0 o es negativo",
+      "estado": "pendiente"
+    },
+    "P9": {
+      "enunciado": "Mecanismo: el flujo peatonal en los corredores aumenta (IC 90% de I1 excluye 0 hacia arriba) en el corte final",
+      "estado": "pendiente"
+    }
+  },
+  "acceso": "abierto",
+  "licencia": "CC-BY 4.0 (equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-documento_politica-estrategia-experimental-4d606302",
+  "id": "cartovisor:PS:r03:documento_politica:estrategia-experimental",
+  "pid": "urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04",
+  "huella": "4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04"
+}

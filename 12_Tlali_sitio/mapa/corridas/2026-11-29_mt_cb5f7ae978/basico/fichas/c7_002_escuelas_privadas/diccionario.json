@@ -1,0 +1,49 @@
+{
+  "campos": [
+    {
+      "campo_origen": "nombre",
+      "campo_entrega": "nombre",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "domicilio",
+      "campo_entrega": "domicilio",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 36,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "colonia",
+      "campo_entrega": "colonia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 11,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "alcaldia",
+      "campo_entrega": "alcaldia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 11,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    }
+  ],
+  "declaraciones_documentales": [],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

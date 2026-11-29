@@ -1,0 +1,91 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c4_032_rtp_paradas",
+ "titulo": "Ubicación de rutas y paradas de la Red de Transporte de Pasajeros — RTP_paradas",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C4-032",
+  "paquete": "C4_procesados.zip",
+  "paquete_sha256": "718b599be50df9bf5166e768a3204195098e19257a0d5f48b781391e55796754",
+  "gpkg": "capas/c4_032_rtp_paradas/c4_032_rtp_paradas.gpkg",
+  "gpkg_sha256": "bc948d912ef8a1718f0ef817403be5ac3e7a591084eb6c2bbdf5479160bcce7b",
+  "geojson": "capas/c4_032_rtp_paradas/c4_032_rtp_paradas.geojson",
+  "geojson_sha256": "25738810595bf3a4033b1727b795acf918f476b2cee0baaa31979ec2326fc15d",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/rutas-de-rtp",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 0.069,
+   "desviacion_maxima_declarada_m": 0.0
+  }
+ ],
+ "simple": "Ubicación de rutas y paradas de la Red de Transporte de Pasajeros — RTP_paradas: 8,132 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C4-032 v1.0.0 (capas/c4_032_rtp_paradas/c4_032_rtp_paradas.gpkg); dibujo completo; atributos originales por registro_id.",
+ "limites": "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición. Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c4_032_rtp_paradas/ficha.html",
+   "sha256": "d5b1e2719282d0d7625ffa3d72795847e6496c0b07a9ca9d49538570fb1cec39",
+   "bytes": 4810
+  },
+  {
+   "ruta": "basico/fichas/c4_032_rtp_paradas/metadata.json",
+   "sha256": "15ba6838a80bda3f170dccb955a755206a82de5fdc9a594e8f9cfd34166b71d5",
+   "bytes": 5393
+  },
+  {
+   "ruta": "basico/fichas/c4_032_rtp_paradas/diccionario.json",
+   "sha256": "616eb086444d4ab82c194cff4d0b1f715c956801c3c5cb3a5c74cf3e0ba058c7",
+   "bytes": 13538
+  },
+  {
+   "ruta": "basico/geometrias/c4_032_rtp_paradas.js",
+   "sha256": "4e995782a86972bb33f894a4f418caa90734b37863d33e11e9c77b4ee0381f5a",
+   "bytes": 1233771
+  },
+  {
+   "ruta": "basico/atributos/c4_032_rtp_paradas.js",
+   "sha256": "e5052b09c044f0f78532ea43c0fee44b238c52d614d312c26ba7fa4099422450",
+   "bytes": 1779662
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c4_032_rtp_paradas",
+ "pid": "urn:x-cartovisor:fdo:sha256:45a02d739ee46eb81a51520f6ffb731361c824315b302a5991da5f973f06797e",
+ "huella": "45a02d739ee46eb81a51520f6ffb731361c824315b302a5991da5f973f06797e",
+ "creado": "2026-11-29T05:04:34-06:00"
+}

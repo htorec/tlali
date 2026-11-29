@@ -1,0 +1,112 @@
+{
+  "tipo": "prueba",
+  "nombre": "herencia_etapas",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "salidas/2026-11-27_politica-s_e289d07417e8.zip",
+        "sha256": "d6d8265b41453c441460edb12517f4ac696a92bfba4d0d72f774801a04697968",
+        "bytes": 13201050
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e00_heredar.py",
+      "sha256": "ccbf7d412f141678fe4f41f0ff150f0b3ceb7271a8f379acf2943103927be939"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-armonizacion-celdas-covariables-300m-234fada3",
+      "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+      "fdo-fuente-alcaldias-50548997",
+      "fdo-fuente-areas-verdes-5ec5c870",
+      "fdo-fuente-banquetas-a43470e3",
+      "fdo-fuente-dsm-csv-6cf0c0e7",
+      "fdo-fuente-dw-dir-fefdaa70",
+      "fdo-fuente-fgj-2022-77d19d7f",
+      "fdo-fuente-fgj-2023-c82746c7",
+      "fdo-fuente-marginalidad-990722bc",
+      "fdo-fuente-mercados-2149da38",
+      "fdo-fuente-metro-e258ef68",
+      "fdo-fuente-metrobus-19efffbf",
+      "fdo-fuente-ndvi-dir-a432f3e2",
+      "fdo-fuente-red-primaria-ca9ec959",
+      "fdo-fuente-vialidades-5722f445",
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-codigo-e00-heredar-py-27f872f9"
+    ]
+  },
+  "simple": "Se reutilizaron, sin cambios, las etapas extraer, unificar, aglomerar de la corrida 2026-11-27_politica-s_e289d07417e8: 17 FDO y 10 archivos, todos verificados por su huella.",
+  "experto": "{\"origen\": \"2026-11-27_politica-s_e289d07417e8.zip\", \"origen_sha256\": \"d6d8265b41453c441460edb12517f4ac696a92bfba4d0d72f774801a04697968\", \"etapas\": [\"extraer\", \"unificar\", \"aglomerar\"], \"carpetas\": [\"extraidos\", \"unificados\", \"corredores\"], \"fdos_heredados\": 17, \"archivos_copiados\": 10, \"releases_heredados\": [\"PS_r01\"], \"codigo_identico_al_actual\": {\"e01_extraer.py\": false, \"e02_unificar_panel_real.py\": true, \"e03_corredores.py\": true}, \"problemas\": []}",
+  "indicador": {
+    "fdos_heredados": 17,
+    "archivos": 10,
+    "verificacion": "sin problemas"
+  },
+  "implicacion": "Los datos reales procesados (panel 300 m, corredores) son exactamente los mismos de la corrida anterior; lo nuevo empieza en el análisis.",
+  "limites": "Los FDO heredados conservan su release original. El código actual de e01_extraer.py difiere del que los produjo; la versión original está en historico/PS_r01.",
+  "padres": [
+    "fdo-armonizacion-celdas-covariables-300m-234fada3",
+    "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+    "fdo-fuente-alcaldias-50548997",
+    "fdo-fuente-areas-verdes-5ec5c870",
+    "fdo-fuente-banquetas-a43470e3",
+    "fdo-fuente-dsm-csv-6cf0c0e7",
+    "fdo-fuente-dw-dir-fefdaa70",
+    "fdo-fuente-fgj-2022-77d19d7f",
+    "fdo-fuente-fgj-2023-c82746c7",
+    "fdo-fuente-marginalidad-990722bc",
+    "fdo-fuente-mercados-2149da38",
+    "fdo-fuente-metro-e258ef68",
+    "fdo-fuente-metrobus-19efffbf",
+    "fdo-fuente-ndvi-dir-a432f3e2",
+    "fdo-fuente-red-primaria-ca9ec959",
+    "fdo-fuente-vialidades-5722f445",
+    "fdo-poligonos-corredores-candidatos-65b234b5",
+    "fdo-codigo-e00-heredar-py-27f872f9"
+  ],
+  "padres_json": [
+    "fdo-armonizacion-celdas-covariables-300m-234fada3.json",
+    "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61.json",
+    "fdo-fuente-alcaldias-50548997.json",
+    "fdo-fuente-areas-verdes-5ec5c870.json",
+    "fdo-fuente-banquetas-a43470e3.json",
+    "fdo-fuente-dsm-csv-6cf0c0e7.json",
+    "fdo-fuente-dw-dir-fefdaa70.json",
+    "fdo-fuente-fgj-2022-77d19d7f.json",
+    "fdo-fuente-fgj-2023-c82746c7.json",
+    "fdo-fuente-marginalidad-990722bc.json",
+    "fdo-fuente-mercados-2149da38.json",
+    "fdo-fuente-metro-e258ef68.json",
+    "fdo-fuente-metrobus-19efffbf.json",
+    "fdo-fuente-ndvi-dir-a432f3e2.json",
+    "fdo-fuente-red-primaria-ca9ec959.json",
+    "fdo-fuente-vialidades-5722f445.json",
+    "fdo-poligonos-corredores-candidatos-65b234b5.json",
+    "fdo-codigo-e00-heredar-py-27f872f9.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "herencia.json",
+      "sha256": "b1d440d24a2bd451bf5e13662c9824cbf0cc99134fc47797e2f4e3d8a9974cfd",
+      "bytes": 533
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-prueba-herencia-etapas-bd9684a5",
+  "id": "cartovisor:PS:r03:prueba:herencia-etapas",
+  "pid": "urn:x-cartovisor:fdo:sha256:bd9684a51267c802e7e7dc75e15a09ce3759e392051744bb281da1f332e2fccb",
+  "huella": "bd9684a51267c802e7e7dc75e15a09ce3759e392051744bb281da1f332e2fccb"
+}

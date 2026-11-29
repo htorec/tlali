@@ -1,0 +1,63 @@
+{
+  "tipo": "prueba",
+  "nombre": "prueba_P5",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e09_envolver.py",
+      "sha256": "593f73e6852f352ce0ff4254692002c922f19d92a8e151d50aa1ab84721a5c13"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-codigo-glosario-py-03167f18"
+    ]
+  },
+  "simple": "P5 APROBADA: Si el programa no hiciera nada, el método no inventaría un efecto.",
+  "experto": "Enunciado preregistrado: En el escenario nulo el IC 90% del ATT final contiene 0. Evidencia: nulo: IC90 [-9.4, 5.9] · Batería (nulo): falsos positivos 10%.",
+  "indicador": {
+    "estado": "aprobada"
+  },
+  "implicacion": "Una prueba fallida se reporta como fallida; no se ajustan parámetros para que pase.",
+  "limites": "Calificación sobre la corrida oficial con datos simulados (semilla preregistrada).",
+  "padres": [
+    "fdo-resultado-efecto-programa-final-cc48bf16",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-prueba-bateria-calibracion-did-4757608f",
+    "fdo-codigo-e09-envolver-py-e2933b6a",
+    "fdo-codigo-glosario-py-03167f18"
+  ],
+  "padres_json": [
+    "fdo-resultado-efecto-programa-final-cc48bf16.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-prueba-bateria-calibracion-did-4757608f.json",
+    "fdo-codigo-e09-envolver-py-e2933b6a.json",
+    "fdo-codigo-glosario-py-03167f18.json"
+  ],
+  "salidas": [],
+  "parametros": {},
+  "prueba_falsable": {
+    "enunciado": "En el escenario nulo el IC 90% del ATT final contiene 0",
+    "estado": "aprobada",
+    "evidencia": "nulo: IC90 [-9.4, 5.9]"
+  },
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:46:31-06:00",
+  "fdo_id": "fdo-prueba-prueba-p5-a95e950b",
+  "id": "cartovisor:PS:r03:prueba:prueba-p5",
+  "pid": "urn:x-cartovisor:fdo:sha256:a95e950b521bc722b96e6a6e3a2c86a08954b2c0fb86538b3395cec6297cdede",
+  "huella": "a95e950b521bc722b96e6a6e3a2c86a08954b2c0fb86538b3395cec6297cdede"
+}

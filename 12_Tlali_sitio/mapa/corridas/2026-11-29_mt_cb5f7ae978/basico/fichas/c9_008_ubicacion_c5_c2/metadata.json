@@ -1,0 +1,114 @@
+{
+  "id": "c9_008_ubicacion_c5_c2",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c9_008_ubicacion_c5_c2",
+  "version": "1.0.0",
+  "clave_inventario": "C9-008",
+  "fila_excel": 252,
+  "titulo_inventario": "Ubicación C5 y C2",
+  "titulo_portal": "Ubicación C5 y C2",
+  "tema": "9. SSC y C5: sectores, incidencia, incidentes y respuesta",
+  "subtema": "Infraestructura C5",
+  "descripcion_oficial": "Ubicación del Centro de Comando, Control, Cómputo, Comunicaciones y Contacto Ciudadano (C5) y Centros de Comando y Control (C2) de la Ciudad de México.\n\n",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/ubicacion_c5_c2",
+  "productor": "Agencia Digital de Innovación Pública (ADIP)",
+  "organizacion": "Agencia Digital de Innovación Pública (ADIP)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:36.062134+00:00",
+      "2026-11-19T00:27:36.085684+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:43:33.799661",
+    "metadata_modified": "2026-09-01T23:09:19.417256",
+    "version_declarada": null,
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C9-008",
+    "modo": "archivo",
+    "ruta": "extraidos/C9-008/24037d61-488c-4f3c-967e-129eb23a05ef/ubicacion_c5_c2/ubicacion_c5_c2.shp",
+    "recurso": "24037d61-488c-4f3c-967e-129eb23a05ef",
+    "id": "c9_008_ubicacion_c5_c2"
+  },
+  "entrada_sha256": "580f9e874ba7367780810fbab843b88f0af2a306fe6738ce52f5b50c1dbc1a2d",
+  "recursos_originales": [
+    {
+      "clave": "C9-008",
+      "fila_excel": 252,
+      "tema": "9. SSC y C5: sectores, incidencia, incidentes y respuesta",
+      "titulo_conjunto": "Ubicación C5 y C2",
+      "id_conjunto": "6465113c-ebc9-4157-97b0-b8039855d5fb",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/ubicacion_c5_c2",
+      "id_recurso": "53b6a31e-6fd0-4a72-aca9-b8a703789a81",
+      "nombre_recurso": "Ubicacion C5 C2",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 962,
+      "url": "https://datos.cdmx.gob.mx/dataset/6465113c-ebc9-4157-97b0-b8039855d5fb/resource/53b6a31e-6fd0-4a72-aca9-b8a703789a81/download/53b6a31e-6fd0-4a72-aca9-b8a703789a81.csv",
+      "ruta": "entradas/C9-008/53b6a31e-6fd0-4a72-aca9-b8a703789a81.csv",
+      "estado": "descargado",
+      "bytes": 962,
+      "tamano_coincide_ficha": true,
+      "sha256": "8bb5a1c718bb932a7bde2b801d20e8e0bf10b3ad179f8994fdcd45fddadb3e36",
+      "md5": "1bad113fe593f3fa3e80fff69c28c689",
+      "fecha_recepcion_utc": "2026-11-19T00:27:36.062134+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "69642c67656f5f706f696e74"
+    },
+    {
+      "clave": "C9-008",
+      "fila_excel": 252,
+      "tema": "9. SSC y C5: sectores, incidencia, incidentes y respuesta",
+      "titulo_conjunto": "Ubicación C5 y C2",
+      "id_conjunto": "6465113c-ebc9-4157-97b0-b8039855d5fb",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/ubicacion_c5_c2",
+      "id_recurso": "24037d61-488c-4f3c-967e-129eb23a05ef",
+      "nombre_recurso": "Ubicación C5 y C2 ",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1578,
+      "url": "https://datos.cdmx.gob.mx/dataset/6465113c-ebc9-4157-97b0-b8039855d5fb/resource/24037d61-488c-4f3c-967e-129eb23a05ef/download/24037d61-488c-4f3c-967e-129eb23a05ef.zip",
+      "ruta": "entradas/C9-008/24037d61-488c-4f3c-967e-129eb23a05ef.zip",
+      "estado": "descargado",
+      "bytes": 1578,
+      "tamano_coincide_ficha": true,
+      "sha256": "18887fa59ba43bd971aebc5d023ecad28860022b78683e25e03932c0c91bf6ca",
+      "md5": "1171941d96a3d87e4a226b43f853ce53",
+      "fecha_recepcion_utc": "2026-11-19T00:27:36.085684+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000008003102"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "_id": "id",
+    "id": "id_2",
+    "g_pnt_2": "g_pnt_2",
+    "geo_shp": "geo_shp",
+    "color": "color",
+    "alcaldi": "alcaldi",
+    "region": "region",
+    "long": "long",
+    "label": "label",
+    "lat": "lat",
+    "nombre": "nombre"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

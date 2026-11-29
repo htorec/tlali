@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "politica_s.js",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/tlali_fuente/politica_s.js»: comportamiento, tablero, gráficas, mapa y anclas a FDO de la sección Evalúa del sitio Tlali",
+  "experto": "315 líneas; SHA-256 d1de2a5248d8e8f8147bb41e5220204f678e8ac9d6456a83a291ff1cb5a1cde3; copia en codigo_usado/codigo/tlali_fuente/politica_s.js.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/tlali_fuente/politica_s.js",
+      "sha256": "d1de2a5248d8e8f8147bb41e5220204f678e8ac9d6456a83a291ff1cb5a1cde3",
+      "bytes": 37097
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/tlali_fuente/politica_s.js",
+    "lineas": 315
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-politica-s-js-504cc5ea",
+  "id": "cartovisor:PS:r03:codigo:politica-s-js",
+  "pid": "urn:x-cartovisor:fdo:sha256:504cc5eab17b9964d03c6a76fa7e219564873e258bdb53813b2bd1d93e654e1f",
+  "huella": "504cc5eab17b9964d03c6a76fa7e219564873e258bdb53813b2bd1d93e654e1f"
+}

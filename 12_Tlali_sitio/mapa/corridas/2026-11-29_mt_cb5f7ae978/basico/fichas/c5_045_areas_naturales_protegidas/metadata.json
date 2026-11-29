@@ -1,0 +1,117 @@
+{
+  "id": "c5_045_areas_naturales_protegidas",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c5_045_areas_naturales_protegidas",
+  "version": "1.0.0",
+  "clave_inventario": "C5-045",
+  "fila_excel": 155,
+  "titulo_inventario": "Áreas naturales protegidas",
+  "titulo_portal": "Áreas naturales protegidas",
+  "tema": "5. Suelo, arbolado y vegetación (SEDEMA)",
+  "subtema": "Suelo de conservación y ANP",
+  "descripcion_oficial": "En esta base podrás encontrar información sobre las áreas naturales protegidas en la Ciudad de México, su ubicación, superficie, categoría, tipo de suelo y nombre. \n\n",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/areas-naturales-protegidas",
+  "productor": "Secretaría del Medio Ambiente (SEDEMA)",
+  "organizacion": "Secretaría del Medio Ambiente (SEDEMA)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:28.586441+00:00",
+      "2026-11-19T00:27:29.048675+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:40:26.825579",
+    "metadata_modified": "2026-09-02T22:48:23.124690",
+    "version_declarada": null,
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C5-045",
+    "modo": "archivo",
+    "ruta": "extraidos/C5-045/608b2b3c-0490-4557-80a0-633ac3cf8458/areas_naturales_protegidas/areas_naturales_protegidas.shp",
+    "recurso": "608b2b3c-0490-4557-80a0-633ac3cf8458",
+    "id": "c5_045_areas_naturales_protegidas"
+  },
+  "entrada_sha256": "4be2ada62e9d629b87438f2f0922a31418628f90de2a74d2b3d7bdd5664e141b",
+  "recursos_originales": [
+    {
+      "clave": "C5-045",
+      "fila_excel": 155,
+      "tema": "5. Suelo, arbolado y vegetación (SEDEMA)",
+      "titulo_conjunto": "Áreas naturales protegidas",
+      "id_conjunto": "24d27511-1705-4bd2-a0b2-e23fa6e8470d",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/areas-naturales-protegidas",
+      "id_recurso": "608b2b3c-0490-4557-80a0-633ac3cf8458",
+      "nombre_recurso": "Áreas Naturales Protegidas ",
+      "formato_declarado": "ZIP",
+      "bytes_declarados": 132606,
+      "url": "https://datos.cdmx.gob.mx/dataset/24d27511-1705-4bd2-a0b2-e23fa6e8470d/resource/608b2b3c-0490-4557-80a0-633ac3cf8458/download/608b2b3c-0490-4557-80a0-633ac3cf8458.zip",
+      "ruta": "entradas/C5-045/608b2b3c-0490-4557-80a0-633ac3cf8458.zip",
+      "estado": "descargado",
+      "bytes": 132606,
+      "tamano_coincide_ficha": true,
+      "sha256": "79ce14290a10d6ab6ba97ee97b52ea8a7001474442493e93fdea71cf8397c775",
+      "md5": "9feb5ea0957a3271e60653fea0de25e5",
+      "fecha_recepcion_utc": "2026-11-19T00:27:28.586441+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000008001002"
+    },
+    {
+      "clave": "C5-045",
+      "fila_excel": 155,
+      "tema": "5. Suelo, arbolado y vegetación (SEDEMA)",
+      "titulo_conjunto": "Áreas naturales protegidas",
+      "id_conjunto": "24d27511-1705-4bd2-a0b2-e23fa6e8470d",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/areas-naturales-protegidas",
+      "id_recurso": "6173e973-3d60-407c-bbda-c7df8641a7c3",
+      "nombre_recurso": "Areas Naturales Protegidas",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 449305,
+      "url": "https://datos.cdmx.gob.mx/dataset/24d27511-1705-4bd2-a0b2-e23fa6e8470d/resource/6173e973-3d60-407c-bbda-c7df8641a7c3/download/6173e973-3d60-407c-bbda-c7df8641a7c3.csv",
+      "ruta": "entradas/C5-045/6173e973-3d60-407c-bbda-c7df8641a7c3.csv",
+      "estado": "descargado",
+      "bytes": 449305,
+      "tamano_coincide_ficha": true,
+      "sha256": "c805b052bd340ed2cb9ee42b62403b44ea253a191339af5e6ad8e45e0f27a5e3",
+      "md5": "3931abc06d352c899183457db79da2dc",
+      "fecha_recepcion_utc": "2026-11-19T00:27:29.048675+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "69642c67656f5f706f696e74"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "_id": "id",
+    "id": "id_2",
+    "g_pnt_2": "g_pnt_2",
+    "geo_shp": "geo_shp",
+    "taxonom": "taxonom",
+    "fenomen": "fenomen",
+    "fech_dc": "fech_dc",
+    "categor": "categor",
+    "suelo": "suelo",
+    "nombre": "nombre",
+    "fuente": "fuente",
+    "magni_n": "magni_n",
+    "magn_nm": "magn_nm"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "14 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

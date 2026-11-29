@@ -1,0 +1,98 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c3_026_uso_de_suelo",
+ "titulo": "Uso de suelo — uso-de-suelo",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C3-026",
+  "paquete": "C3_procesados.zip",
+  "paquete_sha256": "05a8055ee79fb1d0e972d967db90ce0c494ed886bee214a9921d9f6a043a8297",
+  "gpkg": "capas/c3_026_uso_de_suelo/c3_026_uso_de_suelo.gpkg",
+  "gpkg_sha256": "a33151dc0d1d6a0d6662b1d3aecfe580fb6976edc63b28abe3b1c2d0d816fa72",
+  "geojson": "capas/c3_026_uso_de_suelo/c3_026_uso_de_suelo.geojson",
+  "geojson_sha256": "71a43149f07e90558db40162ef5c9d4f5e6468a7111670c16ca8ed414feb7e8c",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/uso-de-suelo",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "simplificacion",
+   "tolerancia_m": 1.0,
+   "crs": "EPSG:32614",
+   "preserva_topologia_por_registro": true,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 0.072,
+   "desviacion_maxima_declarada_m": 2.0
+  }
+ ],
+ "simple": "Uso de suelo — uso-de-suelo: 11,750 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C3-026 v1.0.0 (capas/c3_026_uso_de_suelo/c3_026_uso_de_suelo.gpkg); dibujo simplificado; atributos originales por registro_id.",
+ "limites": "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición. Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana. SHP:11750 puntos; CSV:1216028 filas. Son alcances distintos. Ver decision del usuario, no se unieron por orden ni se presentó SHP como base catastral completa. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c3_026_uso_de_suelo/ficha.html",
+   "sha256": "4227ce48590cb5d0ccf8b6f4b502f4ac19a3381cec64357bba3d7e24fa5512eb",
+   "bytes": 5463
+  },
+  {
+   "ruta": "basico/fichas/c3_026_uso_de_suelo/metadata.json",
+   "sha256": "905d03f2fd5939bae2e4a37c89ca9b80d5ebedbe9aa1153f99756267e1b07c7a",
+   "bytes": 5850
+  },
+  {
+   "ruta": "basico/fichas/c3_026_uso_de_suelo/diccionario.json",
+   "sha256": "801d3069c2a474ee76df097aaad6a1a432ea310ca05744fcb6ea062f6be2e98d",
+   "bytes": 5301
+  },
+  {
+   "ruta": "basico/geometrias/c3_026_uso_de_suelo.js",
+   "sha256": "a426adf6c61bcd06e8d4d637b658b1645413dbd39c70be3eecd870f00ad6f582",
+   "bytes": 1783564
+  },
+  {
+   "ruta": "basico/atributos/c3_026_uso_de_suelo.js",
+   "sha256": "cf64f528ad706f263d1ba843012c7e8ffa06cad550b9e98735c074690fc378a5",
+   "bytes": 5907942
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c3_026_uso_de_suelo",
+ "pid": "urn:x-cartovisor:fdo:sha256:77aa02fc964d7d0912570d41789fd26f43c64d8125d7e1697f217dc26c769ab3",
+ "huella": "77aa02fc964d7d0912570d41789fd26f43c64d8125d7e1697f217dc26c769ab3",
+ "creado": "2026-11-29T05:03:51-06:00"
+}

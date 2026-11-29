@@ -1,0 +1,65 @@
+{
+  "tipo": "reporte",
+  "nombre": "paquete_consumo_visor",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "mixed",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e10_paquete_visor.py",
+      "sha256": "24c31fcd8fa3ca613f73c991b462ff4c7121e64d9de7b398f799bf345bf81a84"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-prueba-integridad-cadena-fdo-4f25f21d",
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-resultado-efecto-por-geometria-c9fb56bb",
+      "fdo-codigo-e10-paquete-visor-py-0cb3f303"
+    ]
+  },
+  "simple": "Paquete para el visor con 51 capas y tablas (reales y simuladas), cada una ligada a su FDO.",
+  "experto": "153 archivos con SHA-256; formato de consumo de la serie I (catálogo, contrato, DAG, leyendas, manifiesto).",
+  "indicador": null,
+  "implicacion": "El visor puede integrar la política sin recalcular nada y mostrando de dónde viene cada capa.",
+  "limites": "ui_verified=false hasta que el visor entregue su recibo. Capas sintéticas deben llevar la etiqueta SIMULADO.",
+  "padres": [
+    "fdo-prueba-integridad-cadena-fdo-4f25f21d",
+    "fdo-resultado-efecto-programa-final-cc48bf16",
+    "fdo-resultado-efecto-por-geometria-c9fb56bb",
+    "fdo-codigo-e10-paquete-visor-py-0cb3f303"
+  ],
+  "padres_json": [
+    "fdo-prueba-integridad-cadena-fdo-4f25f21d.json",
+    "fdo-resultado-efecto-programa-final-cc48bf16.json",
+    "fdo-resultado-efecto-por-geometria-c9fb56bb.json",
+    "fdo-codigo-e10-paquete-visor-py-0cb3f303.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "consumo_visor/Tlali_Consumo_PoliticaS_PS_r03.zip",
+      "sha256": "d6a8240749cd8a75ed96bf72c12bd32f9f0a08764fcfba8458fdfd07c6d925f1",
+      "bytes": 1719565
+    },
+    {
+      "ruta": "consumo_visor/SHA256_ENTREGA.json",
+      "sha256": "1bf4d6e19e968532e8dc6d0af963d4a6b5e06ad91aaac793142763a68b733c2f",
+      "bytes": 241
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:46:33-06:00",
+  "fdo_id": "fdo-reporte-paquete-consumo-visor-033d58b5",
+  "id": "cartovisor:PS:r03:reporte:paquete-consumo-visor",
+  "pid": "urn:x-cartovisor:fdo:sha256:033d58b511f918dc98f1315cf91c244844d9b175a507ae5443c0612b564a2ef1",
+  "huella": "033d58b511f918dc98f1315cf91c244844d9b175a507ae5443c0612b564a2ef1"
+}

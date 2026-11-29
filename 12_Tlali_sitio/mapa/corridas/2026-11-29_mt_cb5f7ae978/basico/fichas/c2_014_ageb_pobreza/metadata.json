@@ -1,0 +1,107 @@
+{
+  "id": "c2_014_ageb_pobreza",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c2_014_ageb_pobreza",
+  "version": "1.0.0",
+  "clave_inventario": "C2-014",
+  "fila_excel": 28,
+  "titulo_inventario": "Índice de pobreza urbana por AGEB",
+  "titulo_portal": "Índice de pobreza urbana por AGEB",
+  "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+  "subtema": "Pobreza y marginación",
+  "descripcion_oficial": "Pobreza urbana por AGEB. La capa cuenta con información por AGEB del porcentaje de pobreza y pobreza extrema. La información permite identificar áreas urbanas en que la mayor parte de la población está en situación de pobreza.​",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/indice-de-pobreza-urbana-por-ageb",
+  "productor": "CONEVAL",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:22.435196+00:00",
+      "2026-11-19T00:27:22.763437+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:40:49.203848",
+    "metadata_modified": "2026-09-01T23:06:29.404669",
+    "version_declarada": "2015",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C2-014",
+    "modo": "archivo",
+    "ruta": "extraidos/C2-014/152c27cc-101b-424c-9803-49f02a380be8/pobreza_ageb/ageb_pobreza.shp",
+    "recurso": "152c27cc-101b-424c-9803-49f02a380be8",
+    "id": "c2_014_ageb_pobreza"
+  },
+  "entrada_sha256": "8f88fb31b1be517cc095ce3567ee8363dad150aee4db6bc62f87ca144168c18f",
+  "recursos_originales": [
+    {
+      "clave": "C2-014",
+      "fila_excel": 28,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Índice de pobreza urbana por AGEB",
+      "id_conjunto": "3aaeaed7-6336-4d33-a2f3-601db41b8ee3",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/indice-de-pobreza-urbana-por-ageb",
+      "id_recurso": "6c810cb5-547f-4005-a765-810e10085d0d",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 1820,
+      "url": "https://datos.cdmx.gob.mx/dataset/3aaeaed7-6336-4d33-a2f3-601db41b8ee3/resource/6c810cb5-547f-4005-a765-810e10085d0d/download/6c810cb5-547f-4005-a765-810e10085d0d.csv",
+      "ruta": "entradas/C2-014/6c810cb5-547f-4005-a765-810e10085d0d.csv",
+      "estado": "descargado",
+      "bytes": 1820,
+      "tamano_coincide_ficha": true,
+      "sha256": "c87ff71f0e18036697b9c8b8decbad438cb8a54ce039ec376d3a66a050be2dc5",
+      "md5": "75ea39702bbe5789d3e107e4932b7143",
+      "fecha_recepcion_utc": "2026-11-19T00:27:22.435196+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "efbbbf436c61766520537562"
+    },
+    {
+      "clave": "C2-014",
+      "fila_excel": 28,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Índice de pobreza urbana por AGEB",
+      "id_conjunto": "3aaeaed7-6336-4d33-a2f3-601db41b8ee3",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/indice-de-pobreza-urbana-por-ageb",
+      "id_recurso": "152c27cc-101b-424c-9803-49f02a380be8",
+      "nombre_recurso": "Índice de pobreza urbana por AGEB",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1454019,
+      "url": "https://datos.cdmx.gob.mx/dataset/3aaeaed7-6336-4d33-a2f3-601db41b8ee3/resource/152c27cc-101b-424c-9803-49f02a380be8/download/152c27cc-101b-424c-9803-49f02a380be8.zip",
+      "ruta": "entradas/C2-014/152c27cc-101b-424c-9803-49f02a380be8.zip",
+      "estado": "descargado",
+      "bytes": 1454019,
+      "tamano_coincide_ficha": true,
+      "sha256": "b9ce12707190dfd8a6f6189628d61963d34521660b5dc2171f05ee847bf8ae99",
+      "md5": "10529c7e71e5b18b0ca9bc89d30a482b",
+      "fecha_recepcion_utc": "2026-11-19T00:27:22.763437+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000001558"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "CVEGEO": "cvegeo",
+    "POBREZA": "pobreza",
+    "POBREZAEX": "pobrezaex",
+    "ID": "id"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

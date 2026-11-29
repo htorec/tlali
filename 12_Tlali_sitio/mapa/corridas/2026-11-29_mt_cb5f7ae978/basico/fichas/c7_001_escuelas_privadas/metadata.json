@@ -1,0 +1,113 @@
+{
+  "id": "c7_001_escuelas_privadas",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c7_001_escuelas_privadas",
+  "version": "1.0.0",
+  "clave_inventario": "C7-001",
+  "fila_excel": 196,
+  "titulo_inventario": "Escuelas privadas",
+  "titulo_portal": "Escuelas privadas",
+  "tema": "7. Educación y salud",
+  "subtema": "Educación",
+  "descripcion_oficial": "Esta base de datos muestra la ubicación de las escuelas privadas de la Ciudad de México. \n\n",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/escuelas-privadas",
+  "productor": "Secretaría de Gestión Integral de Riesgos y Protección Civil (SGIRPC)",
+  "organizacion": "Secretaría de Gestión Integral de Riesgos y Protección Civil",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:31.517596+00:00",
+      "2026-11-19T00:27:32.001521+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:38:29.407678",
+    "metadata_modified": "2026-09-01T22:38:11.805469",
+    "version_declarada": null,
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C7-001",
+    "modo": "archivo",
+    "ruta": "extraidos/C7-001/f43e9251-e060-427d-a8ba-ca04008aee7d/escuelas_privadas/escuelas_privadas.shp",
+    "recurso": "f43e9251-e060-427d-a8ba-ca04008aee7d",
+    "id": "c7_001_escuelas_privadas"
+  },
+  "entrada_sha256": "b71e39b9c8ac8966f9213854f2e3c44bf8783c9ce4a06ad4e8a2ce26311d88cb",
+  "recursos_originales": [
+    {
+      "clave": "C7-001",
+      "fila_excel": 196,
+      "tema": "7. Educación y salud",
+      "titulo_conjunto": "Escuelas privadas",
+      "id_conjunto": "6ab735f4-a764-449b-8e1e-f527f7fd304d",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/escuelas-privadas",
+      "id_recurso": "f43e9251-e060-427d-a8ba-ca04008aee7d",
+      "nombre_recurso": "Escuelas Privadas ",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 260792,
+      "url": "https://datos.cdmx.gob.mx/dataset/6ab735f4-a764-449b-8e1e-f527f7fd304d/resource/f43e9251-e060-427d-a8ba-ca04008aee7d/download/f43e9251-e060-427d-a8ba-ca04008aee7d.zip",
+      "ruta": "entradas/C7-001/f43e9251-e060-427d-a8ba-ca04008aee7d.zip",
+      "estado": "descargado",
+      "bytes": 260792,
+      "tamano_coincide_ficha": true,
+      "sha256": "374c6d87dcd40843fa506580f797c862f7882c37112106fbb1cc66c51f75cf0e",
+      "md5": "ebff27ecf9339d72d6fd1ca0823df7a4",
+      "fecha_recepcion_utc": "2026-11-19T00:27:31.517596+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000008003b9d"
+    },
+    {
+      "clave": "C7-001",
+      "fila_excel": 196,
+      "tema": "7. Educación y salud",
+      "titulo_conjunto": "Escuelas privadas",
+      "id_conjunto": "6ab735f4-a764-449b-8e1e-f527f7fd304d",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/escuelas-privadas",
+      "id_recurso": "72f904fb-3d44-48f4-a376-6aa635d06acc",
+      "nombre_recurso": "Escuelas Privadas",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 702640,
+      "url": "https://datos.cdmx.gob.mx/dataset/6ab735f4-a764-449b-8e1e-f527f7fd304d/resource/72f904fb-3d44-48f4-a376-6aa635d06acc/download/72f904fb-3d44-48f4-a376-6aa635d06acc.csv",
+      "ruta": "entradas/C7-001/72f904fb-3d44-48f4-a376-6aa635d06acc.csv",
+      "estado": "descargado",
+      "bytes": 702640,
+      "tamano_coincide_ficha": true,
+      "sha256": "62a62735a6211392bd5077dcbd8e413a0b1a45ffe022ddb6b6f1819fd6a31372",
+      "md5": "2c1163021d6dafa656d84899f7eb1e87",
+      "fecha_recepcion_utc": "2026-11-19T00:27:32.001521+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "6e6f6d6272652c6e6976656c"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "nombre": "nombre",
+    "nivel": "nivel",
+    "turno": "turno",
+    "sstnmnt": "sstnmnt",
+    "domicil": "domicil",
+    "ubicacn": "ubicacn",
+    "colonia": "colonia",
+    "alcaldi": "alcaldi"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición.",
+    "Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

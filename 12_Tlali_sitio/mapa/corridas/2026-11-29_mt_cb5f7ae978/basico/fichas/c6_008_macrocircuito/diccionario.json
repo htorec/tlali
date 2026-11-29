@@ -1,0 +1,120 @@
+{
+  "campos": [
+    {
+      "campo_origen": "Id",
+      "campo_entrega": "id",
+      "tipo_origen": "int32",
+      "tipo_entrega": "int32",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ID",
+          "definicion": "IDENTIFICADOR",
+          "documento": "entradas/C6-008/d476098f-5cf6-4234-8f2e-042c098be1b5.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Agua",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "macrocircuito",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Macrocircuito ",
+            "Descripción de capa": "Capa de información vectorial que muestra la línea del macrocircuito de distribución de agua para la Zona Metropolitana del Valle de México.",
+            "Etiqueta del campo o variable ": "ID",
+            "Descripció de Campo": "IDENTIFICADOR",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "Infraestru",
+      "campo_entrega": "infraestru",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "Infraestru",
+          "definicion": "ESTATUS DE INFRAESTRUCTURA",
+          "documento": "entradas/C6-008/d476098f-5cf6-4234-8f2e-042c098be1b5.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Agua",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "macrocircuito",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Macrocircuito ",
+            "Descripción de capa": "Capa de información vectorial que muestra la línea del macrocircuito de distribución de agua para la Zona Metropolitana del Valle de México.",
+            "Etiqueta del campo o variable ": "Infraestru",
+            "Descripció de Campo": "ESTATUS DE INFRAESTRUCTURA",
+            "Tipo de dato\n": "Alfanumérico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "ID",
+      "definicion": "IDENTIFICADOR",
+      "documento": "entradas/C6-008/d476098f-5cf6-4234-8f2e-042c098be1b5.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "macrocircuito",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Macrocircuito ",
+        "Descripción de capa": "Capa de información vectorial que muestra la línea del macrocircuito de distribución de agua para la Zona Metropolitana del Valle de México.",
+        "Etiqueta del campo o variable ": "ID",
+        "Descripció de Campo": "IDENTIFICADOR",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "Infraestru",
+      "definicion": "ESTATUS DE INFRAESTRUCTURA",
+      "documento": "entradas/C6-008/d476098f-5cf6-4234-8f2e-042c098be1b5.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "macrocircuito",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Macrocircuito ",
+        "Descripción de capa": "Capa de información vectorial que muestra la línea del macrocircuito de distribución de agua para la Zona Metropolitana del Valle de México.",
+        "Etiqueta del campo o variable ": "Infraestru",
+        "Descripció de Campo": "ESTATUS DE INFRAESTRUCTURA",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

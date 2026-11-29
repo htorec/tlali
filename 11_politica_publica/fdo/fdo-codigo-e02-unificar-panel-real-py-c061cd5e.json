@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "e02_unificar_panel_real.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/e02_unificar_panel_real.py»: e02_unificar_panel_real.py · panel real 2022-2023 y covariables por cuadro de 300 m.",
+  "experto": "201 líneas; SHA-256 2e1b8ad53aaf6971d24e0a285a14ca59954f1a2c4e515017b26995855d778e32; copia en codigo_usado/codigo/pipeline/e02_unificar_panel_real.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/e02_unificar_panel_real.py",
+      "sha256": "2e1b8ad53aaf6971d24e0a285a14ca59954f1a2c4e515017b26995855d778e32",
+      "bytes": 12482
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/e02_unificar_panel_real.py",
+    "lineas": 201
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-e02-unificar-panel-real-py-c061cd5e",
+  "id": "cartovisor:PS:r03:codigo:e02-unificar-panel-real-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:c061cd5e2a3c752016ad4f8682e45a645669e7e3df34195d89eae2c1725a18c0",
+  "huella": "c061cd5e2a3c752016ad4f8682e45a645669e7e3df34195d89eae2c1725a18c0"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "c8_022_kernel_ince",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c8_022_kernel_ince",
+  "version": "1.0.0",
+  "clave_inventario": "C8-022",
+  "fila_excel": 237,
+  "titulo_inventario": "Incendios forestales en Ciudad de México",
+  "titulo_portal": "Incendios forestales en Ciudad de México",
+  "tema": "8. Protección civil: riesgos y vulnerabilidades",
+  "subtema": "Peligros y vulnerabilidad (IPDP)",
+  "descripcion_oficial": "Densidad de incendios forestalesa partir de la serie histórica anual de incendios del periodo 2010 al 2017, en la Ciudad de México.",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/incendios-forestales-en-ciudad-de-mexico",
+  "productor": "CONAFOR",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:35.177778+00:00",
+      "2026-11-19T00:27:35.637742+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:44:05.175667",
+    "metadata_modified": "2026-09-01T23:06:56.371984",
+    "version_declarada": "2020",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [
+      "2010",
+      "2017"
+    ],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C8-022",
+    "modo": "archivo",
+    "ruta": "extraidos/C8-022/fc1f910f-361b-4afd-a167-b4cac0407da3/kernel_ince.shp",
+    "recurso": "fc1f910f-361b-4afd-a167-b4cac0407da3",
+    "id": "c8_022_kernel_ince"
+  },
+  "entrada_sha256": "4e86ae0d354de654a1f9a4520ef01b3c4bc64de7bed211717177e9fcab0c939b",
+  "recursos_originales": [
+    {
+      "clave": "C8-022",
+      "fila_excel": 237,
+      "tema": "8. Protección civil: riesgos y vulnerabilidades",
+      "titulo_conjunto": "Incendios forestales en Ciudad de México",
+      "id_conjunto": "6f392bd4-7bbd-434b-9736-800f0d240df7",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/incendios-forestales-en-ciudad-de-mexico",
+      "id_recurso": "8dd52073-d41b-4ff7-bcfc-f3e4325dab84",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 1604,
+      "url": "https://datos.cdmx.gob.mx/dataset/6f392bd4-7bbd-434b-9736-800f0d240df7/resource/8dd52073-d41b-4ff7-bcfc-f3e4325dab84/download/8dd52073-d41b-4ff7-bcfc-f3e4325dab84.csv",
+      "ruta": "entradas/C8-022/8dd52073-d41b-4ff7-bcfc-f3e4325dab84.csv",
+      "estado": "descargado",
+      "bytes": 1604,
+      "tamano_coincide_ficha": true,
+      "sha256": "273e486c6d6e3542d60694145178d158b89e604a5bc2e055aafd95d9e6f4307f",
+      "md5": "9946dd7b6cf4d9b0c76767edf85ab391",
+      "fecha_recepcion_utc": "2026-11-19T00:27:35.177778+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "436c61766520537562736973"
+    },
+    {
+      "clave": "C8-022",
+      "fila_excel": 237,
+      "tema": "8. Protección civil: riesgos y vulnerabilidades",
+      "titulo_conjunto": "Incendios forestales en Ciudad de México",
+      "id_conjunto": "6f392bd4-7bbd-434b-9736-800f0d240df7",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/incendios-forestales-en-ciudad-de-mexico",
+      "id_recurso": "fc1f910f-361b-4afd-a167-b4cac0407da3",
+      "nombre_recurso": "Incendios forestales en Ciudad de México",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 2438,
+      "url": "https://datos.cdmx.gob.mx/dataset/6f392bd4-7bbd-434b-9736-800f0d240df7/resource/fc1f910f-361b-4afd-a167-b4cac0407da3/download/fc1f910f-361b-4afd-a167-b4cac0407da3.zip",
+      "ruta": "entradas/C8-022/fc1f910f-361b-4afd-a167-b4cac0407da3.zip",
+      "estado": "descargado",
+      "bytes": 2438,
+      "tamano_coincide_ficha": true,
+      "sha256": "fec85de7ed5d14413d518f65d6a5c0d7aa129f8a256c1685a5e43b5a192690ac",
+      "md5": "3362550ec54f29d8d69770ca0053a221",
+      "fecha_recepcion_utc": "2026-11-19T00:27:35.637742+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000008005051"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "ID": "id",
+    "GRIDCODE": "gridcode",
+    "Valores": "valores"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Representa clases de densidad histórica 2010–2017, no puntos de incendios actuales.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

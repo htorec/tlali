@@ -1,0 +1,98 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c2_015_c_viviendas_ageb",
+ "titulo": "Características de las viviendas nivel AGEB (Censo 2020) — c_viviendas_ageb",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C2-015",
+  "paquete": "C2_procesados.zip",
+  "paquete_sha256": "c40a1ec7c8dfba7deb6f4ed150ede8f3dc6ae71cea589a8962d0d475223bf4f0",
+  "gpkg": "capas/c2_015_c_viviendas_ageb/c2_015_c_viviendas_ageb.gpkg",
+  "gpkg_sha256": "dcb763a8a27cdc8322fca37657d1ab79de5829863e6e277eb45e5d00d2e250d6",
+  "geojson": "capas/c2_015_c_viviendas_ageb/c2_015_c_viviendas_ageb.geojson",
+  "geojson_sha256": "8e0d5002efbbc9eee1e071de88e2b02f9ee56f33b89d6fa2c2e61fa5ed7bfd2d",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/caracteristicas-de-las-viviendas-nivel-ageb-censo-2020",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "simplificacion",
+   "tolerancia_m": 1.0,
+   "crs": "EPSG:32614",
+   "preserva_topologia_por_registro": true,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 1.576,
+   "desviacion_maxima_declarada_m": 2.0
+  }
+ ],
+ "simple": "Características de las viviendas nivel AGEB (Censo 2020) — c_viviendas_ageb: 2,431 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C2-015 v1.0.0 (capas/c2_015_c_viviendas_ageb/c2_015_c_viviendas_ageb.gpkg); dibujo simplificado; atributos originales por registro_id.",
+ "limites": "2 registros conservados en revision, fuera de la capa dibujable. No se inventó ubicación. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia. 2 registros en revisión no se dibujan.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c2_015_c_viviendas_ageb/ficha.html",
+   "sha256": "b7ec3e33e1c38fa5d1d52bea0177167e8e3722ac6412673718c0379f160d7828",
+   "bytes": 8646
+  },
+  {
+   "ruta": "basico/fichas/c2_015_c_viviendas_ageb/metadata.json",
+   "sha256": "9810d7195dec8a51e371bb7b5e575aa93c48df7b2df82f23b14f0bcad4e52726",
+   "bytes": 7751
+  },
+  {
+   "ruta": "basico/fichas/c2_015_c_viviendas_ageb/diccionario.json",
+   "sha256": "debc166e3ccc824b9f6b9b407173bda166ffefd2e404bd59cfef9f9b8d8cc5c1",
+   "bytes": 11729
+  },
+  {
+   "ruta": "basico/geometrias/c2_015_c_viviendas_ageb.js",
+   "sha256": "7d4021e701f424f82a9622e293e81c70b5a6964342239b25d3abb617c9131944",
+   "bytes": 2150891
+  },
+  {
+   "ruta": "basico/atributos/c2_015_c_viviendas_ageb.js",
+   "sha256": "6be050945081952c85205367c07d8ee74453b5cb06ae6d7a204fa5c3305c6d6e",
+   "bytes": 1271852
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c2_015_c_viviendas_ageb",
+ "pid": "urn:x-cartovisor:fdo:sha256:a7422aa4f0b81aa5f735d4fd6513c8d2826ce308e587438098192e662ec2508c",
+ "huella": "a7422aa4f0b81aa5f735d4fd6513c8d2826ce308e587438098192e662ec2508c",
+ "creado": "2026-11-29T05:03:29-06:00"
+}

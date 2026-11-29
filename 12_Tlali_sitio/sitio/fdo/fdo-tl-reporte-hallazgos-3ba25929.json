@@ -1,0 +1,142 @@
+{
+ "tipo": "reporte",
+ "nombre": "hallazgos",
+ "release": "Tlali_r03",
+ "version_esquema": "TL-1.0 (JANUS 6 campos + huellas SHA-256; compatible con PS-1.1)",
+ "data_kind": "mixed",
+ "fuente_traza": {
+  "insumos": [
+   {
+    "clave": "i27",
+    "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/Historial_hasta_I30/I27/Cartovisor_Frontend_Reportes_I27_v1.zip",
+    "sha256": "186661e8a49b3347efc6829a4e93abc8e609a804bdd5594c912cb3604aff1484",
+    "bytes": 35741380,
+    "autoria": "Ricardo (pipeline del equipo)",
+    "release": "I27_v1"
+   },
+   {
+    "clave": "i58",
+    "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/I58_r01_Corte_Agregado/Cartovisor_Corte_Agregado_I58_r01.zip",
+    "sha256": "7a46f92b88c60261f07eddb78314fe77de21cf1aee0985aca062a0c3de126646",
+    "bytes": 76851739,
+    "autoria": "Ricardo (pipeline del equipo)",
+    "release": "I58_r01 (incluye I54-I57)"
+   },
+   {
+    "clave": "i58_estado",
+    "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/I58_r01_Corte_Agregado/ESTADO_VIGENTE.md",
+    "sha256": "cac1b7d06dd41c4420964fe7ade79532ee29469dbd245018b0f28bf82c7c99a1",
+    "bytes": 4455,
+    "autoria": "Ricardo",
+    "release": "I58_r01"
+   },
+   {
+    "clave": "ps_paquete",
+    "ruta": "11_politica_publica/consumo_visor/Tlali_Consumo_PoliticaS_PS_r03.zip",
+    "sha256": "d6a8240749cd8a75ed96bf72c12bd32f9f0a08764fcfba8458fdfd07c6d925f1",
+    "bytes": 1719565,
+    "autoria": "equipo de Hector (Política S)",
+    "release": "PS_r03"
+   },
+   {
+    "clave": "ejemplos",
+    "ruta": "12_Tlali_sitio/fuente/ejemplos_ciudad_en_claro/data_reports.js",
+    "sha256": "f6d425769e105adcfe6016ac581e8d7da0af6ac3deecd640bda4688b1dbc7493",
+    "bytes": 32088,
+    "autoria": "Ciudad en Claro (reportes simulados de ejemplo)",
+    "release": "Ciudad en Claro"
+   }
+  ],
+  "script": {
+   "ruta": "12_Tlali_sitio/generadores/exportar_hallazgos.py",
+   "sha256": "7e37a24b7221fb454ad0d38a4a2da47d98bef47807b7848dc1cd78312103416c"
+  }
+ },
+ "simple": "Seis hallazgos: transporte y SCALL (I27), robos y verdor y encharcamientos y lluvia (I57), calor y vegetación (I51) y diagnóstico de la Política S; más 10 ejemplos simulados de Ciudad en Claro.",
+ "experto": "Cifras leídas de report_content.json (I27), RESUMEN_RESULTADOS.json, AJUSTES.csv e INFLUENCIA_GRUPOS.csv (I57), ACTAS_POR_USO.csv (I55), CONTEOS_POR_UNIDAD.csv, BALANCES_PARA_FRONTEND.csv y RELACIONES_DESCRIPTIVAS.csv (I54) y nanopublicaciones de PS_r03; cada cifra lleva su archivo y huella.",
+ "indicador": null,
+ "implicacion": "Pestaña 3 de Tlali: qué encontraron los análisis del equipo y qué no se puede afirmar con ellos.",
+ "limites": "Textos ciudadanos de los bloques 3-5 generados para revisión de Ricardo. Uso académico interno; ninguna entrega tiene autorización de publicación.",
+ "padres": [
+  {
+   "release": "I27_v1",
+   "sha256": "186661e8a49b3347efc6829a4e93abc8e609a804bdd5594c912cb3604aff1484",
+   "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/Historial_hasta_I30/I27/Cartovisor_Frontend_Reportes_I27_v1.zip"
+  },
+  {
+   "release": "I58_r01 (incluye I54-I57)",
+   "sha256": "7a46f92b88c60261f07eddb78314fe77de21cf1aee0985aca062a0c3de126646",
+   "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/I58_r01_Corte_Agregado/Cartovisor_Corte_Agregado_I58_r01.zip"
+  },
+  {
+   "release": "I58_r01",
+   "sha256": "cac1b7d06dd41c4420964fe7ade79532ee29469dbd245018b0f28bf82c7c99a1",
+   "ruta": "08_Codigo_y_cartovisor/Outputs_procesamiento_datos/I58_r01_Corte_Agregado/ESTADO_VIGENTE.md"
+  },
+  {
+   "release": "PS_r03",
+   "sha256": "d6a8240749cd8a75ed96bf72c12bd32f9f0a08764fcfba8458fdfd07c6d925f1",
+   "ruta": "11_politica_publica/consumo_visor/Tlali_Consumo_PoliticaS_PS_r03.zip"
+  },
+  {
+   "release": "Ciudad en Claro",
+   "sha256": "f6d425769e105adcfe6016ac581e8d7da0af6ac3deecd640bda4688b1dbc7493",
+   "ruta": "12_Tlali_sitio/fuente/ejemplos_ciudad_en_claro/data_reports.js"
+  }
+ ],
+ "salidas": [
+  {
+   "ruta": "12_Tlali_sitio/datos/data_hallazgos.js",
+   "sha256": "0dd68655709aab69768260c8b0f54b54062e5b82e9b436a0bb40e7779f77d57b",
+   "bytes": 43889
+  },
+  {
+   "ruta": "12_Tlali_sitio/datos/data_ejemplos.js",
+   "sha256": "815cf62c9b3214a09c73ab021ef2210006e0d4cfd28bad7f5ef86c3816a1274b",
+   "bytes": 32214
+  },
+  {
+   "ruta": "12_Tlali_sitio/sitio/ricardo/I27_scall_reporte.html",
+   "sha256": "184ab071c099d412b263c4460b761c5716661100e788c43584b0312b001fbadd",
+   "bytes": 44955
+  },
+  {
+   "ruta": "12_Tlali_sitio/sitio/ricardo/I27_transporte_reporte.html",
+   "sha256": "80a7dcc9acdd89ede05eee31b59dc86c089d3c4e46f7b59ba42de7deeb600a23",
+   "bytes": 215496
+  },
+  {
+   "ruta": "12_Tlali_sitio/sitio/ricardo/I51_01_COBERTURA_Y_RELACION.png",
+   "sha256": "8d4ac4f221e6f1f828b73fe72cdb0e6cdb330e7d67095433becc201a295756f3",
+   "bytes": 111485
+  },
+  {
+   "ruta": "12_Tlali_sitio/sitio/ricardo/I51_02_CONTRASTE_MISMO_TERRITORIO.png",
+   "sha256": "d2230e61608b2a98085c8b81891382e3a6f062b3156a71ed2df0457a261c8512",
+   "bytes": 79277
+  },
+  {
+   "ruta": "12_Tlali_sitio/sitio/ricardo/I51_03_COBERTURA_ALCALDIAS.png",
+   "sha256": "a6033040ca1ca25eb2b4e8e24742690684587980296a67830a34acb7a3e71d9e",
+   "bytes": 243936
+  },
+  {
+   "ruta": "12_Tlali_sitio/sitio/ricardo/I57_COMPROBACION_TEMPORAL.png",
+   "sha256": "90527e71785e329650a7e8b8eaa56d009a1b1980b4768f2eeae580a51985ba6c",
+   "bytes": 94877
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "ver insumos (uso académico interno)",
+ "acceso": "restringido",
+ "creado": "2026-11-28T17:47:54-06:00",
+ "fdo_id": "fdo-tl-reporte-hallazgos-3ba25929",
+ "id": "tlali:r03:reporte:hallazgos",
+ "pid": "urn:x-cartovisor:fdo:sha256:3ba2592990995bc813eeffb7135e8b02c4f2c75bfb99d5db1fcb51763e662d1c",
+ "huella": "3ba2592990995bc813eeffb7135e8b02c4f2c75bfb99d5db1fcb51763e662d1c"
+}

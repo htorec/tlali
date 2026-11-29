@@ -1,0 +1,419 @@
+{
+  "campos": [
+    {
+      "campo_origen": "alc",
+      "campo_entrega": "alc",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "loc",
+      "campo_entrega": "loc",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "amb_loc",
+      "campo_entrega": "amb_loc",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "ageb",
+      "campo_entrega": "ageb",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vivtot",
+      "campo_entrega": "vivtot",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "tvivpar",
+      "campo_entrega": "tvivpar",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 11,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vvpr_hb",
+      "campo_entrega": "vvpr_hb",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 12,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "tvvprhb",
+      "campo_entrega": "tvvprhb",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 11,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "prom_cp",
+      "campo_entrega": "prom_cp",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 10,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "pr_cp_c",
+      "campo_entrega": "pr_cp_c",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 10,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_pst",
+      "campo_entrega": "vph_pst",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 593,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_1dr",
+      "campo_entrega": "vph_1dr",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 23,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_2ym",
+      "campo_entrega": "vph_2ym",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 17,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_1cr",
+      "campo_entrega": "vph_1cr",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 173,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_2cr",
+      "campo_entrega": "vph_2cr",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 105,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_3ym",
+      "campo_entrega": "vph_3ym",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 17,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_c_s",
+      "campo_entrega": "vph_c_s",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 12,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_atm",
+      "campo_entrega": "vph_atm",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 20,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_mot",
+      "campo_entrega": "vph_mot",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 27,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_bic",
+      "campo_entrega": "vph_bic",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 25,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_pc",
+      "campo_entrega": "vph_pc",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 16,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_cel",
+      "campo_entrega": "vph_cel",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 13,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_ntr",
+      "campo_entrega": "vph_ntr",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 15,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_spm",
+      "campo_entrega": "vph_spm",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 18,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_cvj",
+      "campo_entrega": "vph_cvj",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 23,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "vph_snc",
+      "campo_entrega": "vph_snc",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 28,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_ps",
+      "campo_entrega": "p_vph_ps",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 613,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_1d",
+      "campo_entrega": "p_vph_1d",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 43,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_2",
+      "campo_entrega": "p_vph_2",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 36,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_1c",
+      "campo_entrega": "p_vph_1c",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 193,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_3",
+      "campo_entrega": "p_vph_3",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 36,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_cs",
+      "campo_entrega": "p_vph_cs",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 31,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_t",
+      "campo_entrega": "p_vph_t",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 39,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_m",
+      "campo_entrega": "p_vph_m",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 47,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_b",
+      "campo_entrega": "p_vph_b",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 45,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_pc",
+      "campo_entrega": "p_vph_pc",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 35,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_cl",
+      "campo_entrega": "p_vph_cl",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 32,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_n",
+      "campo_entrega": "p_vph_n",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 34,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_sp",
+      "campo_entrega": "p_vph_sp",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 37,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_cv",
+      "campo_entrega": "p_vph_cv",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 43,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "p_vph_sn",
+      "campo_entrega": "p_vph_sn",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 48,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    }
+  ],
+  "declaraciones_documentales": [],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

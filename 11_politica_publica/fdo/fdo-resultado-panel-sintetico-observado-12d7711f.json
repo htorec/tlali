@@ -1,0 +1,167 @@
+{
+  "tipo": "resultado",
+  "nombre": "panel_sintetico_observado",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e06_simular.py",
+      "sha256": "2ae187b70d48c724085da2f724a32a2bbf3016540b42b2d0579555cbe5db2461"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-generador-sintetico-52757b5f",
+      "fdo-codigo-e06-simular-py-31d5e50e",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Datos simulados que observaría la evaluación: robos por cuadro y mes (73 meses), aforo peatonal por corredor y mes, y el registro de obra (inspecciones, fallas y reparaciones), para 4 escenarios y 2 formas de asignación.",
+  "experto": "16474 cuadros x 73 meses; resumen {'necesidad|nulo': {'robos_evitados_directos_total': 0, 'desplazados_total': 0, 'rd2_activada': False}, 'necesidad|beneficio': {'robos_evitados_directos_total': 599, 'desplazados_total': 0, 'rd2_activada': False}, 'necesidad|adverso': {'robos_evitados_directos_total': -253, 'desplazados_total': 0, 'rd2_activada': False}, 'necesidad|interferencia': {'robos_evitados_directos_total': 590, 'desplazados_total': 240, 'rd2_activada': True}, 'aleatoria|nulo': {'robos_evitados_directos_total': 0, 'desplazados_total': 0, 'rd2_activada': False}, 'aleatoria|beneficio': {'robos_evitados_directos_total': 261, 'desplazados_total': 0, 'rd2_activada': False}, 'aleatoria|adverso': {'robos_evitados_directos_total': -113, 'desplazados_total': 0, 'rd2_activada': False}, 'aleatoria|interferencia': {'robos_evitados_directos_total': 243, 'desplazados_total': 138, 'rd2_activada': False}}",
+  "indicador": null,
+  "implicacion": "Insumo único de los estimadores; no contiene la verdad.",
+  "limites": "SIMULADO. Los meses son ficticios (sin fechas de calendario).",
+  "padres": [
+    "fdo-metodo-generador-sintetico-52757b5f",
+    "fdo-codigo-e06-simular-py-31d5e50e",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-metodo-generador-sintetico-52757b5f.json",
+    "fdo-codigo-e06-simular-py-31d5e50e.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "simulados/Y_obs_aleatoria_adverso.npz",
+      "sha256": "70b0aeea69a0bda283f3719ac2b3f293849bac0a638dc08802c6cdf1c2c7e229",
+      "bytes": 64583
+    },
+    {
+      "ruta": "simulados/Y_obs_aleatoria_beneficio.npz",
+      "sha256": "534d6ff4e34085250778078397479aecc0dd5c08aceed40cc1b9458dffe17fbd",
+      "bytes": 64403
+    },
+    {
+      "ruta": "simulados/Y_obs_aleatoria_interferencia.npz",
+      "sha256": "0fa3da3f41cb54ddd15679fc2815b78f5ba9f79f521089e7060964c31242698c",
+      "bytes": 64479
+    },
+    {
+      "ruta": "simulados/Y_obs_aleatoria_nulo.npz",
+      "sha256": "086e51696ed8a2fef888f08d7f72373ad1a66be61314f83c267218b95c8b31b2",
+      "bytes": 64534
+    },
+    {
+      "ruta": "simulados/Y_obs_necesidad_adverso.npz",
+      "sha256": "94d222e727b6a0021b211e21687982aaa9186b7541c6a294a7cc705a434bb8e4",
+      "bytes": 64644
+    },
+    {
+      "ruta": "simulados/Y_obs_necesidad_beneficio.npz",
+      "sha256": "df272cbc563042ef39bc2977162e4df702f6dd53eae346b9717732b6e47dc1d5",
+      "bytes": 64268
+    },
+    {
+      "ruta": "simulados/Y_obs_necesidad_interferencia.npz",
+      "sha256": "89d190e9ada28bbed47f27df52e2e15863d4d73bbf4c594437b20f78d4606f19",
+      "bytes": 64386
+    },
+    {
+      "ruta": "simulados/Y_obs_necesidad_nulo.npz",
+      "sha256": "086e51696ed8a2fef888f08d7f72373ad1a66be61314f83c267218b95c8b31b2",
+      "bytes": 64534
+    },
+    {
+      "ruta": "simulados/aforo_obs_aleatoria_adverso.npz",
+      "sha256": "76a691c57adbb17a3fbb289d55ecd2e196a5e5a87a6911f5d617e61a0ec449b1",
+      "bytes": 64333
+    },
+    {
+      "ruta": "simulados/aforo_obs_aleatoria_beneficio.npz",
+      "sha256": "ef8d4ba7f2749e3a3b0c9a6f9e706711c294e787d8980d3f4abbe75642b301fa",
+      "bytes": 64347
+    },
+    {
+      "ruta": "simulados/aforo_obs_aleatoria_interferencia.npz",
+      "sha256": "ef8d4ba7f2749e3a3b0c9a6f9e706711c294e787d8980d3f4abbe75642b301fa",
+      "bytes": 64347
+    },
+    {
+      "ruta": "simulados/aforo_obs_aleatoria_nulo.npz",
+      "sha256": "340d7607aebc0b4f76c9d4ae1990135bd196016d7a3825c87a37e6b0d4c73166",
+      "bytes": 64336
+    },
+    {
+      "ruta": "simulados/aforo_obs_necesidad_adverso.npz",
+      "sha256": "c5bcf6baf9da41aeb26a1eb66f2dd19f37bf549441c36cc7dbd0ca8cfbd2e0c0",
+      "bytes": 64342
+    },
+    {
+      "ruta": "simulados/aforo_obs_necesidad_beneficio.npz",
+      "sha256": "f5e5cfcb0c0384231437c48effaf8dce206a9a66ef3208466f1145308c54ef1f",
+      "bytes": 64365
+    },
+    {
+      "ruta": "simulados/aforo_obs_necesidad_interferencia.npz",
+      "sha256": "f5e5cfcb0c0384231437c48effaf8dce206a9a66ef3208466f1145308c54ef1f",
+      "bytes": 64365
+    },
+    {
+      "ruta": "simulados/aforo_obs_necesidad_nulo.npz",
+      "sha256": "340d7607aebc0b4f76c9d4ae1990135bd196016d7a3825c87a37e6b0d4c73166",
+      "bytes": 64336
+    },
+    {
+      "ruta": "simulados/monitoreo_obra_aleatoria.csv",
+      "sha256": "ebc8f7ee950b79b080894d81b6dc2b107e2357a76821d2ae701e07be0ba82298",
+      "bytes": 1087
+    },
+    {
+      "ruta": "simulados/monitoreo_obra_necesidad.csv",
+      "sha256": "b1a1ed926e29eb7fe5638a673543fa6f0b0b36bb535868290152b576746d811a",
+      "bytes": 1090
+    },
+    {
+      "ruta": "simulados/decisiones_rd2.json",
+      "sha256": "b5cbb9cd1d045ab6a9ec42eb365e028280ae873fa9fb9481aa7d97856ad63df1",
+      "bytes": 4690
+    },
+    {
+      "ruta": "simulados/cuadros_indice.csv",
+      "sha256": "303c42bce5b9ed3074138e0661c9b3a32969819c2f0039a3c67d461baeb1cda2",
+      "bytes": 1304238
+    },
+    {
+      "ruta": "simulados/meses.json",
+      "sha256": "76a3fed28d31eee91dc5e988f2d519c8bd87e9c1828eacf130b4ae3121d7b7bf",
+      "bytes": 760
+    },
+    {
+      "ruta": "simulados/resumen_simulacion.json",
+      "sha256": "90813a24f0b948567e187c6059511b578db9b50d76b6d60c0fd9f65880f85d8a",
+      "bytes": 1021
+    },
+    {
+      "ruta": "simulados/aforo_corredores_orden.csv",
+      "sha256": "762ae6f7edfd2d3196c3717e14772dc56d1828aa1e4d30f6c326d082b1e79081",
+      "bytes": 1980
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:27-06:00",
+  "fdo_id": "fdo-resultado-panel-sintetico-observado-12d7711f",
+  "id": "cartovisor:PS:r03:resultado:panel-sintetico-observado",
+  "pid": "urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f",
+  "huella": "12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f"
+}

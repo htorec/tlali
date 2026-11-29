@@ -1,0 +1,175 @@
+{
+  "campos": [
+    {
+      "campo_origen": "id",
+      "campo_entrega": "id",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "id",
+          "definicion": "Identificador",
+          "documento": "entradas/C2-004/a7a55f5f-4427-418f-ba13-b751e204ca36.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+            "Nombre de la base y/o conjunto de datos": "hex_ingresos_unidos",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "Ingresos trimestrales 2018",
+            "Descripción de capa": "Ingresos trimestrales en 2018 de la Ciudad de México",
+            "Etiqueta del campo o variable": "id",
+            "Descripció de Campo": "Identificador",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "clv_ingre",
+      "campo_entrega": "clv_ingre",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "clv_ingre",
+          "definicion": "Clave ingreso",
+          "documento": "entradas/C2-004/a7a55f5f-4427-418f-ba13-b751e204ca36.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+            "Nombre de la base y/o conjunto de datos": "hex_ingresos_unidos",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "Ingresos trimestrales 2018",
+            "Descripción de capa": "Ingresos trimestrales en 2018 de la Ciudad de México",
+            "Etiqueta del campo o variable": "clv_ingre",
+            "Descripció de Campo": "Clave ingreso",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "1= 0 a 25,000\n2= 25,000 a 50,000\n3= 50, 000 a 100,000\n4= 100,000 a 150,000\n5= 150,000 a 336,319",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "r_ingreso",
+      "campo_entrega": "r_ingreso",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "r_ingreso",
+          "definicion": "Ingreso trimestral 2018",
+          "documento": "entradas/C2-004/a7a55f5f-4427-418f-ba13-b751e204ca36.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+            "Nombre de la base y/o conjunto de datos": "hex_ingresos_unidos",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "Ingresos trimestrales 2018",
+            "Descripción de capa": "Ingresos trimestrales en 2018 de la Ciudad de México",
+            "Etiqueta del campo o variable": "r_ingreso",
+            "Descripció de Campo": "Ingreso trimestral 2018",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "id",
+      "definicion": "Identificador",
+      "documento": "entradas/C2-004/a7a55f5f-4427-418f-ba13-b751e204ca36.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+        "Nombre de la base y/o conjunto de datos": "hex_ingresos_unidos",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "Ingresos trimestrales 2018",
+        "Descripción de capa": "Ingresos trimestrales en 2018 de la Ciudad de México",
+        "Etiqueta del campo o variable": "id",
+        "Descripció de Campo": "Identificador",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "clv_ingre",
+      "definicion": "Clave ingreso",
+      "documento": "entradas/C2-004/a7a55f5f-4427-418f-ba13-b751e204ca36.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+        "Nombre de la base y/o conjunto de datos": "hex_ingresos_unidos",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "Ingresos trimestrales 2018",
+        "Descripción de capa": "Ingresos trimestrales en 2018 de la Ciudad de México",
+        "Etiqueta del campo o variable": "clv_ingre",
+        "Descripció de Campo": "Clave ingreso",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "1= 0 a 25,000\n2= 25,000 a 50,000\n3= 50, 000 a 100,000\n4= 100,000 a 150,000\n5= 150,000 a 336,319",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "r_ingreso",
+      "definicion": "Ingreso trimestral 2018",
+      "documento": "entradas/C2-004/a7a55f5f-4427-418f-ba13-b751e204ca36.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+        "Nombre de la base y/o conjunto de datos": "hex_ingresos_unidos",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "Ingresos trimestrales 2018",
+        "Descripción de capa": "Ingresos trimestrales en 2018 de la Ciudad de México",
+        "Etiqueta del campo o variable": "r_ingreso",
+        "Descripció de Campo": "Ingreso trimestral 2018",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

@@ -1,0 +1,91 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c4_012_stc_metro_lineas_utm14n",
+ "titulo": "Ubicación de líneas y estaciones del Sistema de Transporte Colectivo Metro — STC_Metro_lineas_utm14n",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C4-012",
+  "paquete": "C4_procesados.zip",
+  "paquete_sha256": "718b599be50df9bf5166e768a3204195098e19257a0d5f48b781391e55796754",
+  "gpkg": "capas/c4_012_stc_metro_lineas_utm14n/c4_012_stc_metro_lineas_utm14n.gpkg",
+  "gpkg_sha256": "8d6e82849a80db9cd0f281078dd90dc92f2ef0e99cd7b4905bd2d442154e11c7",
+  "geojson": "capas/c4_012_stc_metro_lineas_utm14n/c4_012_stc_metro_lineas_utm14n.geojson",
+  "geojson_sha256": "fc29ff273adeceeb837dba2d69ad9ad92d8577996ddf81fe066b7c10e9584cfa",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/lineas-y-estaciones-del-metro",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 0.071,
+   "desviacion_maxima_declarada_m": 0.0
+  }
+ ],
+ "simple": "Ubicación de líneas y estaciones del Sistema de Transporte Colectivo Metro — STC_Metro_lineas_utm14n: 12 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C4-012 v1.0.0 (capas/c4_012_stc_metro_lineas_utm14n/c4_012_stc_metro_lineas_utm14n.gpkg); dibujo completo; atributos originales por registro_id.",
+ "limites": "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c4_012_stc_metro_lineas_utm14n/ficha.html",
+   "sha256": "5c852182d5b3720ef3220d1c71d97c5befd04baf2aa8978daae56fd228c9af1c",
+   "bytes": 3933
+  },
+  {
+   "ruta": "basico/fichas/c4_012_stc_metro_lineas_utm14n/metadata.json",
+   "sha256": "77472b4c9ce95fbd73d9e13100c1df1102eae7c084f24b8ac02aa67ab42baa2a",
+   "bytes": 5157
+  },
+  {
+   "ruta": "basico/fichas/c4_012_stc_metro_lineas_utm14n/diccionario.json",
+   "sha256": "d1cbf06007821ff2e917b7aff6d8f26cd5675595b66a4b4095765e96a2f356b7",
+   "bytes": 7781
+  },
+  {
+   "ruta": "basico/geometrias/c4_012_stc_metro_lineas_utm14n.js",
+   "sha256": "3ad696ad58dd6edb714779d798e278196a967c333ce1f5f58fbf793f37a30b7a",
+   "bytes": 49848
+  },
+  {
+   "ruta": "basico/atributos/c4_012_stc_metro_lineas_utm14n.js",
+   "sha256": "734c0552b64e8f2d40a5234a846b852e8dc71eb8f29b4f4fc552d7ee6fe75700",
+   "bytes": 1719
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c4_012_stc_metro_lineas_utm14n",
+ "pid": "urn:x-cartovisor:fdo:sha256:e9c250b2605e9defd5c0b1d5a562618a67f22a2685df00df1b5e16848ea1ceb9",
+ "huella": "e9c250b2605e9defd5c0b1d5a562618a67f22a2685df00df1b5e16848ea1ceb9",
+ "creado": "2026-11-29T05:03:54-06:00"
+}

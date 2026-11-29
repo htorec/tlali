@@ -1,0 +1,91 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c5_045_areas_naturales_protegidas",
+ "titulo": "Áreas naturales protegidas — areas_naturales_protegidas",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C5-045",
+  "paquete": "C5_procesados.zip",
+  "paquete_sha256": "b01978c0ffab4eee2ddbc3d035fa232062036a4b7453b839260cb978c7c95603",
+  "gpkg": "capas/c5_045_areas_naturales_protegidas/c5_045_areas_naturales_protegidas.gpkg",
+  "gpkg_sha256": "e430cf08ee6cd51b3e07ba81ff9e7acdc724eeac4f4d156f33f0722e391b4c5e",
+  "geojson": "capas/c5_045_areas_naturales_protegidas/c5_045_areas_naturales_protegidas.geojson",
+  "geojson_sha256": "11508b5b40464d52fa507fee66a1896fd0ea50966e44cd30fa9df5a986030a79",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/areas-naturales-protegidas",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 0.074,
+   "desviacion_maxima_declarada_m": 0.0
+  }
+ ],
+ "simple": "Áreas naturales protegidas — areas_naturales_protegidas: 24 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C5-045 v1.0.0 (capas/c5_045_areas_naturales_protegidas/c5_045_areas_naturales_protegidas.gpkg); dibujo completo; atributos originales por registro_id.",
+ "limites": "14 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c5_045_areas_naturales_protegidas/ficha.html",
+   "sha256": "b802d5ec56bc8c8728a53e52aad216aa8649b4981c4689f8b2c6f836c9170bfe",
+   "bytes": 4812
+  },
+  {
+   "ruta": "basico/fichas/c5_045_areas_naturales_protegidas/metadata.json",
+   "sha256": "7161f2d4ea76746b31860cd2ad83b1a1e3482ce8dbfb66b8be23804b37534bc1",
+   "bytes": 5591
+  },
+  {
+   "ruta": "basico/fichas/c5_045_areas_naturales_protegidas/diccionario.json",
+   "sha256": "ebf33e9fe7dd612793e0c29792cf0286823e6db8ef3fbcd35e16b3382b082971",
+   "bytes": 3895
+  },
+  {
+   "ruta": "basico/geometrias/c5_045_areas_naturales_protegidas.js",
+   "sha256": "c42dd4b13f4efed83b678136f65dbef216066a7764ba3df79a63198c49f91595",
+   "bytes": 247388
+  },
+  {
+   "ruta": "basico/atributos/c5_045_areas_naturales_protegidas.js",
+   "sha256": "a895e5c4a854750cf568d31773a5f9ecdab3622819de0efac2c49dfc203767b5",
+   "bytes": 13477
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c5_045_areas_naturales_protegidas",
+ "pid": "urn:x-cartovisor:fdo:sha256:616f5aa4ddc20ea5990269934be96a9de734064091c281756e269ef88df50b68",
+ "huella": "616f5aa4ddc20ea5990269934be96a9de734064091c281756e269ef88df50b68",
+ "creado": "2026-11-29T05:04:37-06:00"
+}

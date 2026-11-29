@@ -1,0 +1,175 @@
+{
+  "campos": [
+    {
+      "campo_origen": "ID",
+      "campo_entrega": "id",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ID",
+          "definicion": "IDENTIFICADOR",
+          "documento": "entradas/C8-022/8dd52073-d41b-4ff7-bcfc-f3e4325dab84.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Riesgos (Residuos peligrosos y Residuos sólidos)\n",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "kernel_ince",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Incendios forestales",
+            "Descripción de capa": "Densidad de incendios forestales a partir de la serie histórica anual de incendios del periodo 2010 al 2017, en la Ciudad de México.",
+            "Etiqueta del campo o variable ": "ID",
+            "Descripció de Campo": "IDENTIFICADOR",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Numero consecutivo",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "GRIDCODE",
+      "campo_entrega": "gridcode",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "GRIDCODE",
+          "definicion": "NIVEL DE INCENDIOS FORESTALES",
+          "documento": "entradas/C8-022/8dd52073-d41b-4ff7-bcfc-f3e4325dab84.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Riesgos (Residuos peligrosos y Residuos sólidos)\n",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "kernel_ince",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Incendios forestales",
+            "Descripción de capa": "Densidad de incendios forestales a partir de la serie histórica anual de incendios del periodo 2010 al 2017, en la Ciudad de México.",
+            "Etiqueta del campo o variable ": "GRIDCODE",
+            "Descripció de Campo": "NIVEL DE INCENDIOS FORESTALES",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "1 a 2",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "Valores",
+      "campo_entrega": "valores",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "Valores",
+          "definicion": "VALORES",
+          "documento": "entradas/C8-022/8dd52073-d41b-4ff7-bcfc-f3e4325dab84.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Riesgos (Residuos peligrosos y Residuos sólidos)\n",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "kernel_ince",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Incendios forestales",
+            "Descripción de capa": "Densidad de incendios forestales a partir de la serie histórica anual de incendios del periodo 2010 al 2017, en la Ciudad de México.",
+            "Etiqueta del campo o variable ": "Valores",
+            "Descripció de Campo": "VALORES",
+            "Tipo de dato\n": "Número decimales",
+            "Rango o valores que permite el campo": "0 - 15.499245  a   15.499245 - 30.998489",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "ID",
+      "definicion": "IDENTIFICADOR",
+      "documento": "entradas/C8-022/8dd52073-d41b-4ff7-bcfc-f3e4325dab84.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Riesgos (Residuos peligrosos y Residuos sólidos)\n",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "kernel_ince",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Incendios forestales",
+        "Descripción de capa": "Densidad de incendios forestales a partir de la serie histórica anual de incendios del periodo 2010 al 2017, en la Ciudad de México.",
+        "Etiqueta del campo o variable ": "ID",
+        "Descripció de Campo": "IDENTIFICADOR",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Numero consecutivo",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "GRIDCODE",
+      "definicion": "NIVEL DE INCENDIOS FORESTALES",
+      "documento": "entradas/C8-022/8dd52073-d41b-4ff7-bcfc-f3e4325dab84.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Riesgos (Residuos peligrosos y Residuos sólidos)\n",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "kernel_ince",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Incendios forestales",
+        "Descripción de capa": "Densidad de incendios forestales a partir de la serie histórica anual de incendios del periodo 2010 al 2017, en la Ciudad de México.",
+        "Etiqueta del campo o variable ": "GRIDCODE",
+        "Descripció de Campo": "NIVEL DE INCENDIOS FORESTALES",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "1 a 2",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "Valores",
+      "definicion": "VALORES",
+      "documento": "entradas/C8-022/8dd52073-d41b-4ff7-bcfc-f3e4325dab84.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Riesgos (Residuos peligrosos y Residuos sólidos)\n",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "kernel_ince",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Incendios forestales",
+        "Descripción de capa": "Densidad de incendios forestales a partir de la serie histórica anual de incendios del periodo 2010 al 2017, en la Ciudad de México.",
+        "Etiqueta del campo o variable ": "Valores",
+        "Descripció de Campo": "VALORES",
+        "Tipo de dato\n": "Número decimales",
+        "Rango o valores que permite el campo": "0 - 15.499245  a   15.499245 - 30.998489",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

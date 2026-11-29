@@ -1,0 +1,46 @@
+{
+  "tipo": "fuente",
+  "nombre": "fgj_2022",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I38/01_Admisibilidad_Fuentes_y_Fichas_r01/Cartovisor_Reproducible_I38_r01.zip::adquisicion_20261126_01/originales/ -> fgj_e6aafd24-96ef-4cca-b83b-c96f36a0f64c.csv",
+        "sha256": "5809ec4de55a1a8952e2bd223135ae2833d3128ba30d974bc62bf9365324deb6",
+        "bytes": 70630098
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e01_extraer.py",
+      "sha256": "ffdb6b1a1db212c0430a91e7011a4228e72790d13c2fe9ed2d49b463c98d0f92"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": []
+  },
+  "simple": "Insumo real registrado: Carpetas de investigación FGJ de la Ciudad de México (cohorte de apertura 2022).",
+  "experto": "1 archivo(s) con SHA-256; origen Cartovisor_Intercambio_GEE/03_Iteraciones/I38/01_Admisibilidad_Fuentes_y_Fichas_r01/Cartovisor_Reproducible_I38_r01.zip::adquisicion_20261126_01/originales/; creador Fiscalía General de Justicia de la CDMX (portal datos.cdmx.gob.mx).",
+  "indicador": null,
+  "implicacion": "Cualquier resultado que use este insumo puede rastrearse hasta estos bytes.",
+  "limites": "La huella prueba identidad de bytes, no exactitud, vigencia ni completitud del registro.",
+  "padres": [],
+  "salidas": [],
+  "parametros": {
+    "clave": "fgj_2022"
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "Libre uso MX (portal Datos Abiertos CDMX)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:24:36-06:00",
+  "fdo_id": "fdo-fuente-fgj-2022-77d19d7f",
+  "id": "cartovisor:PS:r01:fuente:fgj-2022",
+  "pid": "urn:x-cartovisor:fdo:sha256:77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307",
+  "huella": "77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307"
+}

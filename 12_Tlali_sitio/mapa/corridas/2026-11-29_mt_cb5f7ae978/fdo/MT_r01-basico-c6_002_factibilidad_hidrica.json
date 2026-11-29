@@ -1,0 +1,98 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c6_002_factibilidad_hidrica",
+ "titulo": "Factibilidad hídrica — factibilidad_hidrica",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C6-002",
+  "paquete": "C6_procesados.zip",
+  "paquete_sha256": "29ba79d386efd1e5508bbf55f4cc164486d34bef3fffc935d3cdd0da37c2dc0a",
+  "gpkg": "capas/c6_002_factibilidad_hidrica/c6_002_factibilidad_hidrica.gpkg",
+  "gpkg_sha256": "5cff66a41c38ddc753c14932a2eb7f4541840ab7db8539cd1b9cbc749018c308",
+  "geojson": "capas/c6_002_factibilidad_hidrica/c6_002_factibilidad_hidrica.geojson",
+  "geojson_sha256": "5ebc130ded690bd14b2d4c8261679ddb3099684124c99a5f10612c8c2fdb5bb9",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/factibilidad-hidrica",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "simplificacion",
+   "tolerancia_m": 1.0,
+   "crs": "EPSG:32614",
+   "preserva_topologia_por_registro": true,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 1.392,
+   "desviacion_maxima_declarada_m": 2.0
+  }
+ ],
+ "simple": "Factibilidad hídrica — factibilidad_hidrica: 2,398 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C6-002 v1.0.0 (capas/c6_002_factibilidad_hidrica/c6_002_factibilidad_hidrica.gpkg); dibujo simplificado; atributos originales por registro_id.",
+ "limites": "1 registros conservados en revision, fuera de la capa dibujable. No se inventó ubicación. Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia. 1 registros en revisión no se dibujan.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c6_002_factibilidad_hidrica/ficha.html",
+   "sha256": "40b5f0a0d3adbf06def292bef1d8cdff3b34e54e1474104dd56c9c2b37420278",
+   "bytes": 4231
+  },
+  {
+   "ruta": "basico/fichas/c6_002_factibilidad_hidrica/metadata.json",
+   "sha256": "a41ebae27ed7cb9d627759d61bf9b6eb52b6c768c3a9b0600487dc6a2b6f1f25",
+   "bytes": 5385
+  },
+  {
+   "ruta": "basico/fichas/c6_002_factibilidad_hidrica/diccionario.json",
+   "sha256": "2ea1cdda1c4d974d90eeea2332f6d63478b761de73361c1375d646803556fae3",
+   "bytes": 13575
+  },
+  {
+   "ruta": "basico/geometrias/c6_002_factibilidad_hidrica.js",
+   "sha256": "a5d2c8a66b3a660fcb8765476e0f6e150d2e9cfa4401a6b7c37b911fade7823e",
+   "bytes": 2020227
+  },
+  {
+   "ruta": "basico/atributos/c6_002_factibilidad_hidrica.js",
+   "sha256": "35ce4d0ff3affa3a8cb59262ff755fecdecfa7c31918dc3b722c36f3b638e886",
+   "bytes": 351391
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c6_002_factibilidad_hidrica",
+ "pid": "urn:x-cartovisor:fdo:sha256:199ea9c3c9250589b305067abc2d0108233e6598236232c653187822527e341d",
+ "huella": "199ea9c3c9250589b305067abc2d0108233e6598236232c653187822527e341d",
+ "creado": "2026-11-29T05:04:46-06:00"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "c6_001_tandeo2019",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c6_001_tandeo2019",
+  "version": "1.0.0",
+  "clave_inventario": "C6-001",
+  "fila_excel": 166,
+  "titulo_inventario": "Colonias con distribución de agua por tandeo 2019",
+  "titulo_portal": "Colonias con distribución de agua por tandeo 2019",
+  "tema": "6. Infraestructura, agua, equipamiento y obras",
+  "subtema": "Agua potable y drenaje",
+  "descripcion_oficial": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/colonias-con-distribucion-de-agua-por-tandeo-2019",
+  "productor": "SACMEX",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:29.161602+00:00",
+      "2026-11-19T00:27:29.397881+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:42:21.928543",
+    "metadata_modified": "2026-09-01T23:06:00.012115",
+    "version_declarada": "2020",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [
+      "2019"
+    ],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C6-001",
+    "modo": "archivo",
+    "ruta": "extraidos/C6-001/33808cea-fa25-45db-becd-43d380d65e3a/tandeo2019/tandeo2019.shp",
+    "recurso": "33808cea-fa25-45db-becd-43d380d65e3a",
+    "id": "c6_001_tandeo2019"
+  },
+  "entrada_sha256": "935271f0f66f041f7d137b1bbcd46a5ed220ed18d0901059d9fa6941ab6b5dd0",
+  "recursos_originales": [
+    {
+      "clave": "C6-001",
+      "fila_excel": 166,
+      "tema": "6. Infraestructura, agua, equipamiento y obras",
+      "titulo_conjunto": "Colonias con distribución de agua por tandeo 2019",
+      "id_conjunto": "cba78780-cdf0-464c-a9c2-3078c0fdf7f1",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/colonias-con-distribucion-de-agua-por-tandeo-2019",
+      "id_recurso": "c921a561-64a3-402f-a4e9-74bfbbf88c63",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 2294,
+      "url": "https://datos.cdmx.gob.mx/dataset/cba78780-cdf0-464c-a9c2-3078c0fdf7f1/resource/c921a561-64a3-402f-a4e9-74bfbbf88c63/download/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+      "ruta": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+      "estado": "descargado",
+      "bytes": 2294,
+      "tamano_coincide_ficha": true,
+      "sha256": "a60973ee1de239b7922b2f16421f85b410dfb821b88342be730ca4cd07a5e4d8",
+      "md5": "930e66a2beda502b025dc10facce97b9",
+      "fecha_recepcion_utc": "2026-11-19T00:27:29.161602+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "436c61766520537562736973"
+    },
+    {
+      "clave": "C6-001",
+      "fila_excel": 166,
+      "tema": "6. Infraestructura, agua, equipamiento y obras",
+      "titulo_conjunto": "Colonias con distribución de agua por tandeo 2019",
+      "id_conjunto": "cba78780-cdf0-464c-a9c2-3078c0fdf7f1",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/colonias-con-distribucion-de-agua-por-tandeo-2019",
+      "id_recurso": "33808cea-fa25-45db-becd-43d380d65e3a",
+      "nombre_recurso": "Colonias con distribución de agua por tandeo 2019.",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1435391,
+      "url": "https://datos.cdmx.gob.mx/dataset/cba78780-cdf0-464c-a9c2-3078c0fdf7f1/resource/33808cea-fa25-45db-becd-43d380d65e3a/download/33808cea-fa25-45db-becd-43d380d65e3a.zip",
+      "ruta": "entradas/C6-001/33808cea-fa25-45db-becd-43d380d65e3a.zip",
+      "estado": "descargado",
+      "bytes": 1435391,
+      "tamano_coincide_ficha": true,
+      "sha256": "fadf89193a0e0538b174c29f20a6857efcb28a79916621ea98edd285dc9e0fdd",
+      "md5": "4698704dab7d46cbb66ec2794e02d5a3",
+      "fecha_recepcion_utc": "2026-11-19T00:27:29.397881+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000004b83"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "ID": "id",
+    "ENTIDAD": "entidad",
+    "MUNICIPIO": "municipio",
+    "NOMBRE": "nombre",
+    "DELEGACIO": "delegacio",
+    "tnd_2019": "tnd_2019"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "1 registros conservados en revision, fuera de la capa dibujable. No se inventó ubicación.",
+    "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

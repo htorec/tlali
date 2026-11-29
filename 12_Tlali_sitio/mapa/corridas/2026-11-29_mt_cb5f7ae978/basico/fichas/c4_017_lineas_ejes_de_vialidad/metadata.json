@@ -1,0 +1,96 @@
+{
+  "id": "c4_017_lineas_ejes_de_vialidad",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c4_017_lineas_ejes_de_vialidad",
+  "version": "1.0.0",
+  "clave_inventario": "C4-017",
+  "fila_excel": 85,
+  "titulo_inventario": "Vialidades de la Ciudad de México",
+  "titulo_portal": "Vialidades de la Ciudad de México",
+  "tema": "4. Movilidad",
+  "subtema": "Red vial",
+  "descripcion_oficial": "En este conjunto encontrarás los polígonos que definen de los ejes de vialidad de la Ciudad de México de acuerdo con el **[Marco Geoestadístico 2020](https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463807469)** generado por el INEGI.",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/vialidades-ciudad-de-mexico",
+  "productor": "Instituto Nacional de Estadística y Geografía (INEGI)",
+  "organizacion": "Instituto Nacional de Estadística y Geografía (INEGI)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:27.978873+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:39:50.470506",
+    "metadata_modified": "2026-09-01T22:33:11.506223",
+    "version_declarada": "",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [
+      "2020"
+    ],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C4-017",
+    "modo": "archivo",
+    "ruta": "extraidos/C4-017/5dbbda09-4238-4587-bf86-5e7e3a6c014d/lineas_ejes_de_vialidad.shp",
+    "recurso": "5dbbda09-4238-4587-bf86-5e7e3a6c014d",
+    "id": "c4_017_lineas_ejes_de_vialidad"
+  },
+  "entrada_sha256": "c6c6976c4e093541d182688d67c536ef45af2603f0a5d93306f71311240b1ba2",
+  "recursos_originales": [
+    {
+      "clave": "C4-017",
+      "fila_excel": 85,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "Vialidades de la Ciudad de México",
+      "id_conjunto": "b9c5307f-0214-4c2c-a4b6-822655303d9c",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/vialidades-ciudad-de-mexico",
+      "id_recurso": "5dbbda09-4238-4587-bf86-5e7e3a6c014d",
+      "nombre_recurso": "Vialidades de la Ciudad de México",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 10505127,
+      "url": "https://datos.cdmx.gob.mx/dataset/b9c5307f-0214-4c2c-a4b6-822655303d9c/resource/5dbbda09-4238-4587-bf86-5e7e3a6c014d/download/5dbbda09-4238-4587-bf86-5e7e3a6c014d.zip",
+      "ruta": "entradas/C4-017/5dbbda09-4238-4587-bf86-5e7e3a6c014d.zip",
+      "estado": "descargado",
+      "bytes": 10505127,
+      "tamano_coincide_ficha": true,
+      "sha256": "0da18583f73f02170af74e95b2a6e7767425f681623c88270bcb4f030a19ab0e",
+      "md5": "5274b347259315fc9b13e11e2780926a",
+      "fecha_recepcion_utc": "2026-11-19T00:27:27.978873+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b0304140000000000084d"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "CVEGEO": "cvegeo",
+    "CVE_ENT": "cve_ent",
+    "CVE_MUN": "cve_mun",
+    "CVE_LOC": "cve_loc",
+    "CVEVIAL": "cvevial",
+    "CVESEG": "cveseg",
+    "NOMVIAL": "nomvial",
+    "TIPOVIAL": "tipovial",
+    "SENTIDO": "sentido",
+    "TIPOSEN": "tiposen",
+    "AMBITO": "ambito"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición.",
+    "Hay geometrías no simples. Los recorridos pueden cruzarse a sí mismos; no se enderezaron.",
+    "Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

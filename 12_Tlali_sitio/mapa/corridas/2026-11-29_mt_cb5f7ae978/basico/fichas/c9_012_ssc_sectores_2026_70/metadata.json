@@ -1,0 +1,168 @@
+{
+  "id": "c9_012_ssc_sectores_2026_70",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c9_012_ssc_sectores_2026_70",
+  "version": "1.0.0",
+  "clave_inventario": "C9-012",
+  "fila_excel": 256,
+  "titulo_inventario": "Sectores SSC 2026",
+  "titulo_portal": null,
+  "tema": "9. SSC y C5: sectores, incidencia, incidentes y respuesta",
+  "subtema": "Sectorización policial",
+  "descripcion_oficial": null,
+  "fuente_pagina": null,
+  "productor": "Secretaría de Seguridad Ciudadana (SSC)",
+  "organizacion": null,
+  "licencia_declarada": {
+    "license_id": null,
+    "license_title": null,
+    "license_url": null,
+    "isopen": null
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:31:11.881237+00:00",
+      "2026-11-19T00:31:11.884119+00:00",
+      "2026-11-19T00:31:11.884940+00:00",
+      "2026-11-19T00:31:11.885689+00:00",
+      "2026-11-19T00:31:11.886625+00:00",
+      "2026-11-19T00:31:11.887378+00:00",
+      "2026-11-19T00:31:11.888374+00:00"
+    ],
+    "metadata_created": null,
+    "metadata_modified": null,
+    "version_declarada": null,
+    "periodicidad": null,
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C9-012",
+    "modo": "archivo",
+    "ruta": "entradas/C9-012/SSC_Sectores_2026_70.shp",
+    "recurso": "SSC_Sectores_2026_70.shp",
+    "id": "c9_012_ssc_sectores_2026_70"
+  },
+  "entrada_sha256": "cf936ed73308563845e8d2bed935e2eff46aa6b38f3b9d97980124a47522a10d",
+  "recursos_originales": [
+    {
+      "clave": "C9-012",
+      "ruta": "entradas/C9-012/SSC_Sectores_2026_70.cpg",
+      "id_recurso": "SSC_Sectores_2026_70.cpg",
+      "nombre_recurso": "SSC_Sectores_2026_70.cpg",
+      "estado": "descargado",
+      "bytes": 5,
+      "sha256": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+      "md5": "ae3b3df9970b49b6523e608759bc957d",
+      "url": null,
+      "metodo": "original_compartido_por_usuario",
+      "ubicacion_fuente": "/Users/olivos/Downloads/SSC_Sectores_2026/SSC_Sectores_2026_70.cpg",
+      "fecha_recepcion_utc": "2026-11-19T00:31:11.881237+00:00"
+    },
+    {
+      "clave": "C9-012",
+      "ruta": "entradas/C9-012/SSC_Sectores_2026_70.shp",
+      "id_recurso": "SSC_Sectores_2026_70.shp",
+      "nombre_recurso": "SSC_Sectores_2026_70.shp",
+      "estado": "descargado",
+      "bytes": 806196,
+      "sha256": "cf936ed73308563845e8d2bed935e2eff46aa6b38f3b9d97980124a47522a10d",
+      "md5": "dde6ab437bc4a6e0557e793ceb05a947",
+      "url": null,
+      "metodo": "original_compartido_por_usuario",
+      "ubicacion_fuente": "/Users/olivos/Downloads/SSC_Sectores_2026/SSC_Sectores_2026_70.shp",
+      "fecha_recepcion_utc": "2026-11-19T00:31:11.884119+00:00"
+    },
+    {
+      "clave": "C9-012",
+      "ruta": "entradas/C9-012/SSC_Sectores_2026_70.sbx",
+      "id_recurso": "SSC_Sectores_2026_70.sbx",
+      "nombre_recurso": "SSC_Sectores_2026_70.sbx",
+      "estado": "descargado",
+      "bytes": 180,
+      "sha256": "92149d576c93f23af2e012321a001da3c3dcec35baab0db142a06c7f09a03dba",
+      "md5": "b46617c54b33bf428f2b311fb2ad7348",
+      "url": null,
+      "metodo": "original_compartido_por_usuario",
+      "ubicacion_fuente": "/Users/olivos/Downloads/SSC_Sectores_2026/SSC_Sectores_2026_70.sbx",
+      "fecha_recepcion_utc": "2026-11-19T00:31:11.884940+00:00"
+    },
+    {
+      "clave": "C9-012",
+      "ruta": "entradas/C9-012/SSC_Sectores_2026_70.shx",
+      "id_recurso": "SSC_Sectores_2026_70.shx",
+      "nombre_recurso": "SSC_Sectores_2026_70.shx",
+      "estado": "descargado",
+      "bytes": 660,
+      "sha256": "20022320eeb5a2adbf577912c19a5905b893c56599e088175dba18e5905105e5",
+      "md5": "55a4739932100e65335b90c5b4723c41",
+      "url": null,
+      "metodo": "original_compartido_por_usuario",
+      "ubicacion_fuente": "/Users/olivos/Downloads/SSC_Sectores_2026/SSC_Sectores_2026_70.shx",
+      "fecha_recepcion_utc": "2026-11-19T00:31:11.885689+00:00"
+    },
+    {
+      "clave": "C9-012",
+      "ruta": "entradas/C9-012/SSC_Sectores_2026_70.dbf",
+      "id_recurso": "SSC_Sectores_2026_70.dbf",
+      "nombre_recurso": "SSC_Sectores_2026_70.dbf",
+      "estado": "descargado",
+      "bytes": 8766,
+      "sha256": "76562f7d8eccf4dde276112378b22875806247cb14cf6eeaac35b12f1423e473",
+      "md5": "cf898446bd6a137910094b7b6885c935",
+      "url": null,
+      "metodo": "original_compartido_por_usuario",
+      "ubicacion_fuente": "/Users/olivos/Downloads/SSC_Sectores_2026/SSC_Sectores_2026_70.dbf",
+      "fecha_recepcion_utc": "2026-11-19T00:31:11.886625+00:00"
+    },
+    {
+      "clave": "C9-012",
+      "ruta": "entradas/C9-012/SSC_Sectores_2026_70.prj",
+      "id_recurso": "SSC_Sectores_2026_70.prj",
+      "nombre_recurso": "SSC_Sectores_2026_70.prj",
+      "estado": "descargado",
+      "bytes": 402,
+      "sha256": "db708912d14ad1ab84ec61604c667fdc25968fc1a35e5c56cd146d3f45a3c441",
+      "md5": "07a7cb0063624e15e67aad3dde6caa3a",
+      "url": null,
+      "metodo": "original_compartido_por_usuario",
+      "ubicacion_fuente": "/Users/olivos/Downloads/SSC_Sectores_2026/SSC_Sectores_2026_70.prj",
+      "fecha_recepcion_utc": "2026-11-19T00:31:11.887378+00:00"
+    },
+    {
+      "clave": "C9-012",
+      "ruta": "entradas/C9-012/SSC_Sectores_2026_70.sbn",
+      "id_recurso": "SSC_Sectores_2026_70.sbn",
+      "nombre_recurso": "SSC_Sectores_2026_70.sbn",
+      "estado": "descargado",
+      "bytes": 836,
+      "sha256": "4cada38a488b702d6bfa19006f123608118e8c93525938ec75fc2b72257239fa",
+      "md5": "82848237609b92930c9cd04f46133b0e",
+      "url": null,
+      "metodo": "original_compartido_por_usuario",
+      "ubicacion_fuente": "/Users/olivos/Downloads/SSC_Sectores_2026/SSC_Sectores_2026_70.sbn",
+      "fecha_recepcion_utc": "2026-11-19T00:31:11.888374+00:00"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "Alcaldia": "alcaldia",
+    "Zona": "zona",
+    "Cve_Zona": "cve_zona",
+    "Consec_Reg": "consec_reg",
+    "Consec_Sec": "consec_sec",
+    "Nombre_Sec": "nombre_sec"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Fuente local aportada por el usuario. Falta enlace oficial y licencia verificable; revisión documental pendiente."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

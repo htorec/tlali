@@ -1,0 +1,98 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c2_014_ageb_pobreza",
+ "titulo": "Índice de pobreza urbana por AGEB — ageb_pobreza",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C2-014",
+  "paquete": "C2_procesados.zip",
+  "paquete_sha256": "c40a1ec7c8dfba7deb6f4ed150ede8f3dc6ae71cea589a8962d0d475223bf4f0",
+  "gpkg": "capas/c2_014_ageb_pobreza/c2_014_ageb_pobreza.gpkg",
+  "gpkg_sha256": "528651df5f6d8a5047ba0eb8592f53acc9d86a81246ed68074f1ddcf2315aaf0",
+  "geojson": "capas/c2_014_ageb_pobreza/c2_014_ageb_pobreza.geojson",
+  "geojson_sha256": "a0eb614b8b5a9b3b3a9b1fbc161d5597d5403b6430578c6453f895813ea283a8",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/indice-de-pobreza-urbana-por-ageb",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "simplificacion",
+   "tolerancia_m": 1.0,
+   "crs": "EPSG:32614",
+   "preserva_topologia_por_registro": true,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 1.091,
+   "desviacion_maxima_declarada_m": 2.0
+  }
+ ],
+ "simple": "Índice de pobreza urbana por AGEB — ageb_pobreza: 2,432 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C2-014 v1.0.0 (capas/c2_014_ageb_pobreza/c2_014_ageb_pobreza.gpkg); dibujo simplificado; atributos originales por registro_id.",
+ "limites": "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c2_014_ageb_pobreza/ficha.html",
+   "sha256": "a533eb3b8b9d6173bd3f512675361b021421ddb28ab1860cb530fab39cde25c5",
+   "bytes": 4016
+  },
+  {
+   "ruta": "basico/fichas/c2_014_ageb_pobreza/metadata.json",
+   "sha256": "047fbc54f5020a4132de71810fbc007fe0ea99eacbecd2b0a7ee6eec6e3f9cdf",
+   "bytes": 5272
+  },
+  {
+   "ruta": "basico/fichas/c2_014_ageb_pobreza/diccionario.json",
+   "sha256": "e8bb5f1b915962c1870cd9dceaccf901037e159b4ea8077c764b18a3f1e50ca1",
+   "bytes": 11691
+  },
+  {
+   "ruta": "basico/geometrias/c2_014_ageb_pobreza.js",
+   "sha256": "7c38e49e08a02e785527c195652670386c4d5ac2bb4757fc203ebc8b90136613",
+   "bytes": 2153198
+  },
+  {
+   "ruta": "basico/atributos/c2_014_ageb_pobreza.js",
+   "sha256": "6a98e1cafeaec5ae12a82d33d6663530b486607b771613269ceffdfc680e73a9",
+   "bytes": 312355
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c2_014_ageb_pobreza",
+ "pid": "urn:x-cartovisor:fdo:sha256:0a1b66b77bcb0bbb29e7b1c980efe3d7280c33274fbaef04a204f109e2969f4a",
+ "huella": "0a1b66b77bcb0bbb29e7b1c980efe3d7280c33274fbaef04a204f109e2969f4a",
+ "creado": "2026-11-29T05:03:26-06:00"
+}

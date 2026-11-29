@@ -1,0 +1,112 @@
+{
+  "id": "c2_008_vulnerabilidad_mujeres",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c2_008_vulnerabilidad_mujeres",
+  "version": "1.0.0",
+  "clave_inventario": "C2-008",
+  "fila_excel": 22,
+  "titulo_inventario": "Población femenina en situación de vulnerabilidad en la Ciudad de México",
+  "titulo_portal": "Población femenina en situación de vulnerabilidad en la Ciudad de México",
+  "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+  "subtema": "Población",
+  "descripcion_oficial": "Esta base contiene un resumen de valores sobre población femenina en temas de: jefatura femenina en hogares, grado promedio escolar, personas hablante de alguna lengua indígena con español, población desocupada, población menor de 24 años y mayor de 60 y hacinamiento. ",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/poblacion-femenina-en-situacion-de-vulnerabilidad-en-la-ciudad-de-mexico",
+  "productor": "INEGI",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:21.872155+00:00",
+      "2026-11-19T00:27:22.522443+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:43:08.535953",
+    "metadata_modified": "2026-09-01T23:03:01.777652",
+    "version_declarada": "2020",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C2-008",
+    "modo": "archivo",
+    "ruta": "extraidos/C2-008/778924eb-0bbe-4439-870e-84c807b0d265/vulnerabilidad_mujeres.shp",
+    "recurso": "778924eb-0bbe-4439-870e-84c807b0d265",
+    "id": "c2_008_vulnerabilidad_mujeres"
+  },
+  "entrada_sha256": "2db1a36b67d5aefc75a10250010a77d028a26a285f3bb5cff615f0f007342407",
+  "recursos_originales": [
+    {
+      "clave": "C2-008",
+      "fila_excel": 22,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Población femenina en situación de vulnerabilidad en la Ciudad de México",
+      "id_conjunto": "fa0b5386-4747-4e26-a964-5ef3c236c119",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/poblacion-femenina-en-situacion-de-vulnerabilidad-en-la-ciudad-de-mexico",
+      "id_recurso": "ae8dfa38-56df-4336-89b3-33b83bd50c5a",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 4682,
+      "url": "https://datos.cdmx.gob.mx/dataset/fa0b5386-4747-4e26-a964-5ef3c236c119/resource/ae8dfa38-56df-4336-89b3-33b83bd50c5a/download/ae8dfa38-56df-4336-89b3-33b83bd50c5a.csv",
+      "ruta": "entradas/C2-008/ae8dfa38-56df-4336-89b3-33b83bd50c5a.csv",
+      "estado": "descargado",
+      "bytes": 4682,
+      "tamano_coincide_ficha": true,
+      "sha256": "96b7c3e331fe1f89139d6d50e7d043574b25b9e6923decb8e85c7b907f77a02c",
+      "md5": "1f714f967c817b0426d7213bc0283478",
+      "fecha_recepcion_utc": "2026-11-19T00:27:21.872155+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "efbbbf43617465676f72c3ad"
+    },
+    {
+      "clave": "C2-008",
+      "fila_excel": 22,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Población femenina en situación de vulnerabilidad en la Ciudad de México",
+      "id_conjunto": "fa0b5386-4747-4e26-a964-5ef3c236c119",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/poblacion-femenina-en-situacion-de-vulnerabilidad-en-la-ciudad-de-mexico",
+      "id_recurso": "778924eb-0bbe-4439-870e-84c807b0d265",
+      "nombre_recurso": "Población femenina en situación de vulnerabilidad en la Ciudad de México",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1277967,
+      "url": "https://datos.cdmx.gob.mx/dataset/fa0b5386-4747-4e26-a964-5ef3c236c119/resource/778924eb-0bbe-4439-870e-84c807b0d265/download/778924eb-0bbe-4439-870e-84c807b0d265.zip",
+      "ruta": "entradas/C2-008/778924eb-0bbe-4439-870e-84c807b0d265.zip",
+      "estado": "descargado",
+      "bytes": 1277967,
+      "tamano_coincide_ficha": true,
+      "sha256": "9af405e367d0160cd2776e5ac7f5d10beea8f9354c07a6c83b36104ec195a3a0",
+      "md5": "bcffb2cd636ebcb42e4face2a45c1586",
+      "fecha_recepcion_utc": "2026-11-19T00:27:22.522443+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b0304140000000800ea5c"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "cve_ent": "cve_ent",
+    "alcaldia": "alcaldia",
+    "cve_col": "cve_col",
+    "colonia": "colonia",
+    "pob_2010": "pob_2010",
+    "SUP_COL_M2": "sup_col_m2",
+    "POB_2020": "pob_2020",
+    "c_vul_fem": "c_vul_fem"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "1810 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

@@ -1,0 +1,118 @@
+{
+  "id": "c7_011_centros_de_salud",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c7_011_centros_de_salud",
+  "version": "1.0.0",
+  "clave_inventario": "C7-011",
+  "fila_excel": 206,
+  "titulo_inventario": "Centros de Salud",
+  "titulo_portal": "Centros de Salud",
+  "tema": "7. Educación y salud",
+  "subtema": "Salud",
+  "descripcion_oficial": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/centros-de-salud",
+  "productor": "CLUES",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:31.847154+00:00",
+      "2026-11-19T00:27:31.946795+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:40:01.798591",
+    "metadata_modified": "2026-09-01T23:02:20.528824",
+    "version_declarada": "2020",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C7-011",
+    "modo": "archivo",
+    "ruta": "extraidos/C7-011/ec5a37d4-5768-4a15-b1f7-af4559717eb3/Centros de Salud/Centros_de_salud.shp",
+    "recurso": "ec5a37d4-5768-4a15-b1f7-af4559717eb3",
+    "id": "c7_011_centros_de_salud"
+  },
+  "entrada_sha256": "8aa95909d9bb7630b317334837e58a2169c89e79561969927d59808a00db6f87",
+  "recursos_originales": [
+    {
+      "clave": "C7-011",
+      "fila_excel": 206,
+      "tema": "7. Educación y salud",
+      "titulo_conjunto": "Centros de Salud",
+      "id_conjunto": "772078f1-869c-43dc-bc45-68563ff9536d",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/centros-de-salud",
+      "id_recurso": "7be2c92e-3b84-402a-b698-afffe3190d78",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 5192,
+      "url": "https://datos.cdmx.gob.mx/dataset/772078f1-869c-43dc-bc45-68563ff9536d/resource/7be2c92e-3b84-402a-b698-afffe3190d78/download/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "ruta": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "estado": "descargado",
+      "bytes": 5192,
+      "tamano_coincide_ficha": true,
+      "sha256": "a463bd3e3e662931c926fad4aa279ec8b1b96dd7ed2430ecb6bd420ac8d4876a",
+      "md5": "e639fe4b9b551e3a5b5e0246c4724040",
+      "fecha_recepcion_utc": "2026-11-19T00:27:31.847154+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "43617465676f72ed612c2220"
+    },
+    {
+      "clave": "C7-011",
+      "fila_excel": 206,
+      "tema": "7. Educación y salud",
+      "titulo_conjunto": "Centros de Salud",
+      "id_conjunto": "772078f1-869c-43dc-bc45-68563ff9536d",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/centros-de-salud",
+      "id_recurso": "ec5a37d4-5768-4a15-b1f7-af4559717eb3",
+      "nombre_recurso": "Centros de Salud",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 26130,
+      "url": "https://datos.cdmx.gob.mx/dataset/772078f1-869c-43dc-bc45-68563ff9536d/resource/ec5a37d4-5768-4a15-b1f7-af4559717eb3/download/ec5a37d4-5768-4a15-b1f7-af4559717eb3.zip",
+      "ruta": "entradas/C7-011/ec5a37d4-5768-4a15-b1f7-af4559717eb3.zip",
+      "estado": "descargado",
+      "bytes": 26130,
+      "tamano_coincide_ficha": true,
+      "sha256": "eb73b3542a5bd508cb0fffb217d5a4256fc6eb9cda4cef000df9619aa8d0daf6",
+      "md5": "786c7b1959f829ba01fc588cf1d48865",
+      "fecha_recepcion_utc": "2026-11-19T00:27:31.946795+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b0304140000000000b859"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "ID": "id",
+    "NOM_ENT": "nom_ent",
+    "C__ENTIDAD": "c_entidad",
+    "N_MUNICI": "n_munici",
+    "C_MUNI": "c_muni",
+    "N_LOC": "n_loc",
+    "C_LOC": "c_loc",
+    "N_INSTITU": "n_institu",
+    "TOT_CONSU": "tot_consu",
+    "NOM_UNIDAD": "nom_unidad",
+    "ESTATU_OPE": "estatu_ope",
+    "LONGITUD": "longitud",
+    "LATITUD": "latitud",
+    "tipo_centr": "tipo_centr"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

@@ -1,0 +1,560 @@
+{
+  "campos": [
+    {
+      "campo_origen": "cve_ent",
+      "campo_entrega": "cve_ent",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 1,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "cve_ent",
+          "definicion": "Clave de la Entidad Federativa",
+          "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Vivienda",
+            "Nombre de la base y/o conjunto de datos": "ri_11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+            "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+            "Etiqueta del campo o variable": "cve_ent",
+            "Descripció de Campo": "Clave de la Entidad Federativa",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "alcaldia",
+      "campo_entrega": "alcaldia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 1,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "alcaldia",
+          "definicion": "Nombre de la alcaldía",
+          "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Vivienda",
+            "Nombre de la base y/o conjunto de datos": "ri_11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+            "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+            "Etiqueta del campo o variable": "alcaldia",
+            "Descripció de Campo": "Nombre de la alcaldía",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "cve_col",
+      "campo_entrega": "cve_col",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 1,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "cve_col",
+          "definicion": "Clave de colonia",
+          "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Vivienda",
+            "Nombre de la base y/o conjunto de datos": "ri_11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+            "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+            "Etiqueta del campo o variable": "cve_col",
+            "Descripció de Campo": "Clave de colonia",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener cinco dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "colonia",
+      "campo_entrega": "colonia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 1,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "colonia",
+          "definicion": "Nombre de la colonia",
+          "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Vivienda",
+            "Nombre de la base y/o conjunto de datos": "ri_11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+            "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+            "Etiqueta del campo o variable": "colonia",
+            "Descripció de Campo": "Nombre de la colonia",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Catalogo de Unidades Territoriales apartir del Instituto Electoral de la Ciudad de México",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "pob_2010",
+      "campo_entrega": "pob_2010",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "pob_2010",
+          "definicion": "Población censo 2010",
+          "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Vivienda",
+            "Nombre de la base y/o conjunto de datos": "ri_11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+            "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+            "Etiqueta del campo o variable": "pob_2010",
+            "Descripció de Campo": "Población censo 2010",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "SUP_COL_M2",
+      "campo_entrega": "sup_col_m2",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "SUP_COL_M2",
+          "definicion": "Superficie de la colonia en m2",
+          "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Vivienda",
+            "Nombre de la base y/o conjunto de datos": "ri_11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+            "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+            "Etiqueta del campo o variable": "SUP_COL_M2",
+            "Descripció de Campo": "Superficie de la colonia en m2",
+            "Tipo de dato": "Número con decimales",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VIV2010",
+      "campo_entrega": "viv2010",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VIV2010",
+          "definicion": "Vivienda censo 2010",
+          "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Vivienda",
+            "Nombre de la base y/o conjunto de datos": "ri_11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+            "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+            "Etiqueta del campo o variable": "VIV2010",
+            "Descripció de Campo": "Vivienda censo 2010",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "DENVIVHa",
+      "campo_entrega": "denvivha",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "DENVIVHa",
+          "definicion": "Densidad de viviendas (vivienda por habitante) por colonia",
+          "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Vivienda",
+            "Nombre de la base y/o conjunto de datos": "ri_11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+            "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+            "Etiqueta del campo o variable": "DENVIVHa",
+            "Descripció de Campo": "Densidad de viviendas (vivienda por habitante) por colonia",
+            "Tipo de dato": "Número con decimales",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "SUPMNZHa",
+      "campo_entrega": "supmnzha",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "SUPMNZHa",
+          "definicion": "Superficie de manzanas en hectáreas",
+          "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Vivienda",
+            "Nombre de la base y/o conjunto de datos": "ri_11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+            "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+            "Etiqueta del campo o variable": "SUPMNZHa",
+            "Descripció de Campo": "Superficie de manzanas en hectáreas",
+            "Tipo de dato": "Número con decimales",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "C_DENVIVHa",
+      "campo_entrega": "c_denvivha",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "C_DENVIVHa",
+          "definicion": "Campo reclasificado en cuantiles en 5 rangos a partir de \"DENVIVHa\"; donde el valor \"5\" corresponde a una mayor densidad de viviendas mientras que el número \"1\" corresponde a una menor densidad",
+          "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Vivienda",
+            "Nombre de la base y/o conjunto de datos": "ri_11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+            "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+            "Etiqueta del campo o variable": "C_DENVIVHa",
+            "Descripció de Campo": "Campo reclasificado en cuantiles en 5 rangos a partir de \"DENVIVHa\"; donde el valor \"5\" corresponde a una mayor densidad de viviendas mientras que el número \"1\" corresponde a una menor densidad",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "5= Muy Alto\n4= Alto\n3= Media\n2= Baja\n1= Muy Baja",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "cve_ent",
+      "definicion": "Clave de la Entidad Federativa",
+      "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Vivienda",
+        "Nombre de la base y/o conjunto de datos": "ri_11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+        "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+        "Etiqueta del campo o variable": "cve_ent",
+        "Descripció de Campo": "Clave de la Entidad Federativa",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "alcaldia",
+      "definicion": "Nombre de la alcaldía",
+      "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Vivienda",
+        "Nombre de la base y/o conjunto de datos": "ri_11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+        "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+        "Etiqueta del campo o variable": "alcaldia",
+        "Descripció de Campo": "Nombre de la alcaldía",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "cve_col",
+      "definicion": "Clave de colonia",
+      "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Vivienda",
+        "Nombre de la base y/o conjunto de datos": "ri_11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+        "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+        "Etiqueta del campo o variable": "cve_col",
+        "Descripció de Campo": "Clave de colonia",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener cinco dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "colonia",
+      "definicion": "Nombre de la colonia",
+      "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Vivienda",
+        "Nombre de la base y/o conjunto de datos": "ri_11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+        "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+        "Etiqueta del campo o variable": "colonia",
+        "Descripció de Campo": "Nombre de la colonia",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Catalogo de Unidades Territoriales apartir del Instituto Electoral de la Ciudad de México",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "pob_2010",
+      "definicion": "Población censo 2010",
+      "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Vivienda",
+        "Nombre de la base y/o conjunto de datos": "ri_11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+        "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+        "Etiqueta del campo o variable": "pob_2010",
+        "Descripció de Campo": "Población censo 2010",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "SUP_COL_M2",
+      "definicion": "Superficie de la colonia en m2",
+      "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Vivienda",
+        "Nombre de la base y/o conjunto de datos": "ri_11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+        "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+        "Etiqueta del campo o variable": "SUP_COL_M2",
+        "Descripció de Campo": "Superficie de la colonia en m2",
+        "Tipo de dato": "Número con decimales",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VIV2010",
+      "definicion": "Vivienda censo 2010",
+      "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Vivienda",
+        "Nombre de la base y/o conjunto de datos": "ri_11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+        "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+        "Etiqueta del campo o variable": "VIV2010",
+        "Descripció de Campo": "Vivienda censo 2010",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "DENVIVHa",
+      "definicion": "Densidad de viviendas (vivienda por habitante) por colonia",
+      "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Vivienda",
+        "Nombre de la base y/o conjunto de datos": "ri_11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+        "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+        "Etiqueta del campo o variable": "DENVIVHa",
+        "Descripció de Campo": "Densidad de viviendas (vivienda por habitante) por colonia",
+        "Tipo de dato": "Número con decimales",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "SUPMNZHa",
+      "definicion": "Superficie de manzanas en hectáreas",
+      "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Vivienda",
+        "Nombre de la base y/o conjunto de datos": "ri_11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+        "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+        "Etiqueta del campo o variable": "SUPMNZHa",
+        "Descripció de Campo": "Superficie de manzanas en hectáreas",
+        "Tipo de dato": "Número con decimales",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "C_DENVIVHa",
+      "definicion": "Campo reclasificado en cuantiles en 5 rangos a partir de \"DENVIVHa\"; donde el valor \"5\" corresponde a una mayor densidad de viviendas mientras que el número \"1\" corresponde a una menor densidad",
+      "documento": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Vivienda",
+        "Nombre de la base y/o conjunto de datos": "ri_11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "RI-11 Densidad habitacional por colonia (viv/ha)",
+        "Descripción de capa": "Densidad de viviendas (viv/ha) por colonia",
+        "Etiqueta del campo o variable": "C_DENVIVHa",
+        "Descripció de Campo": "Campo reclasificado en cuantiles en 5 rangos a partir de \"DENVIVHa\"; donde el valor \"5\" corresponde a una mayor densidad de viviendas mientras que el número \"1\" corresponde a una menor densidad",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "5= Muy Alto\n4= Alto\n3= Media\n2= Baja\n1= Muy Baja",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

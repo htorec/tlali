@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "e07c_aprendizajes_y_voz.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/e07c_aprendizajes_y_voz.py»: e07c_aprendizajes_y_voz.py · cuatro aprendizajes contundentes y voz ciudadana simulada (PS_r03).",
+  "experto": "144 líneas; SHA-256 f33266eb1b7d1a7e9a099f1212992e18c623a80a660bc69739786c69db7811c1; copia en codigo_usado/codigo/pipeline/e07c_aprendizajes_y_voz.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/e07c_aprendizajes_y_voz.py",
+      "sha256": "f33266eb1b7d1a7e9a099f1212992e18c623a80a660bc69739786c69db7811c1",
+      "bytes": 12031
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/e07c_aprendizajes_y_voz.py",
+    "lineas": 144
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-e07c-aprendizajes-y-voz-py-04d2bd1c",
+  "id": "cartovisor:PS:r03:codigo:e07c-aprendizajes-y-voz-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:04d2bd1c24500a3859babfce7d6dc584b8b13d622de9b78cbdcf1201528d8979",
+  "huella": "04d2bd1c24500a3859babfce7d6dc584b8b13d622de9b78cbdcf1201528d8979"
+}

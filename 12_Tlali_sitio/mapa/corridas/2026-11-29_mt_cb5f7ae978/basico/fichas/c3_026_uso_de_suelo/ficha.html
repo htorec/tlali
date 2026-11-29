@@ -1,0 +1,27 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Uso de suelo — uso-de-suelo</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:1150px;margin:35px auto;padding:0 22px;color:#203440}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:9px;border-bottom:1px solid #cdd7dc;text-align:left;vertical-align:top}th{background:#e8f2f5}a{color:#12618c}pre{padding:16px;background:#edf1f4;overflow:auto}.aviso{padding:15px;background:#fff3cf}</style><body><h1>Uso de suelo — uso-de-suelo</h1><p><a href="../../index.html">Volver al catálogo</a></p><p>Clave C3-026 · 11750 registros dibujables · 0 registros en revisión.</p><p><a href="c3_026_uso_de_suelo.gpkg">GeoPackage</a> · <a href="c3_026_uso_de_suelo.geojson">GeoJSON</a> · <a href="metadata.json">Metadatos</a> · <a href="diccionario.json">Diccionario</a> · <a href="calidad.json">Calidad</a> · <a href="cambios_geometria.json">Cambios por registro</a></p><p>Uso de suelo de la Ciudad de México por alcaldía, cuenta catastral, calle, número, colonia, código postal, superficie, clave de uso, tipo de uso, clave de densidad, densidad, niveles, altura, área libre, coordenadas y referencia a las fichas de información del portal CiudadMX. 
+
+</p><h2>Advertencias de uso</h2><ul><li>Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición.</li><li>Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana.</li><li>SHP:11750 puntos; CSV:1216028 filas. Son alcances distintos. Ver decision del usuario, no se unieron por orden ni se presentó SHP como base catastral completa.</li><li>La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.</li></ul><h2>GeoQA: antes y después</h2><table><tr><th>Regla</th><th>Entrada</th><th>Entrega</th></tr><tr><td>missing_crs</td><td>0</td><td>0</td></tr><tr><td>invalid_crs</td><td>0</td><td>0</td></tr><tr><td>null_geometry</td><td>0</td><td>0</td></tr><tr><td>duplicate_geometry_same_layer</td><td>16</td><td>16</td></tr></table><p>Las diferencias en coincidencias exactas dependen de precisión y representación. No se borraron duplicados. No simples en líneas no equivale a geometría inválida.</p><h2>Procedencia y temporalidad</h2><pre>{
+  &quot;fuente_pagina&quot;: &quot;https://datos.cdmx.gob.mx/dataset/uso-de-suelo&quot;,
+  &quot;productor&quot;: &quot;Secretaría de Desarrollo Urbano y Vivienda (SEDUVI)&quot;,
+  &quot;licencia_declarada&quot;: {
+    &quot;license_id&quot;: &quot;CC-BY-4.0-ESP&quot;,
+    &quot;license_title&quot;: &quot;CC-BY-4.0-ESP&quot;,
+    &quot;license_url&quot;: null,
+    &quot;isopen&quot;: false
+  },
+  &quot;fechas&quot;: {
+    &quot;recepcion_recursos_utc&quot;: [
+      &quot;2026-11-19T00:27:24.518122+00:00&quot;,
+      &quot;2026-11-19T00:28:05.896587+00:00&quot;
+    ],
+    &quot;metadata_created&quot;: &quot;2026-08-27T22:43:00.762035&quot;,
+    &quot;metadata_modified&quot;: &quot;2026-09-01T23:10:42.441750&quot;,
+    &quot;version_declarada&quot;: &quot;&quot;,
+    &quot;periodicidad&quot;: &quot;no_aplica&quot;,
+    &quot;anios_mencionados_en_titulo_o_descripcion&quot;: [],
+    &quot;nota_temporalidad&quot;: &quot;Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos.&quot;
+  },
+  &quot;crs_origen&quot;: &quot;EPSG:4326&quot;,
+  &quot;crs_gpkg&quot;: &quot;EPSG:32614&quot;,
+  &quot;crs_geojson&quot;: &quot;EPSG:4326, longitud/latitud 2D RFC7946&quot;
+}</pre><h2>Campos</h2><table><tr><th>Origen → entrega</th><th>Tipo</th><th>Definición oficial</th></tr><tr><td>_id → id</td><td>int32</td><td>No localizada; no se inventó</td></tr><tr><td>id → id_2</td><td>int32</td><td>No localizada; no se inventó</td></tr><tr><td>alcaldi → alcaldi</td><td>object</td><td>No localizada; no se inventó</td></tr><tr><td>cnt_cts → cnt_cts</td><td>int32</td><td>No localizada; no se inventó</td></tr><tr><td>calle → calle</td><td>object</td><td>No localizada; no se inventó</td></tr><tr><td>no_xtrn → no_xtrn</td><td>float64</td><td>No localizada; no se inventó</td></tr><tr><td>colonia → colonia</td><td>object</td><td>No localizada; no se inventó</td></tr><tr><td>cdg_pst → cdg_pst</td><td>object</td><td>No localizada; no se inventó</td></tr><tr><td>us_dscr → us_dscr</td><td>object</td><td>No localizada; no se inventó</td></tr><tr><td>superfc → superfc</td><td>float64</td><td>No localizada; no se inventó</td></tr><tr><td>dnsdd_d → dnsdd_d</td><td>object</td><td>No localizada; no se inventó</td></tr><tr><td>niveles → niveles</td><td>float64</td><td>No localizada; no se inventó</td></tr><tr><td>altura → altura</td><td>float64</td><td>No localizada; no se inventó</td></tr><tr><td>are_lbr → are_lbr</td><td>float64</td><td>No localizada; no se inventó</td></tr><tr><td>mnm_vvn → mnm_vvn</td><td>float64</td><td>No localizada; no se inventó</td></tr><tr><td>cordnds → cordnds</td><td>object</td><td>No localizada; no se inventó</td></tr><tr><td>lg_cddm → lg_cddm</td><td>object</td><td>No localizada; no se inventó</td></tr><tr><td>geopont → geopont</td><td>object</td><td>No localizada; no se inventó</td></tr></table></body></html>

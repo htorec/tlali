@@ -1,0 +1,89 @@
+{
+  "tipo": "indicador",
+  "nombre": "mir_corte_seguimiento_1",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07_evaluar.py",
+      "sha256": "5d9220767f0337e05c237a499dbe935d9ac81b8362f37d869cdcd1a03a73795a"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Seguimiento 1 (mes +6): 20 corredores en operación; efecto en robos -12.2% (IC90 -30.9 a +6.5); robos evitados netos 54; decisión: CONTINUAR CON MONITOREO Y CORREGIR OBRA.",
+  "experto": "{\"asignacion\": \"necesidad\", \"escenario\": \"interferencia\", \"corte\": \"seguimiento_1\", \"nombre_corte\": \"Seguimiento 1\", \"mes\": 6, \"G1_corredores_intervenidos\": 20, \"G2_km_intervenidos\": 19.662001554992578, \"G3_pct_implementacion_efectiva\": 80.0, \"G3_fallas_activas\": [\"COR0014\", \"COR0148\"], \"G3_reparados\": [], \"G3_sin_efecto_permanente\": [], \"G3_inspeccionados\": 10, \"estado\": \"estimado\", \"I1_peatonal_pct\": 4.321558907361698, \"I1_ic90_inf\": 2.0064861083951238, \"I1_ic90_sup\": 6.636631706328273, \"R1_att_pct\": -12.22962161300817, \"R1_ic90_inf\": -30.94837381581965, \"R1_ic90_sup\": 6.48913058980331, \"R1_att_robos_corredor_mes\": -0.4040759915759914, \"R1_contrafactual_robos_corredor_mes\": 3.3040759915759907, \"R2_robos_evitados_estimados\": 32.32607932607931, \"D1_pct\": -7.98259834434008, \"D1_ic90_inf\": -26.159343390907193, \"D1_ic90_sup\": 10.194146702227034, \"D1_robos_desplazados_estimados\": -21.25398630230746, \"D1_post_ajuste_pct\": null, \"D1_post_ic90_inf\": null, \"D1_post_ic90_sup\": null, \"D1_post_desde_mes\": null, \"N1_robos_evitados_netos_estimados\": 53.58006562838677, \"N2_WDQ\": 1.439840239640538, \"costo_acumulado_mxn\": 80647533.52571008, \"costo_inversion_mxn\": 78648006.21997033, \"costo_mantenimiento_mxn\": 1999527.3057397385, \"costo_reparacion_mxn\": 0.0, \"costo_ampliacion_mxn\": 0.0, \"E1_costo_por_robo_evitado_neto_mxn\": 1505177.9534025604, \"Q1_att_pct_alta_marginacion\": -1.9619375811474369, \"Q1_att_pct_resto\": -14.504443760756601, \"H1_att_pct_cerca_metro\": -4.251003236763874, \"H1_cerca_ic90_inf\": -35.90783997141537, \"H1_cerca_ic90_sup\": 27.40583349788762, \"H1_att_pct_resto\": -39.62182697288898, \"H1_resto_ic90_inf\": -57.7124475870487, \"H1_resto_ic90_sup\": -21.531206358729264, \"H1_diferencia_pp\": 35.37082373612511, \"H1_dif_ic90_inf\": 14.830028289998786, \"H1_dif_ic90_sup\": 55.911619182251435, \"H1_n_cerca\": 10, \"H1_n_resto\": 10, \"pretendencia_p\": 0.35929917519301524, \"pretendencia_placebo_pct\": -7.366998847173092, \"n_tratados\": 20, \"n_controles\": 199, \"rd2_revisada_en_corte\": false, \"rd2_activada\": false, \"rd2_activada_en_este_corte\": false, \"rd2_inicio_mes\": null, \"rd2_d1_que_activo\": null, \"semaforo\": {\"G1\": \"verde\", \"G3\": \"ambar\", \"I1\": \"verde\", \"R1\": \"ambar\", \"D1\": \"verde\", \"N1\": \"verde\", \"Q1\": \"ambar\", \"V1\": \"verde\"}, \"decision\": \"CONTINUAR CON MONITOREO Y CORREGIR OBRA\", \"recomendacion\": \"Todavía no hay evidencia suficiente para afirmar un efecto: es pronto (los árboles y la luz tardan ~9 meses en madurar).\", \"acciones\": [\"Alerta de implementación (RD1): 2 corredor(es) con falla de obra; repararlos antes del siguiente corte.\", \"Revisar equidad: en colonias de alta marginación el efecto es menor.\"]}",
+  "indicador": {
+    "G1_corredores_intervenidos": 20,
+    "G2_km_intervenidos": 19.662001554992578,
+    "G3_pct_implementacion_efectiva": 80.0,
+    "I1_peatonal_pct": 4.321558907361698,
+    "I1_ic90_inf": 2.0064861083951238,
+    "I1_ic90_sup": 6.636631706328273,
+    "R1_att_pct": -12.22962161300817,
+    "R1_ic90_inf": -30.94837381581965,
+    "R1_ic90_sup": 6.48913058980331,
+    "R2_robos_evitados_estimados": 32.32607932607931,
+    "D1_pct": -7.98259834434008,
+    "D1_ic90_inf": -26.159343390907193,
+    "D1_ic90_sup": 10.194146702227034,
+    "D1_post_ajuste_pct": null,
+    "N1_robos_evitados_netos_estimados": 53.58006562838677,
+    "N2_WDQ": 1.439840239640538,
+    "costo_acumulado_mxn": 80647533.52571008,
+    "E1_costo_por_robo_evitado_neto_mxn": 1505177.9534025604,
+    "Q1_att_pct_alta_marginacion": -1.9619375811474369,
+    "Q1_att_pct_resto": -14.504443760756601,
+    "H1_att_pct_cerca_metro": -4.251003236763874,
+    "H1_att_pct_resto": -39.62182697288898,
+    "H1_diferencia_pp": 35.37082373612511,
+    "pretendencia_p": 0.35929917519301524,
+    "decision": "CONTINUAR CON MONITOREO Y CORREGIR OBRA"
+  },
+  "implicacion": "Insumo de la ficha ejecutiva y del tablero de este corte. Todavía no hay evidencia suficiente para afirmar un efecto: es pronto (los árboles y la luz tardan ~9 meses en madurar).",
+  "limites": "Datos simulados (escenario interferencia, asignación por necesidad). Costos supuestos. Marginación c_us: se asume que valores mayores indican más marginación (dirección no documentada en la ficha de origen) y el índice incluye carpetas de investigación entre sus insumos.",
+  "padres": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+    "fdo-resultado-panel-sintetico-observado-12d7711f",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-poligonos-asignacion-corredores-1e62076c",
+    "fdo-poligonos-corredores-candidatos-65b234b5",
+    "fdo-codigo-e07-evaluar-py-78872603",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31.json",
+    "fdo-resultado-panel-sintetico-observado-12d7711f.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-poligonos-asignacion-corredores-1e62076c.json",
+    "fdo-poligonos-corredores-candidatos-65b234b5.json",
+    "fdo-codigo-e07-evaluar-py-78872603.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:34-06:00",
+  "fdo_id": "fdo-indicador-mir-corte-seguimiento-1-25d170bb",
+  "id": "cartovisor:PS:r03:indicador:mir-corte-seguimiento-1",
+  "pid": "urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e",
+  "huella": "25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e"
+}

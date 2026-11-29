@@ -1,0 +1,94 @@
+{
+  "tipo": "resultado",
+  "nombre": "voz_ciudadana_agregado",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07c_aprendizajes_y_voz.py",
+      "sha256": "f33266eb1b7d1a7e9a099f1212992e18c623a80a660bc69739786c69db7811c1"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543",
+      "fdo-resultado-percepcion-por-corte-9de02a07",
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-codigo-e07c-aprendizajes-y-voz-py-04d2bd1c"
+    ]
+  },
+  "simple": "Valoración ciudadana simulada (600 respuestas): qué tanto los resultados del programa reflejan las necesidades de la gente, por dimensión y perfil.",
+  "experto": "{'seguridad_al_caminar': {'si': 421, 'en_parte': 96, 'no': 83}, 'arboles_y_sombra': {'si': 326, 'en_parte': 142, 'no': 132}, 'iluminacion': {'si': 456, 'en_parte': 66, 'no': 78}, 'banquetas_y_cruces': {'si': 310, 'en_parte': 147, 'no': 143}, 'desplazamiento_a_mi_calle': {'si': 315, 'en_parte': 159, 'no': 126}}",
+  "indicador": {
+    "seguridad_al_caminar": {
+      "si": 421,
+      "en_parte": 96,
+      "no": 83
+    },
+    "arboles_y_sombra": {
+      "si": 326,
+      "en_parte": 142,
+      "no": 132
+    },
+    "iluminacion": {
+      "si": 456,
+      "en_parte": 66,
+      "no": 78
+    },
+    "banquetas_y_cruces": {
+      "si": 310,
+      "en_parte": 147,
+      "no": 143
+    },
+    "desplazamiento_a_mi_calle": {
+      "si": 315,
+      "en_parte": 159,
+      "no": 126
+    }
+  },
+  "implicacion": "Prototipo de cómo la voz ciudadana se suma a los indicadores en la ficha para decidir.",
+  "limites": "Datos simulados; no es una consulta real ni una muestra representativa. Esquema PS-voz-1.0 sin datos personales.",
+  "padres": [
+    "fdo-resultado-decisiones-y-aprendizajes-21d67543",
+    "fdo-resultado-percepcion-por-corte-9de02a07",
+    "fdo-resultado-efecto-programa-final-cc48bf16",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-codigo-e07c-aprendizajes-y-voz-py-04d2bd1c"
+  ],
+  "padres_json": [
+    "fdo-resultado-decisiones-y-aprendizajes-21d67543.json",
+    "fdo-resultado-percepcion-por-corte-9de02a07.json",
+    "fdo-resultado-efecto-programa-final-cc48bf16.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-codigo-e07c-aprendizajes-y-voz-py-04d2bd1c.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "evaluacion/voz_ciudadana_agregado.json",
+      "sha256": "c8c7a6fb6cbd39957de6452a5c9ac734ebd8e61dd9187e949a641285f2cb8b17",
+      "bytes": 1855
+    },
+    {
+      "ruta": "evaluacion/esquema_PS-voz-1.0.json",
+      "sha256": "66acfea9b4696c7bfaa7af6a84f0051c3d960e667aeef832066b7868a7096f0f",
+      "bytes": 1976
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:35-06:00",
+  "fdo_id": "fdo-resultado-voz-ciudadana-agregado-becc3f3d",
+  "id": "cartovisor:PS:r03:resultado:voz-ciudadana-agregado",
+  "pid": "urn:x-cartovisor:fdo:sha256:becc3f3de541dae8a59959e056c8b66ac12158d263a54f6d4d2880468511088f",
+  "huella": "becc3f3de541dae8a59959e056c8b66ac12158d263a54f6d4d2880468511088f"
+}

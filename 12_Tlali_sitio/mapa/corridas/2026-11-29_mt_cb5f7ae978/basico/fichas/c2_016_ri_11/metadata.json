@@ -1,0 +1,114 @@
+{
+  "id": "c2_016_ri_11",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c2_016_ri_11",
+  "version": "1.0.0",
+  "clave_inventario": "C2-016",
+  "fila_excel": 30,
+  "titulo_inventario": "Densidad habitacional por colonia",
+  "titulo_portal": "Densidad habitacional por colonia",
+  "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+  "subtema": "Vivienda",
+  "descripcion_oficial": "Densidad habitacional por colonia a partir el número de viviendas entre la superficie de la colonia (viv/ha) en la Ciudad de México.",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/densidad-habitacional-por-colonia-viv-ha",
+  "productor": "INEGI / Inventario Nacional de Vivienda",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:23.133085+00:00",
+      "2026-11-19T00:27:23.328501+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:42:25.266925",
+    "metadata_modified": "2026-09-01T23:04:29.633421",
+    "version_declarada": "2010 / 2016",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C2-016",
+    "modo": "archivo",
+    "ruta": "extraidos/C2-016/09d45813-c566-40bb-ace8-5b9c17831c99/densidad_vivha/ri_11.shp",
+    "recurso": "09d45813-c566-40bb-ace8-5b9c17831c99",
+    "id": "c2_016_ri_11"
+  },
+  "entrada_sha256": "9bfd1eec3157b9e31b92666d954fdfa06c07c76de7727864ef17cafa2d5b3bbe",
+  "recursos_originales": [
+    {
+      "clave": "C2-016",
+      "fila_excel": 30,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Densidad habitacional por colonia",
+      "id_conjunto": "94e3f9e6-b650-47cf-a5b9-e4dd47001a93",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/densidad-habitacional-por-colonia-viv-ha",
+      "id_recurso": "ccbe43c9-e953-4dd7-ae41-1beb3c356b29",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 3158,
+      "url": "https://datos.cdmx.gob.mx/dataset/94e3f9e6-b650-47cf-a5b9-e4dd47001a93/resource/ccbe43c9-e953-4dd7-ae41-1beb3c356b29/download/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "ruta": "entradas/C2-016/ccbe43c9-e953-4dd7-ae41-1beb3c356b29.csv",
+      "estado": "descargado",
+      "bytes": 3158,
+      "tamano_coincide_ficha": true,
+      "sha256": "7051af728e01e9df163c3c2738a4a7ceee27da01b910808fc7f987e49e98dbaa",
+      "md5": "08a3591e55eacdabd4cd567b14975db2",
+      "fecha_recepcion_utc": "2026-11-19T00:27:23.133085+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "436c61766520537562736973"
+    },
+    {
+      "clave": "C2-016",
+      "fila_excel": 30,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Densidad habitacional por colonia",
+      "id_conjunto": "94e3f9e6-b650-47cf-a5b9-e4dd47001a93",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/densidad-habitacional-por-colonia-viv-ha",
+      "id_recurso": "09d45813-c566-40bb-ace8-5b9c17831c99",
+      "nombre_recurso": "Densidad habitacional por colonia (viv/ha)",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1363370,
+      "url": "https://datos.cdmx.gob.mx/dataset/94e3f9e6-b650-47cf-a5b9-e4dd47001a93/resource/09d45813-c566-40bb-ace8-5b9c17831c99/download/09d45813-c566-40bb-ace8-5b9c17831c99.zip",
+      "ruta": "entradas/C2-016/09d45813-c566-40bb-ace8-5b9c17831c99.zip",
+      "estado": "descargado",
+      "bytes": 1363370,
+      "tamano_coincide_ficha": true,
+      "sha256": "31d399e24a86ff884ad6f7c5c4590fa048545a3fcf22224a4e79da1807c97773",
+      "md5": "f54d4841a6baf4e22224cceae79524c2",
+      "fecha_recepcion_utc": "2026-11-19T00:27:23.328501+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b0304140000000000165f"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "cve_ent": "cve_ent",
+    "alcaldia": "alcaldia",
+    "cve_col": "cve_col",
+    "colonia": "colonia",
+    "pob_2010": "pob_2010",
+    "SUP_COL_M2": "sup_col_m2",
+    "VIV2010": "viv2010",
+    "DENVIVHa": "denvivha",
+    "SUPMNZHa": "supmnzha",
+    "C_DENVIVHa": "c_denvivha"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "1810 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

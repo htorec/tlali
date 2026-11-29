@@ -1,0 +1,131 @@
+{
+  "tipo": "fuente",
+  "nombre": "dw_dir",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2022_03_p_trees.tif",
+        "sha256": "4208e2e5dc080767e2890b2f50ca793312a17fce2fcbc1f5b2ffe0c2814650f5",
+        "bytes": 112734
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2022_03_p_built.tif",
+        "sha256": "4b0b34bd00b2aa328780817e8450a544636918b46ce9b543056e3650d970ece3",
+        "bytes": 109059
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2022_03_valid_equiv_days.tif",
+        "sha256": "f0dc60b9f9635ac6a7a439fb76a16c151f8ccdb2ad3579bb28b85af360ed5836",
+        "bytes": 21499
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2022_04_p_trees.tif",
+        "sha256": "79a63e08581be361aecc697b6a50e12eb7df2fd8484c4f6b400c5187729909e9",
+        "bytes": 112876
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2022_04_p_built.tif",
+        "sha256": "885ebcf3f116b615fccceb9fa10df4ba8b2968e989490c6a3599a0db9cd50428",
+        "bytes": 109332
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2022_04_valid_equiv_days.tif",
+        "sha256": "525759d516672b52b44910b8967fd56b2012f239db0930ba82eb8fd8de4988f3",
+        "bytes": 17598
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2022_05_p_trees.tif",
+        "sha256": "3dfb67d6d826cffc159eea3956ff66425b22c33088218ee9469a561ae8c95d7c",
+        "bytes": 109862
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2022_05_p_built.tif",
+        "sha256": "6283c686f3e3f92a27910f97769563e4bd7a3e07a91112c0ec130a8a719a98f4",
+        "bytes": 107029
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2022_05_valid_equiv_days.tif",
+        "sha256": "d9a70bc6d5629a06375b79004bffea1a8e04d03b7fe66dbefd81dc9932f3ff81",
+        "bytes": 18667
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2023_03_p_trees.tif",
+        "sha256": "645e92b6f98e305c6d5b85361cb5f7afa1d31f3e3ec228be34ada3342ead2682",
+        "bytes": 112664
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2023_03_p_built.tif",
+        "sha256": "1b0f16d66293dfa4ca453e01968fa651c641a2d5fde28b41a2284bb227d88670",
+        "bytes": 109061
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2023_03_valid_equiv_days.tif",
+        "sha256": "cb22be7f42dffc7977025a013c8683ad4db4a6ee3371673e8c478689a1f5515e",
+        "bytes": 16057
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2023_04_p_trees.tif",
+        "sha256": "ae025c7c943ddf02dd3b2be9ebb707a43223339c55fe0a6bff762cb5e71d1ef3",
+        "bytes": 112371
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2023_04_p_built.tif",
+        "sha256": "6d5bd8aae8eed3400ecfc2296b2eed0cbfa5133ab7956a95a3180dd7984fbac7",
+        "bytes": 108918
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2023_04_valid_equiv_days.tif",
+        "sha256": "9d76704242c5068b8fad3177823b90d0f4ac06ac610118b8dafc7a5cc71d80bc",
+        "bytes": 19935
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2023_05_p_trees.tif",
+        "sha256": "5ea7760915b7ad1b7e61c0646c147054e33a30631bcebeb7802197bfce33c998",
+        "bytes": 104805
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2023_05_p_built.tif",
+        "sha256": "9bed28bb5e1d428f870a9a11f11b13a28541508f231ac2265acd357b8440d23b",
+        "bytes": 101955
+      },
+      {
+        "ruta": "Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/2023_05_valid_equiv_days.tif",
+        "sha256": "0fef18a348767e6650bcd96ed0929b985c5f87638e2fdaee1e9d5974dda0dfae",
+        "bytes": 22448
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e01_extraer.py",
+      "sha256": "ffdb6b1a1db212c0430a91e7011a4228e72790d13c2fe9ed2d49b463c98d0f92"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": []
+  },
+  "simple": "Insumo real registrado: Dynamic World V1, probabilidades medias mensuales marzo-mayo 2022/2023 (I40 r02).",
+  "experto": "18 archivo(s) con SHA-256; origen Cartovisor_Intercambio_GEE/03_Iteraciones/I40/I40_r02_Recepcion_Completa_DynamicWorld/Cartovisor_Consumo_DynamicWorld_I40_r02.zip::capas/; creador Google/WRI Dynamic World; procesado por el equipo (I40 r02).",
+  "indicador": null,
+  "implicacion": "Cualquier resultado que use este insumo puede rastrearse hasta estos bytes.",
+  "limites": "La huella prueba identidad de bytes, no exactitud, vigencia ni completitud del registro.",
+  "padres": [],
+  "salidas": [],
+  "parametros": {
+    "clave": "dw_dir"
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "CC-BY 4.0 (Dynamic World)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:24:36-06:00",
+  "fdo_id": "fdo-fuente-dw-dir-fefdaa70",
+  "id": "cartovisor:PS:r01:fuente:dw-dir",
+  "pid": "urn:x-cartovisor:fdo:sha256:fefdaa7068ca1f7d0a8b9a6a9d24892ce2dc608259120a4354cee00d9710b617",
+  "huella": "fefdaa7068ca1f7d0a8b9a6a9d24892ce2dc608259120a4354cee00d9710b617"
+}

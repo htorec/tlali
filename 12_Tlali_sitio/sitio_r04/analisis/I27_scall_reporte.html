@@ -1,0 +1,239 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SCALL: registros de donación y seguimiento pendiente</title><style>body{font:16px/1.5 system-ui;margin:2rem;max-width:1100px}table{border-collapse:collapse;font-size:13px}td,th{border:1px solid #bbb;padding:.35rem;text-align:left;vertical-align:top}section{margin:2rem 0}.table{overflow-x:auto}code{overflow-wrap:anywhere}h1,h2{line-height:1.2}@media print{body{margin:0}thead{display:table-header-group}}</style>
+<body><h1>SCALL: registros de donación y seguimiento pendiente</h1><p>I27 · Diagnóstico técnico · Uso interno · Sin evaluación causal ni verificación física.</p>
+<section><h2>1. Identificación, versiones y alcance</h2>
+<p>Corrida fuente: i3-c9b6bc29107627d4-5b9d4c6242684bb5</p>
+<p>Huella fuente: c9b6bc29107627d46fadcbe972fb7834f5f2c4f8b89da9523743f425c3ed0a96</p>
+<p>Instantáneas de periodos no armonizados. Fecha de proceso no es observación; límites recibidos no son necesariamente históricos.</p>
+<p>I27 genera una lectura técnica y una entrega resoluble. No contiene una nueva estimación ni certifica la aplicación del visor.</p>
+
+</section>
+<section><h2>2. Resumen para la decisión</h2>
+<p>Diagnóstico del registro recibido de donaciones y propuesta de verificación documental y operativa. Los sectores de localización no constituyen cohortes temporales. No se acredita funcionamiento, ahorro de agua o necesidad territorial.</p>
+<p>¿Dónde se distribuyen los registros de donación SCALL recibidos y qué verificaciones documentales y operativas hacen falta para su seguimiento?</p>
+<p>Organizar revisión documental y trabajo de campo; no ordenar obras, certificar elegibilidad ni atribuir impacto.</p>
+
+</section>
+<section><h2>3. Teoría de cambio y evaluación pendiente</h2>
+<p>Una donación que se instala, opera y se mantiene podría contribuir al suministro. El registro de donación no demuestra esas etapas ni ahorro hídrico.</p>
+<p>Hipótesis de actuación; no resultado causal. Requisitos para evaluar: [&quot;Intervención real con fecha, unidad y localización comprobables.&quot;, &quot;Resultado observado antes/después y comparadores pertinentes.&quot;, &quot;Diseño explícito, periodos y soportes compatibles, restricciones de publicación.&quot;]</p>
+
+</section>
+<section><h2>4. Fuentes, permisos y calidad</h2>
+<p>Contratos históricos preservados. Fecha de descarga o proceso no acredita observación ni vigencia. Uso interno; publicación no autorizada.</p>
+<p></p><div class="table"><table><thead><tr><th>Fuente</th><th>Productor</th><th>Periodo declarado</th><th>SHA256</th><th>Permiso</th></tr></thead><tbody>
+<tr><td>sectors</td><td>receive@2:receive_units</td><td>{&quot;basis&quot;: &quot;Etiqueta 2026_2; fecha efectiva no confirmada&quot;, &quot;cutoff&quot;: null, &quot;end&quot;: null, &quot;start&quot;: null, &quot;status&quot;: &quot;label_only&quot;}</td><td>8b13610dba3babaf8d7f400ee11714679ee529b09b879d6862455b2b3f7540d0</td><td>Uso interno; redistribución institucional pendiente</td></tr>
+<tr><td>boroughs</td><td>receive@2:receive_units</td><td>{&quot;basis&quot;: &quot;Corte desconocido; no inferir de fecha de obtención&quot;, &quot;cutoff&quot;: null, &quot;end&quot;: null, &quot;start&quot;: null, &quot;status&quot;: &quot;unknown&quot;}</td><td>031a99f6c634f5ac9c0dd67223f53cdca346925452a416e7579e46d0fbd661cf</td><td>Condiciones de datos originales pendientes</td></tr>
+<tr><td>scall</td><td>SEDEMA/ADIP, atribución declarada del recurso SCALL; registro Donacion Rio Arronte; operador efectivo pendiente</td><td>{&quot;basis&quot;: &quot;Rango observado de Fecha_de_I; no certifica instalación, puesta en operación ni permanencia. Límites SSC recibidos con etiqueta 2026.&quot;, &quot;cutoff&quot;: null, &quot;end&quot;: &quot;2021-11-25&quot;, &quot;start&quot;: &quot;2021-10-25&quot;, &quot;status&quot;: &quot;label_only&quot;}</td><td>08084c8b1182431376f575ffa3cc0278013f8706312aea338db0e1b931559e58</td><td>Portal declara CC-BY-4.0-ESP; licencia exacta y condiciones del recurso pendientes</td></tr>
+</tbody></table></div>
+
+
+</section>
+<section><h2>5. Unidades, soporte y agregación</h2>
+<p>Sectores y alcaldías son particiones alternativas del inventario: no se suman.</p>
+<p>La comparación administrativa no aísla escala de zonificación ni constituye un estudio completo de MAUP.</p>
+<p>Mantener IDs opacos. Aplicar todos los filtros del contrato antes de una unión territorial.</p>
+<p>Cero es un valor; desconocido, no aplicable y sin cobertura requieren estados distintos. No convertir null a cero.</p>
+<p>Los kilómetros de shapes conservan multiplicidad. No son cobertura vial única, frecuencia, demanda ni tiempo de viaje.</p>
+<p>No distribuir población por superficie. La compatibilidad geométrica no acredita contemporaneidad.</p>
+<p>Las cifras de soporte marginal históricas no sustituyen el soporte conjunto y local de I24/I25.</p>
+
+</section>
+<section><h2>6. Resultados derivados del inventario</h2>
+<p></p><div class="table"><table><thead><tr><th>ID</th><th>Resultado</th><th>Valor</th><th>Unidad</th><th>Clase de evidencia</th><th>Límite</th></tr></thead><tbody>
+<tr><td>records</td><td>Registros originales conservados</td><td>1079</td><td>count</td><td>derived_real_data</td><td>Universo completo recibido; no servicio/instalación certificados.</td></tr>
+<tr><td>coordinates</td><td>Registros en coordenadas coincidentes</td><td>22</td><td>count</td><td>derived_real_data</td><td>Se conservan IDs distintos; coincidencia no demuestra duplicidad.</td></tr>
+<tr><td>sectors_assigned</td><td>Registros asignados a sectores</td><td>1079</td><td>count</td><td>derived_real_data</td><td>Regla espacial y soporte de este caso.</td></tr>
+<tr><td>sectors_unassigned</td><td>Registros no asignados a sectores</td><td>0</td><td>count</td><td>derived_real_data</td><td>Conservados en auditoría; no reasignados arbitrariamente.</td></tr>
+<tr><td>boroughs_assigned</td><td>Registros asignados a alcaldías</td><td>1079</td><td>count</td><td>derived_real_data</td><td>No sumar al total de sectores; particiones alternativas.</td></tr>
+<tr><td>date_min</td><td>Primera Fecha_de_I declarada</td><td>2021-10-25</td><td>date</td><td>derived_real_data</td><td>Significado pendiente; no fecha de instalación certificada.</td></tr>
+<tr><td>date_max</td><td>Última Fecha_de_I declarada</td><td>2021-11-25</td><td>date</td><td>derived_real_data</td><td>Significado pendiente; no fecha de instalación certificada.</td></tr>
+<tr><td>empty_sectors</td><td>Sectores sin registros asignados de este inventario</td><td>68</td><td>count</td><td>derived_real_data</td><td>No significa ausencia de SCALL, necesidad hídrica ni elegibilidad.</td></tr>
+</tbody></table></div>
+<p><a href="../../packages/i22/scall/artifacts/analisis/profile/qa.json">records · /output_records</a> · SHA256 <code>49496c7b38cffc766d5321575f3492af1a79eb42479a71323c1db148c854e589</code></p><p><a href="../../packages/i22/scall/artifacts/analisis/profile/qa.json">coordinates · /records_at_repeated_coordinates</a> · SHA256 <code>49496c7b38cffc766d5321575f3492af1a79eb42479a71323c1db148c854e589</code></p><p><a href="../../packages/i22/scall/artifacts/analisis/actions_sectors/summary.json">sectors_assigned · /assigned_records</a> · SHA256 <code>b8c52c06341d6ce01b5650b2f60efb101098a1a76f131e1be4c4ab03e4b2af26</code></p><p><a href="../../packages/i22/scall/artifacts/analisis/actions_sectors/summary.json">sectors_unassigned · /unassigned_records</a> · SHA256 <code>b8c52c06341d6ce01b5650b2f60efb101098a1a76f131e1be4c4ab03e4b2af26</code></p><p><a href="../../packages/i22/scall/artifacts/analisis/actions_boroughs/summary.json">boroughs_assigned · /assigned_records</a> · SHA256 <code>d559f438b4d23324d9d928e34d64950bb770f6c00041e0ec085539dee6a5c0a7</code></p><p><a href="../../packages/i22/scall/artifacts/analisis/profile/qa.json">date_min · /date_min</a> · SHA256 <code>49496c7b38cffc766d5321575f3492af1a79eb42479a71323c1db148c854e589</code></p><p><a href="../../packages/i22/scall/artifacts/analisis/profile/qa.json">date_max · /date_max</a> · SHA256 <code>49496c7b38cffc766d5321575f3492af1a79eb42479a71323c1db148c854e589</code></p><p><a href="../../packages/i22/scall/artifacts/analisis/summarize_sectors/summary.json">empty_sectors · /units_without_records</a> · SHA256 <code>785270acfe248adfa775213fb89a8fc755c103c233c75b4824ab75d6ca4c55cd</code></p>
+
+</section>
+<section><h2>7. Modelos, sensibilidad y evidencia metodológica</h2>
+<p>No se ha ajustado OLS, GWR ni un modelo de impacto para SCALL. La salida describe registros y su distribución; no debe reutilizar los coeficientes del caso transporte.</p>
+<p>Estado de inferencia: not_applicable_no_model</p>
+<p>Las simulaciones y referencias metodológicas se separan del inventario observado. Sus p y rangos no acreditan efectos locales de política.</p>
+
+</section>
+<section><h2>8. Validación y soporte de las predicciones</h2>
+<p>No aplicable: este caso no contiene un modelo ajustado.</p>
+
+</section>
+<section><h2>9. Pruebas, capacidades y bloqueos</h2>
+<p>Los estados describen evidencia del pipeline, no certificación del frontend. Los fallos metodológicos siguen visibles.</p>
+<p></p><div class="table"><table><thead><tr><th>Componente</th><th>Estado heredado</th><th>Alcance</th></tr></thead><tbody>
+<tr><td>Identificación, fuentes y parámetros</td><td>implemented</td><td>Fuentes versionadas y recepción; trazabilidad por etapa.</td></tr>
+<tr><td>Resumen para decisión</td><td>implemented</td><td>Cifras extraídas de evidencia y colas de revisión; sin intervención aprobada.</td></tr>
+<tr><td>Teoría de cambio</td><td>exploratory</td><td>Hipótesis declarada; no efecto observado.</td></tr>
+<tr><td>Validación y calidad</td><td>implemented</td><td>Conteos, categorías, estados espaciales y originales conservados.</td></tr>
+<tr><td>Unidades y agregación</td><td>exploratory</td><td>Comparación descriptiva; escala y zonificación no aisladas.</td></tr>
+<tr><td>Regresión global y GWR</td><td>blocked</td><td>Sin respuesta de funcionamiento/resultado ni covariables y diseño compatibles.</td></tr>
+<tr><td>Scan espacial/espacio-temporal</td><td>blocked</td><td>Faltan eventos/conteos de interés, modelo nulo, ventana y exposición justificados.</td></tr>
+<tr><td>Concentración y ley de potencia</td><td>pending</td><td>No hay prueba de cola/alternativas; los conteos territoriales no acreditan ley de potencia.</td></tr>
+<tr><td>Evaluación de intervención</td><td>blocked</td><td>Faltan intervención comprobada, fechas, resultados y comparadores.</td></tr>
+<tr><td>Pruebas falsables y pendientes</td><td>implemented</td><td>Conservación y verificación de salidas; revisión documental explícitamente pendiente.</td></tr>
+<tr><td>Tablas por región y capas para visor</td><td>implemented</td><td>Tablas y capas enlazables; no se construye una nueva interfaz.</td></tr>
+<tr><td>FDO, metadatos y permisos</td><td>implemented</td><td>Contratos y genealogía por etapa; cierre después de salidas y semántica.</td></tr>
+<tr><td>Implicaciones y límites</td><td>implemented</td><td>Diagnóstico/seguimiento; cero y ausencia de información no equivalen a ausencia del fenómeno.</td></tr>
+</tbody></table></div>
+
+
+</section>
+<section><h2>10. Tablas territoriales de revisión</h2>
+<p>Sectores y alcaldías son particiones alternativas. No sumar ambas. Candidatos a revisión no son un ranking de obras ni una certificación física. Una proporción sin denominador se mantiene nula.</p>
+<p></p><div class="table"><table><thead><tr><th>partition</th><th>unit_id</th><th>unit_name</th><th>proposed_action</th><th>n_candidates</th><th>denominator_all</th><th>share_candidates</th><th>share_state</th><th>data_state</th><th>support_state</th></tr></thead><tbody>
+<tr><td>sectors</td><td>[&quot;ALVARO OBREGON&quot;,&quot;ALPES&quot;]</td><td>ALPES</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;ALVARO OBREGON&quot;,&quot;PLATEROS&quot;]</td><td>PLATEROS</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;ALVARO OBREGON&quot;,&quot;SAN ANGEL&quot;]</td><td>SAN ANGEL</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;ALVARO OBREGON&quot;,&quot;SANTA FE&quot;]</td><td>SANTA FE</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;AZCAPOTZALCO&quot;,&quot;CLAVERIA&quot;]</td><td>CLAVERIA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;AZCAPOTZALCO&quot;,&quot;CUITLAHUAC&quot;]</td><td>CUITLAHUAC</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;AZCAPOTZALCO&quot;,&quot;HORMIGA&quot;]</td><td>HORMIGA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;AZCAPOTZALCO&quot;,&quot;LA RAZA&quot;]</td><td>LA RAZA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;BENITO JUAREZ&quot;,&quot;DEL VALLE&quot;]</td><td>DEL VALLE</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;BENITO JUAREZ&quot;,&quot;NAPOLES&quot;]</td><td>NAPOLES</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;BENITO JUAREZ&quot;,&quot;NARVARTE-ALAMOS&quot;]</td><td>NARVARTE-ALAMOS</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;BENITO JUAREZ&quot;,&quot;PORTALES-NATIVITAS&quot;]</td><td>PORTALES-NATIVITAS</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;COYOACAN&quot;,&quot;COYOACAN&quot;]</td><td>COYOACAN</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;COYOACAN&quot;,&quot;CULHUACAN&quot;]</td><td>CULHUACAN</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;COYOACAN&quot;,&quot;TAXQUEÑA&quot;]</td><td>TAXQUEÑA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;COYOACAN&quot;,&quot;UNIVERSIDAD&quot;]</td><td>UNIVERSIDAD</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;COYOACAN&quot;,&quot;XOTEPINGO&quot;]</td><td>XOTEPINGO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;CUAJIMALPA&quot;,&quot;CUAJIMALPA&quot;]</td><td>CUAJIMALPA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;CUAJIMALPA&quot;,&quot;EL YAQUI&quot;]</td><td>EL YAQUI</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;CUAUHTEMOC&quot;,&quot;ANGEL&quot;]</td><td>ANGEL</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;CUAUHTEMOC&quot;,&quot;ASTURIAS&quot;]</td><td>ASTURIAS</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;CUAUHTEMOC&quot;,&quot;BUENAVISTA&quot;]</td><td>BUENAVISTA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;CUAUHTEMOC&quot;,&quot;CENTRO HISTORICO&quot;]</td><td>CENTRO HISTORICO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;CUAUHTEMOC&quot;,&quot;MORELOS&quot;]</td><td>MORELOS</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;CUAUHTEMOC&quot;,&quot;ROMA&quot;]</td><td>ROMA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;CUAUHTEMOC&quot;,&quot;TLATELOLCO&quot;]</td><td>TLATELOLCO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;GUSTAVO A MADERO&quot;,&quot;ARAGON&quot;]</td><td>ARAGON</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;GUSTAVO A MADERO&quot;,&quot;CUAUTEPEC&quot;]</td><td>CUAUTEPEC</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;GUSTAVO A MADERO&quot;,&quot;CUCHILLA&quot;]</td><td>CUCHILLA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;GUSTAVO A MADERO&quot;,&quot;LINDAVISTA&quot;]</td><td>LINDAVISTA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;GUSTAVO A MADERO&quot;,&quot;PRADERA&quot;]</td><td>PRADERA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;GUSTAVO A MADERO&quot;,&quot;QUIROGA&quot;]</td><td>QUIROGA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;GUSTAVO A MADERO&quot;,&quot;TEPEYAC&quot;]</td><td>TEPEYAC</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;GUSTAVO A MADERO&quot;,&quot;TICOMAN&quot;]</td><td>TICOMAN</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTACALCO&quot;,&quot;IZTACCIHUATL&quot;]</td><td>IZTACCIHUATL</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTACALCO&quot;,&quot;PANTITLAN&quot;]</td><td>PANTITLAN</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTACALCO&quot;,&quot;TLACOTAL&quot;]</td><td>TLACOTAL</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTAPALAPA&quot;,&quot;ABASTO-REFORMA&quot;]</td><td>ABASTO-REFORMA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTAPALAPA&quot;,&quot;CHURUBUSCO&quot;]</td><td>CHURUBUSCO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTAPALAPA&quot;,&quot;ESTRELLA&quot;]</td><td>ESTRELLA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTAPALAPA&quot;,&quot;GRANJAS&quot;]</td><td>GRANJAS</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTAPALAPA&quot;,&quot;OASIS&quot;]</td><td>OASIS</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTAPALAPA&quot;,&quot;QUETZAL&quot;]</td><td>QUETZAL</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>663</td><td>663</td><td>1.0</td><td>observed</td><td>observed_records</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTAPALAPA&quot;,&quot;SANTA CRUZ&quot;]</td><td>SANTA CRUZ</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTAPALAPA&quot;,&quot;TEOTONGO&quot;]</td><td>TEOTONGO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>416</td><td>416</td><td>1.0</td><td>observed</td><td>observed_records</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;IZTAPALAPA&quot;,&quot;TEZONCO&quot;]</td><td>TEZONCO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;MAGDALENA CONTRERAS&quot;,&quot;DINAMO&quot;]</td><td>DINAMO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;MAGDALENA CONTRERAS&quot;,&quot;SAN JERONIMO&quot;]</td><td>SAN JERONIMO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;MIGUEL HIDALGO&quot;,&quot;CHAPULTEPEC&quot;]</td><td>CHAPULTEPEC</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;MIGUEL HIDALGO&quot;,&quot;POLANCO-CASTILLO&quot;]</td><td>POLANCO-CASTILLO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;MIGUEL HIDALGO&quot;,&quot;SOTELO&quot;]</td><td>SOTELO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;MIGUEL HIDALGO&quot;,&quot;TACUBA&quot;]</td><td>TACUBA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;MIGUEL HIDALGO&quot;,&quot;TACUBAYA&quot;]</td><td>TACUBAYA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;MILPA ALTA&quot;,&quot;MILPA ALTA&quot;]</td><td>MILPA ALTA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;MILPA ALTA&quot;,&quot;TECOMITL&quot;]</td><td>TECOMITL</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;TLAHUAC&quot;,&quot;MIXQUIC&quot;]</td><td>MIXQUIC</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;TLAHUAC&quot;,&quot;ZAPOTITLA&quot;]</td><td>ZAPOTITLA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;TLALPAN&quot;,&quot;COAPA&quot;]</td><td>COAPA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;TLALPAN&quot;,&quot;FUENTE&quot;]</td><td>FUENTE</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;TLALPAN&quot;,&quot;HUIPULCO-HOSPITALES&quot;]</td><td>HUIPULCO-HOSPITALES</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;TLALPAN&quot;,&quot;PADIERNA&quot;]</td><td>PADIERNA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;TLALPAN&quot;,&quot;TOPILEJO&quot;]</td><td>TOPILEJO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;VENUSTIANO CARRANZA&quot;,&quot;ARENAL&quot;]</td><td>ARENAL</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;VENUSTIANO CARRANZA&quot;,&quot;CONGRESO&quot;]</td><td>CONGRESO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;VENUSTIANO CARRANZA&quot;,&quot;CONSULADO&quot;]</td><td>CONSULADO</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;VENUSTIANO CARRANZA&quot;,&quot;MERCED-BALBUENA&quot;]</td><td>MERCED-BALBUENA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;VENUSTIANO CARRANZA&quot;,&quot;MOCTEZUMA&quot;]</td><td>MOCTEZUMA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;VENUSTIANO CARRANZA&quot;,&quot;ZARAGOZA&quot;]</td><td>ZARAGOZA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;XOCHIMILCO&quot;,&quot;LA NORIA&quot;]</td><td>LA NORIA</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>sectors</td><td>[&quot;XOCHIMILCO&quot;,&quot;TEPEPAN&quot;]</td><td>TEPEPAN</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09002&quot;]</td><td>Azcapotzalco</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09003&quot;]</td><td>Coyoacán</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09004&quot;]</td><td>Cuajimalpa de Morelos</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09005&quot;]</td><td>Gustavo A. Madero</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09006&quot;]</td><td>Iztacalco</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09007&quot;]</td><td>Iztapalapa</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>1079</td><td>1079</td><td>1.0</td><td>observed</td><td>observed_records</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09008&quot;]</td><td>La Magdalena Contreras</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09009&quot;]</td><td>Milpa Alta</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09010&quot;]</td><td>Álvaro Obregón</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09011&quot;]</td><td>Tláhuac</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09012&quot;]</td><td>Tlalpan</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09013&quot;]</td><td>Xochimilco</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09014&quot;]</td><td>Benito Juárez</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09015&quot;]</td><td>Cuauhtémoc</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09016&quot;]</td><td>Miguel Hidalgo</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+<tr><td>boroughs</td><td>[&quot;09017&quot;]</td><td>Venustiano Carranza</td><td>verificar_instalacion_funcionamiento_y_fecha</td><td>0</td><td>0</td><td>Sin valor; consultar estado</td><td>not_applicable</td><td>no_records_in_inventory</td><td>Sin valor; consultar estado</td></tr>
+</tbody></table></div>
+
+
+</section>
+<section><h2>11. Catálogo para visor y trazabilidad</h2>
+<p>El reporte es un artefacto de la corrida I27. Su FDO y sello se generan después de los reportes y objetos semánticos; consultar CIERRE_I27.json en la entrega.</p>
+<p>Usar indice_productos_i27.json y lector_i27.py. Los IDs son opacos; filtrar antes de unir. Los catálogos efectivos mantienen las 14 enmiendas de I26.</p>
+<p></p><div class="table"><table><thead><tr><th>ID</th><th>Tipo</th><th>SHA256</th><th>Bytes</th></tr></thead><tbody>
+<tr><td>i22:scall:sectors_statistics</td><td>table</td><td>b59b702b238db224b6cd208601c81696a5c5c34ff87eaef7645a5b937ab5520c</td><td>10445</td></tr>
+<tr><td>i22:scall:sectors_unit_statistics</td><td>table</td><td>538eff1cd2d08689cd0c94760cf92a7be7fae75dc8c7a58b484cd3bc23c1ed97</td><td>7546</td></tr>
+<tr><td>i22:scall:sectors_periods</td><td>table</td><td>ce586fdc3e27e8ddaf637041d2cf86b7fa70e1cdc0b1f083862ba61342afc094</td><td>415</td></tr>
+<tr><td>i22:scall:sectors_actions</td><td>table</td><td>50cee883dc03dde0d0096f0b5301c1b6f7c2d84bf4b4a3955671f09a545a2a63</td><td>10878</td></tr>
+<tr><td>i22:scall:boroughs_statistics</td><td>table</td><td>968ea1d226362c895b4115bee9307147eac112115f82efd2e198acf814c463b1</td><td>2186</td></tr>
+<tr><td>i22:scall:boroughs_unit_statistics</td><td>table</td><td>c0d9293fa5102066543ef23a6a93159f2f614b82f0876e794a189a41a5491ad6</td><td>1502</td></tr>
+<tr><td>i22:scall:boroughs_periods</td><td>table</td><td>515df7b2db28f2836a1b274bf7c25b1ccd0bb23dfd2a664eebee24726b90e3c6</td><td>204</td></tr>
+<tr><td>i22:scall:boroughs_actions</td><td>table</td><td>8b8e89a16310e570cb88760ded8c959a16fae3fa84b64b7a1441507157b37e01</td><td>2262</td></tr>
+<tr><td>i22:scall:common_statistics</td><td>table</td><td>2d40be503c6e900a3f79d7205fad59049f16c8e916448820d4308a6e85ca1f69</td><td>13178</td></tr>
+<tr><td>i22:scall:evidence</td><td>table</td><td>47a5e51d07e42bddfe838f9b4d0043a0ada354320ff8387591a17d36a886e87a</td><td>2369</td></tr>
+<tr><td>i22:scall:capabilities</td><td>table</td><td>56020914e7d164647292ae7d4277685665a937f7824a1c50556c61d174c19fe2</td><td>1805</td></tr>
+<tr><td>i22:scall:report_report</td><td>document</td><td>5825a7915c566363a70449a1aebd054c7642b07e471c7cd3652be7e0b9a495ab</td><td>5940</td></tr>
+<tr><td>i22:scall:report_content</td><td>document</td><td>27c717979e203fe8118fb582dcdf7337910250cc46bb0c13c9ef1ec62766509f</td><td>64583</td></tr>
+<tr><td>i22:scall:evidence_profile</td><td>document</td><td>49496c7b38cffc766d5321575f3492af1a79eb42479a71323c1db148c854e589</td><td>799</td></tr>
+<tr><td>i22:scall:evidence_common</td><td>document</td><td>4b9be9cfb93bb5ce1d639d74008c573c7b016a1862e105f633a88979b09e565e</td><td>750</td></tr>
+<tr><td>i22:scall:evidence_sectors</td><td>document</td><td>785270acfe248adfa775213fb89a8fc755c103c233c75b4824ab75d6ca4c55cd</td><td>26238</td></tr>
+<tr><td>i22:scall:evidence_actions_sectors</td><td>document</td><td>b8c52c06341d6ce01b5650b2f60efb101098a1a76f131e1be4c4ab03e4b2af26</td><td>684</td></tr>
+<tr><td>i22:scall:evidence_boroughs</td><td>document</td><td>8fd2dee8c564f694d026f4bbbee4a4b2a14a1fd7e5189ecf0b8609c39d38c35c</td><td>6109</td></tr>
+<tr><td>i22:scall:evidence_actions_boroughs</td><td>document</td><td>d559f438b4d23324d9d928e34d64950bb770f6c00041e0ec085539dee6a5c0a7</td><td>685</td></tr>
+<tr><td>i22:scall:sectors:geojson</td><td>layer_asset</td><td>695ced805141f601c75fe58717ae9972a91c433a663bdf792d182cc1f5790290</td><td>1018149</td></tr>
+<tr><td>i22:scall:sectors:gpkg</td><td>layer_asset</td><td>e29bed283aeb712e2f131badc1725aba6f8a3599f7bd439eed60e7a5c9ea7144</td><td>753664</td></tr>
+<tr><td>i22:scall:sectors:attributes</td><td>layer_asset</td><td>1cc075fd3c0ed68d39a53fbae6bf42980f3e90b3021fbacd424b2335e9fb328e</td><td>9170</td></tr>
+<tr><td>i22:scall:sectors:schema</td><td>layer_asset</td><td>a285bc033c04c81070e8b5849d58ae7ec7085db9e09d77e521f38493f970c098</td><td>5584</td></tr>
+<tr><td>i22:scall:sectors:qa</td><td>layer_asset</td><td>232523c7220c227cb773433abc3a787fb3c69f0bdb9778c5380d62ece9761b79</td><td>622</td></tr>
+<tr><td>i22:scall:boroughs:geojson</td><td>layer_asset</td><td>d550d4fe349529b2f8d17957b64a62c690e2792ea13577120d22bb3d70219550</td><td>685878</td></tr>
+<tr><td>i22:scall:boroughs:gpkg</td><td>layer_asset</td><td>74fb8a9bb04f8aee38088aebe4d1e9e14b69b13e61d4f34117b40554d904fe9a</td><td>380928</td></tr>
+<tr><td>i22:scall:boroughs:attributes</td><td>layer_asset</td><td>705c0e270b043056cfa458e92235bdac06a3c2677e23985ca162954a4b5b7a76</td><td>1843</td></tr>
+<tr><td>i22:scall:boroughs:schema</td><td>layer_asset</td><td>50236f9428cfa0fb51d2c1fa1b86924fc77e024183e02a171b2516f3449a3ddd</td><td>5572</td></tr>
+<tr><td>i22:scall:boroughs:qa</td><td>layer_asset</td><td>c20935d493c770b262e715883c3a05c68ee5bdbe8b0399bae81b19e77b955bfa</td><td>623</td></tr>
+</tbody></table></div>
+
+
+</section>
+<section><h2>12. Implicaciones y límites</h2>
+<p>Las limitaciones históricas describen sus corridas de origen; I27 no reejecuta ni sustituye esos modelos.</p>
+<p>Diagnóstico del inventario recibido y colas propuestas de revisión. Uso interno; sin servicio vigente, verificación física, necesidad poblacional ni efecto causal certificados.</p>
+<p>Los 1,079 registros documentan donaciones; no acreditan una cohorte temporal ni sistemas funcionando.</p>
+<p>Fecha_de_I e Instalado requieren definición del productor. No se calcula ahorro, volumen captado ni eficacia.</p>
+<p>No se distribuye población por superficie ni se atribuye necesidad hídrica a territorios sin registros.</p>
+<p>Expedientes, domicilios, puntos y colas individuales SCALL quedan fuera del paquete frontend; originales y auditoría completa son internos.</p>
+<p>Nueva corrida I10 con original de SHA idéntico a I5; resultados históricos I5 no comparados porque sus corridas completas no están disponibles aquí.</p>
+<p>Cruce espacial con límites recibidos de otro corte; no representa una comparación temporal.</p>
+
+</section>
+<section><h2>13. Datos y decisiones para habilitar el siguiente análisis</h2>
+<p></p><div class="table"><table><thead><tr><th>Capacidad</th><th>Estado</th><th>Dato necesario</th><th>Aceptación</th></tr></thead><tbody>
+<tr><td>GWR</td><td>blocked</td><td>Respuesta y covariables reales compatibles; soporte, periodo y modelo global diagnosticado.</td><td>Validar universo, variación, dependencia espacial, bandwidth, colinealidad y sensibilidad.</td></tr>
+<tr><td>Kulldorff scan</td><td>blocked</td><td>Eventos/conteos, ventana y exposición/modelo nulo; los registros de servicios no son eventos de riesgo.</td><td>Especificar estimando y modelo antes de elegir distribución y simulaciones.</td></tr>
+<tr><td>Evaluación causal</td><td>blocked</td><td>Intervención fechada, resultado antes/después y comparadores adecuados.</td><td>Protocolo y comprobaciones de comparabilidad; nunca inferir impacto del inventario.</td></tr>
+<tr><td>Ley de potencia</td><td>blocked</td><td>Variable y universo con cola justificable; alternativas y pruebas.</td><td>Concentración descriptiva no acredita scale-free.</td></tr>
+<tr><td>MAUP completo</td><td>blocked</td><td>Zonificaciones y escalas controladas, soporte comparable y denominadores.</td><td>Separar escala, zonificación y selección; esta entrega sólo compara particiones sobre los mismos IDs.</td></tr>
+<tr><td>Ahorro hídrico y focalización de necesidad</td><td>blocked</td><td>Semántica de Fecha_de_I, instalación efectiva, operación, capacidad, volúmenes y necesidad hídrica compatibles.</td><td>Verificación operativa, serie temporal y denominadores; el registro de donación no basta.</td></tr>
+</tbody></table></div>
+
+
+</section>
+</body></html>

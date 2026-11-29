@@ -1,0 +1,245 @@
+{
+  "tipo": "resultado",
+  "nombre": "efecto_por_geometria",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07_evaluar.py",
+      "sha256": "5d9220767f0337e05c237a499dbe935d9ac81b8362f37d869cdcd1a03a73795a"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "El mismo programa se ve distinto según cómo se divida la ciudad: fuerte en el corredor, diluido en la alcaldía.",
+  "experto": "[{\"geometria\":\"alcaldia\",\"unidades_afectadas\":12.0,\"unidades_con_informacion\":12.0,\"mediana_efecto_estimado\":-1.8781765551,\"mediana_efecto_verdadero\":-0.4367527742,\"p10_estimado\":-8.9730930631,\"p90_estimado\":3.0060865617},{\"geometria\":\"bloque_600m\",\"unidades_afectadas\":240.0,\"unidades_con_informacion\":151.0,\"mediana_efecto_estimado\":-12.0394299742,\"mediana_efecto_verdadero\":0.0,\"p10_estimado\":-45.4251692437,\"p90_estimado\":31.6665497268},{\"geometria\":\"bloque_900m\",\"unidades_afectadas\":143.0,\"unidades_con_informacion\":107.0,\"mediana_efecto_estimado\":-9.7143659017,\"mediana_efecto_verdadero\":0.0,\"p10_estimado\":-42.9444951184,\"p90_estimado\":29.0383220869},{\"geometria\":\"colonia\",\"unidades_afectadas\":183.0,\"unidades_con_informacion\":151.0,\"mediana_efecto_estimado\":-10.8507736225,\"mediana_efecto_verdadero\":0.0,\"p10_estimado\":-37.8728946845,\"p90_estimado\":26.4170990514},{\"geometria\":\"cuadro_300m\",\"unidades_afectadas\":675.0,\"unidades_con_informacion\":231.0,\"mediana_efecto_estimado\":-23.9259934912,\"mediana_efecto_verdadero\":0.0,\"p10_estimado\":-57.2083713388,\"p90_estimado\":40.4443197085}]",
+  "indicador": [
+    {
+      "geometria": "alcaldia",
+      "unidades_afectadas": 12.0,
+      "unidades_con_informacion": 12.0,
+      "mediana_efecto_estimado": -1.878176555142419,
+      "mediana_efecto_verdadero": -0.43675277419938374,
+      "p10_estimado": -8.973093063063022,
+      "p90_estimado": 3.0060865616579435
+    },
+    {
+      "geometria": "bloque_600m",
+      "unidades_afectadas": 240.0,
+      "unidades_con_informacion": 151.0,
+      "mediana_efecto_estimado": -12.03942997421258,
+      "mediana_efecto_verdadero": 0.0,
+      "p10_estimado": -45.42516924369476,
+      "p90_estimado": 31.666549726750382
+    },
+    {
+      "geometria": "bloque_900m",
+      "unidades_afectadas": 143.0,
+      "unidades_con_informacion": 107.0,
+      "mediana_efecto_estimado": -9.714365901656874,
+      "mediana_efecto_verdadero": 0.0,
+      "p10_estimado": -42.94449511840816,
+      "p90_estimado": 29.03832208685597
+    },
+    {
+      "geometria": "colonia",
+      "unidades_afectadas": 183.0,
+      "unidades_con_informacion": 151.0,
+      "mediana_efecto_estimado": -10.850773622512754,
+      "mediana_efecto_verdadero": 0.0,
+      "p10_estimado": -37.87289468448889,
+      "p90_estimado": 26.41709905137015
+    },
+    {
+      "geometria": "cuadro_300m",
+      "unidades_afectadas": 675.0,
+      "unidades_con_informacion": 231.0,
+      "mediana_efecto_estimado": -23.925993491210885,
+      "mediana_efecto_verdadero": 0.0,
+      "p10_estimado": -57.20837133880612,
+      "p90_estimado": 40.44431970853377
+    }
+  ],
+  "implicacion": "Elegir la unidad de reporte cambia la conclusión: reportar al nivel del corredor y de sus calles vecinas.",
+  "limites": "Datos simulados. Estimación por cociente de cambios (DiD en razón, base de 24 meses) contra el resto de la ciudad no afectada; sólo se muestra en unidades con al menos 5 robos simulados en la base. En unidades pequeñas la estimación por unidad es muy ruidosa y exagera la reducción por regresión a la media: por eso la evaluación oficial se hace por corredor.",
+  "padres": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+    "fdo-resultado-panel-sintetico-observado-12d7711f",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-poligonos-asignacion-corredores-1e62076c",
+    "fdo-poligonos-corredores-candidatos-65b234b5",
+    "fdo-codigo-e07-evaluar-py-78872603",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31.json",
+    "fdo-resultado-panel-sintetico-observado-12d7711f.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-poligonos-asignacion-corredores-1e62076c.json",
+    "fdo-poligonos-corredores-candidatos-65b234b5.json",
+    "fdo-codigo-e07-evaluar-py-78872603.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "evaluacion/efecto_por_geometria.csv",
+      "sha256": "7dd655fc28fbf021b9a9fa9a95d7aeb9a18b4b6482381667f5c193e3f1ec9763",
+      "bytes": 7407308
+    },
+    {
+      "ruta": "evaluacion/resumen_maup_efecto.csv",
+      "sha256": "5d301fe12442393530abebb8f0622ff9c81f61ead368813bd903e03c3534dc74",
+      "bytes": 561
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_alcaldia_final.tif",
+      "sha256": "288bb82cd04a87be5d33fc524f855c8dcd6cc94fee4fb13b72750defa8afa886",
+      "bytes": 2924
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_alcaldia_seguimiento_1.tif",
+      "sha256": "e9e3f03d32a14da16dc6a2492b540c50a449293633b28d9fe8664fcc27b4b29c",
+      "bytes": 2927
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_alcaldia_seguimiento_2.tif",
+      "sha256": "ce6944d47aac46871100536f03a931210e499cdb950fa1471ac491f283577b9e",
+      "bytes": 2934
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_alcaldia_seguimiento_3.tif",
+      "sha256": "c05366ae611ebac4c790b300181bad5cd7c28288ea5b64bec4e2d7e16a6991b7",
+      "bytes": 2940
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_alcaldia_seguimiento_4.tif",
+      "sha256": "975d0580f49a619faffbdf083d50d4e00f61b672a01c754efa113bfc7e121838",
+      "bytes": 2927
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_bloque_600m_final.tif",
+      "sha256": "36d83c46ca468e182fb93306d4e94c35589f9c34f711a723dbc6937659bbb7eb",
+      "bytes": 3040
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_bloque_600m_seguimiento_1.tif",
+      "sha256": "0029975c4a08b7b5a2e948e5f732180b8db7f0d65eaee4eb3d0a052645a05f71",
+      "bytes": 2968
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_bloque_600m_seguimiento_2.tif",
+      "sha256": "e7def5f8e2382092b111d3db81ddfb1a238591976fd6f39bb529f09af69d8215",
+      "bytes": 2985
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_bloque_600m_seguimiento_3.tif",
+      "sha256": "4888cb8dd41201f795288ba6e55ba39825b2b89bfc3d10e0101469dfe2690b34",
+      "bytes": 3055
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_bloque_600m_seguimiento_4.tif",
+      "sha256": "74aa9791f257ed74427e762a14a34eec9924ede8f6bbe58e20b79b45d6116580",
+      "bytes": 3044
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_bloque_900m_final.tif",
+      "sha256": "9b3387f13be059b1abf9a793a9030f9bb3b32cbb538c4dc481a6a419a429db7b",
+      "bytes": 2915
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_bloque_900m_seguimiento_1.tif",
+      "sha256": "eef6021ec75a1c7d9e7e0d21f64795d0faa4f4843925e95d246f145a374a317f",
+      "bytes": 2890
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_bloque_900m_seguimiento_2.tif",
+      "sha256": "4ae946776a7b4cdff4cfacb38b460595621cef33f0c0adeb6b972da181fe7caa",
+      "bytes": 2927
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_bloque_900m_seguimiento_3.tif",
+      "sha256": "413de48d19b9dbe914b0a5e9db969e4662327ff2a79553764ca49668c77a2209",
+      "bytes": 2943
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_bloque_900m_seguimiento_4.tif",
+      "sha256": "ffd108f35abd5fe22576ece3b44974888e8d88bd7d0f8d316f15313e13e3b366",
+      "bytes": 2935
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_colonia_final.tif",
+      "sha256": "44a73cc838925d966e97ce10d7ac51d1001f1026edced428df920389ec1d7345",
+      "bytes": 4033
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_colonia_seguimiento_1.tif",
+      "sha256": "7fbadf4200a035ca0276147dae34148934cc2d14b177e9fad72f47ddd9d939fc",
+      "bytes": 3986
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_colonia_seguimiento_2.tif",
+      "sha256": "68a8be1c7458bfe5441c1a590fd7cdbd4ce0c20d8c4c3cd5517bcea218494593",
+      "bytes": 3986
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_colonia_seguimiento_3.tif",
+      "sha256": "3e90becc3480db54bdbb898b066c44c1816b1e8a228ee03ebdb8c75547b481d3",
+      "bytes": 4017
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_colonia_seguimiento_4.tif",
+      "sha256": "d945192dea5c8d09d615b12bc8b99023b3280e0dd97d0d037255f960c80b096c",
+      "bytes": 4066
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_cuadro_300m_final.tif",
+      "sha256": "c0417ea9f18bc0a8f0e03ff75dee0b1a780b1d512ab406dbd06d45e3fca905ae",
+      "bytes": 2892
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_cuadro_300m_seguimiento_1.tif",
+      "sha256": "550136909d7974ecf4980208c44c732ffed04cd275518ceb28f889cac8a2ad4e",
+      "bytes": 2774
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_cuadro_300m_seguimiento_2.tif",
+      "sha256": "641c579feb4e85c8e95a58da882e520bcefc7481c58a72bdc85f4a8a244cc8b6",
+      "bytes": 2828
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_cuadro_300m_seguimiento_3.tif",
+      "sha256": "850719847b00e452c0b45e709ab49293e63eba526ded0fa10767e9202e3fb1bf",
+      "bytes": 2869
+    },
+    {
+      "ruta": "evaluacion/capas/efecto_estimado_cuadro_300m_seguimiento_4.tif",
+      "sha256": "25eb8f87c7b493e07a7ad265496de75e69d7457782ec1d3f06d6b9defb692729",
+      "bytes": 2887
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:34-06:00",
+  "fdo_id": "fdo-resultado-efecto-por-geometria-c9fb56bb",
+  "id": "cartovisor:PS:r03:resultado:efecto-por-geometria",
+  "pid": "urn:x-cartovisor:fdo:sha256:c9fb56bbf3d03c4d80f21066b03a51a7ea23b34c2e75c4d1bf0f86cf56a77046",
+  "huella": "c9fb56bbf3d03c4d80f21066b03a51a7ea23b34c2e75c4d1bf0f86cf56a77046"
+}

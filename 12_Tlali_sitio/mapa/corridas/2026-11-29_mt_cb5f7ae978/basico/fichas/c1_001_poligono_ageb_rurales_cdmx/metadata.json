@@ -1,0 +1,86 @@
+{
+  "id": "c1_001_poligono_ageb_rurales_cdmx",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c1_001_poligono_ageb_rurales_cdmx",
+  "version": "1.0.0",
+  "clave_inventario": "C1-001",
+  "fila_excel": 2,
+  "titulo_inventario": "AGEB Rurales (Áreas geoestadísticas básicas rurales)",
+  "titulo_portal": "AGEB Rurales (Áreas geoestadísticas básicas rurales)",
+  "tema": "1. Límites territoriales y administrativos",
+  "subtema": "AGEB",
+  "descripcion_oficial": "En este conjunto encontrarás los polígonos que definen los límites de las áreas geoestadísticas básicas rurales de la Ciudad de México de acuerdo con el **[Marco Geoestadístico 2020](https://www.inegi.org.mx/app/biblioteca/ficha.html?upc=889463807469)** generado por el INEGI.",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/ageb-rurales-areas-geoestadisticas-basicas-rurales",
+  "productor": "Agencia Digital de Innovación Pública (ADIP)",
+  "organizacion": "Agencia Digital de Innovación Pública (ADIP)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:21.074662+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:39:54.902246",
+    "metadata_modified": "2026-09-01T23:10:47.674926",
+    "version_declarada": "",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [
+      "2020"
+    ],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C1-001",
+    "modo": "archivo",
+    "ruta": "extraidos/C1-001/5657faf9-e607-4476-b9dc-fbaa993c3476/poligono_ageb_rurales_cdmx.shp",
+    "recurso": "5657faf9-e607-4476-b9dc-fbaa993c3476",
+    "id": "c1_001_poligono_ageb_rurales_cdmx"
+  },
+  "entrada_sha256": "56674f053cb0bc83f69096810ce0c590dfe1c60842c680919abaec2853a57c79",
+  "recursos_originales": [
+    {
+      "clave": "C1-001",
+      "fila_excel": 2,
+      "tema": "1. Límites territoriales y administrativos",
+      "titulo_conjunto": "AGEB Rurales (Áreas geoestadísticas básicas rurales)",
+      "id_conjunto": "92a89930-7baa-4718-8134-45deaa02cbe2",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/ageb-rurales-areas-geoestadisticas-basicas-rurales",
+      "id_recurso": "5657faf9-e607-4476-b9dc-fbaa993c3476",
+      "nombre_recurso": "Límites de AGEB rurales en la Ciudad de México",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 223605,
+      "url": "https://datos.cdmx.gob.mx/dataset/92a89930-7baa-4718-8134-45deaa02cbe2/resource/5657faf9-e607-4476-b9dc-fbaa993c3476/download/5657faf9-e607-4476-b9dc-fbaa993c3476.zip",
+      "ruta": "entradas/C1-001/5657faf9-e607-4476-b9dc-fbaa993c3476.zip",
+      "estado": "descargado",
+      "bytes": 223605,
+      "tamano_coincide_ficha": true,
+      "sha256": "8c13a3daddb75fb02f659fa30f02b40df450fd9afefc93670dfd5a18d4463d0e",
+      "md5": "d6b679edeb22c995eb14f377672455ed",
+      "fecha_recepcion_utc": "2026-11-19T00:27:21.074662+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b0304140000000000f64b"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "CVEGEO": "cvegeo",
+    "CVE_ENT": "cve_ent",
+    "CVE_MUN": "cve_mun",
+    "CVE_AGEB": "cve_ageb"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

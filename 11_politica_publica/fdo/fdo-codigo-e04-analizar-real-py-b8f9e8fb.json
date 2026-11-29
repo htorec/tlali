@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "e04_analizar_real.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/e04_analizar_real.py»: e04_analizar_real.py · RAMA REAL: asociación ecológica entre entorno urbano y robos registrados.",
+  "experto": "203 líneas; SHA-256 1fcd966b41e18101fc884d03c7fa88f31f3f0757be8de61fbad1a53dfc4fb96d; copia en codigo_usado/codigo/pipeline/e04_analizar_real.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/e04_analizar_real.py",
+      "sha256": "1fcd966b41e18101fc884d03c7fa88f31f3f0757be8de61fbad1a53dfc4fb96d",
+      "bytes": 13017
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/e04_analizar_real.py",
+    "lineas": 203
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-e04-analizar-real-py-b8f9e8fb",
+  "id": "cartovisor:PS:r03:codigo:e04-analizar-real-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:b8f9e8fbc3e53499aad22d8dd7c6f5339464a50dbed5316da3cf2260c3f24a96",
+  "huella": "b8f9e8fbc3e53499aad22d8dd7c6f5339464a50dbed5316da3cf2260c3f24a96"
+}

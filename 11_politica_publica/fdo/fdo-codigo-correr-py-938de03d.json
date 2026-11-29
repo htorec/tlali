@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "correr.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/correr.py»: orquestador: lee el plan CSV y ejecuta cada etapa",
+  "experto": "83 líneas; SHA-256 b958178cf1376ea6e246a57f858dfe6ed6ff6868008cd5de0a8c2a0cc5236c54; copia en codigo_usado/codigo/correr.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/correr.py",
+      "sha256": "b958178cf1376ea6e246a57f858dfe6ed6ff6868008cd5de0a8c2a0cc5236c54",
+      "bytes": 3606
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/correr.py",
+    "lineas": 83
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-correr-py-938de03d",
+  "id": "cartovisor:PS:r03:codigo:correr-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:938de03d50cd8d78ab9240b3657bbdd58ced0ca10a73a6b18c2785af3e48cc2c",
+  "huella": "938de03d50cd8d78ab9240b3657bbdd58ced0ca10a73a6b18c2785af3e48cc2c"
+}

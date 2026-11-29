@@ -1,0 +1,106 @@
+{
+  "id": "c2_004_hex_ingresos_unidos",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c2_004_hex_ingresos_unidos",
+  "version": "1.0.0",
+  "clave_inventario": "C2-004",
+  "fila_excel": 18,
+  "titulo_inventario": "Zonas por nivel de ingresos de los hogares",
+  "titulo_portal": "Zonas por nivel de ingresos de los hogares",
+  "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+  "subtema": "Hogares / ingreso",
+  "descripcion_oficial": "Zonas a partir del nivel de ingresos promedio trimestrales en pesos mexicanos de la población de la Ciudad de México a partir de la Encuesta de Ingresos y Gastos de los Hogares de2018 ",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/ingresos-trimestrales-2018",
+  "productor": "INEGI",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:21.654468+00:00",
+      "2026-11-19T00:27:21.826785+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:42:26.066625",
+    "metadata_modified": "2026-09-01T23:08:38.918976",
+    "version_declarada": "2018",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C2-004",
+    "modo": "archivo",
+    "ruta": "extraidos/C2-004/174b5fe1-dbb8-4dc5-aa91-f4433f9d088b/hex_ingresos_trimestrales/hex_ingresos_unidos.shp",
+    "recurso": "174b5fe1-dbb8-4dc5-aa91-f4433f9d088b",
+    "id": "c2_004_hex_ingresos_unidos"
+  },
+  "entrada_sha256": "31523d6109ed31273c3c1faf1f1b1d412e6d44527db3a008230a7b6120b0a52e",
+  "recursos_originales": [
+    {
+      "clave": "C2-004",
+      "fila_excel": 18,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Zonas por nivel de ingresos de los hogares",
+      "id_conjunto": "6262ac1a-406b-4c08-9e7e-294e149cee67",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/ingresos-trimestrales-2018",
+      "id_recurso": "a7a55f5f-4427-418f-ba13-b751e204ca36",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 1297,
+      "url": "https://datos.cdmx.gob.mx/dataset/6262ac1a-406b-4c08-9e7e-294e149cee67/resource/a7a55f5f-4427-418f-ba13-b751e204ca36/download/a7a55f5f-4427-418f-ba13-b751e204ca36.csv",
+      "ruta": "entradas/C2-004/a7a55f5f-4427-418f-ba13-b751e204ca36.csv",
+      "estado": "descargado",
+      "bytes": 1297,
+      "tamano_coincide_ficha": true,
+      "sha256": "95f27b04a3a40b12b4dc8844e9a918d67ae122ac86a44d9c0b53a043c366b5df",
+      "md5": "eeb0c19a6603ce891c7a605a6bac199a",
+      "fecha_recepcion_utc": "2026-11-19T00:27:21.654468+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "436c61766520537562736973"
+    },
+    {
+      "clave": "C2-004",
+      "fila_excel": 18,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Zonas por nivel de ingresos de los hogares",
+      "id_conjunto": "6262ac1a-406b-4c08-9e7e-294e149cee67",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/ingresos-trimestrales-2018",
+      "id_recurso": "174b5fe1-dbb8-4dc5-aa91-f4433f9d088b",
+      "nombre_recurso": "Ingresos Trimestrales Hexágonos",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 14318,
+      "url": "https://datos.cdmx.gob.mx/dataset/6262ac1a-406b-4c08-9e7e-294e149cee67/resource/174b5fe1-dbb8-4dc5-aa91-f4433f9d088b/download/174b5fe1-dbb8-4dc5-aa91-f4433f9d088b.zip",
+      "ruta": "entradas/C2-004/174b5fe1-dbb8-4dc5-aa91-f4433f9d088b.zip",
+      "estado": "descargado",
+      "bytes": 14318,
+      "tamano_coincide_ficha": true,
+      "sha256": "b482bef8f1d543953b15eee0ed799580c495bbd1e6c62ea876e8afc560fda6fd",
+      "md5": "d0236365a4ca85a0ddc9b6beaf339bc1",
+      "fecha_recepcion_utc": "2026-11-19T00:27:21.826785+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000005c52"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "id": "id",
+    "clv_ingre": "clv_ingre",
+    "r_ingreso": "r_ingreso"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

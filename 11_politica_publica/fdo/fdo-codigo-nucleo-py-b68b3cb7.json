@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "nucleo.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/nucleo.py»: nucleo.py · piezas compartidas del pipeline de la Política S (PS_r02).",
+  "experto": "313 líneas; SHA-256 16a9c37f0e201fca82c9e4a972abd081eed305d8afd033417d807b15eb723b92; copia en codigo_usado/codigo/pipeline/nucleo.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/nucleo.py",
+      "sha256": "16a9c37f0e201fca82c9e4a972abd081eed305d8afd033417d807b15eb723b92",
+      "bytes": 13757
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/nucleo.py",
+    "lineas": 313
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-nucleo-py-b68b3cb7",
+  "id": "cartovisor:PS:r03:codigo:nucleo-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:b68b3cb7c305f8f104fff6f2ada7f50c62b30e4755bcb9fe89a7947dbfb38d30",
+  "huella": "b68b3cb7c305f8f104fff6f2ada7f50c62b30e4755bcb9fe89a7947dbfb38d30"
+}

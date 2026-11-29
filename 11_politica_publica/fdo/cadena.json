@@ -1,0 +1,1598 @@
+{
+  "nodos": [
+    {
+      "fdo_id": "fdo-armonizacion-celdas-covariables-300m-234fada3",
+      "pid": "urn:x-cartovisor:fdo:sha256:234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619",
+      "tipo": "armonizacion",
+      "nombre": "celdas_covariables_300m",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+      "pid": "urn:x-cartovisor:fdo:sha256:d321ee61f6ecb67f3ee80a8305d6c71fb8ecdaddc42c30f4bb775b51bc021b83",
+      "tipo": "calidad",
+      "nombre": "fgj_robo_transeunte_localizacion",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-codigo-config-yaml-9c29257c",
+      "pid": "urn:x-cartovisor:fdo:sha256:9c29257cccc906cc69f84413bd9542a894397e069326026e1b4a69901b094d70",
+      "tipo": "codigo",
+      "nombre": "config.yaml",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-correr-py-938de03d",
+      "pid": "urn:x-cartovisor:fdo:sha256:938de03d50cd8d78ab9240b3657bbdd58ced0ca10a73a6b18c2785af3e48cc2c",
+      "tipo": "codigo",
+      "nombre": "correr.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e00-codigo-py-87597ff7",
+      "pid": "urn:x-cartovisor:fdo:sha256:87597ff7b884e9726d49136063b7b7a4df9ffabb8888d9c6ad24559da0be4bbe",
+      "tipo": "codigo",
+      "nombre": "e00_codigo.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e00-heredar-py-27f872f9",
+      "pid": "urn:x-cartovisor:fdo:sha256:27f872f9e72197e1dc8a0009fcb258e339b6c29697ad2a0ff62489b9e27cd372",
+      "tipo": "codigo",
+      "nombre": "e00_heredar.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e01-extraer-py-cc27e267",
+      "pid": "urn:x-cartovisor:fdo:sha256:cc27e267443e778a39f56ef0f17f58d5b5f1beebe8c4182b2f28feca12b0c57a",
+      "tipo": "codigo",
+      "nombre": "e01_extraer.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e01b-preregistro-py-8fab6067",
+      "pid": "urn:x-cartovisor:fdo:sha256:8fab6067e7d4ef8dfa9d1bbfc44e65effb41345ccc4af990c17dd74360ff0f44",
+      "tipo": "codigo",
+      "nombre": "e01b_preregistro.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e02-unificar-panel-real-py-c061cd5e",
+      "pid": "urn:x-cartovisor:fdo:sha256:c061cd5e2a3c752016ad4f8682e45a645669e7e3df34195d89eae2c1725a18c0",
+      "tipo": "codigo",
+      "nombre": "e02_unificar_panel_real.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e03-corredores-py-92aab45a",
+      "pid": "urn:x-cartovisor:fdo:sha256:92aab45a2106db8b498f3fca85bffb2d1d15e218a0ab5aefbefa64b84b90a78a",
+      "tipo": "codigo",
+      "nombre": "e03_corredores.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e04-analizar-real-py-b8f9e8fb",
+      "pid": "urn:x-cartovisor:fdo:sha256:b8f9e8fbc3e53499aad22d8dd7c6f5339464a50dbed5316da3cf2260c3f24a96",
+      "tipo": "codigo",
+      "nombre": "e04_analizar_real.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e05-seleccion-py-30aaaa84",
+      "pid": "urn:x-cartovisor:fdo:sha256:30aaaa84e3b365e3a5528e4df87a8565e84b16018076b7c93956bc08cb0d950d",
+      "tipo": "codigo",
+      "nombre": "e05_seleccion.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e06-simular-py-31d5e50e",
+      "pid": "urn:x-cartovisor:fdo:sha256:31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42",
+      "tipo": "codigo",
+      "nombre": "e06_simular.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e06b-encuesta-py-5203de90",
+      "pid": "urn:x-cartovisor:fdo:sha256:5203de9000acde3ce44eb058dbac739ce732d542041173acaede94bfd6059c99",
+      "tipo": "codigo",
+      "nombre": "e06b_encuesta.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e07-evaluar-py-78872603",
+      "pid": "urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1",
+      "tipo": "codigo",
+      "nombre": "e07_evaluar.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e07b-percepcion-py-1b139d3e",
+      "pid": "urn:x-cartovisor:fdo:sha256:1b139d3eddf7373bb3194474ed6d215d1c9afe07d829bdb143f5c1feeb5146dc",
+      "tipo": "codigo",
+      "nombre": "e07b_percepcion.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e07c-aprendizajes-y-voz-py-04d2bd1c",
+      "pid": "urn:x-cartovisor:fdo:sha256:04d2bd1c24500a3859babfce7d6dc584b8b13d622de9b78cbdcf1201528d8979",
+      "tipo": "codigo",
+      "nombre": "e07c_aprendizajes_y_voz.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e08-bateria-py-81c7af73",
+      "pid": "urn:x-cartovisor:fdo:sha256:81c7af73436837a657676b02e4492849e17747cb000e5b38d6a00310cd4b1120",
+      "tipo": "codigo",
+      "nombre": "e08_bateria.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e09-envolver-py-e2933b6a",
+      "pid": "urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d",
+      "tipo": "codigo",
+      "nombre": "e09_envolver.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e10-paquete-visor-py-0cb3f303",
+      "pid": "urn:x-cartovisor:fdo:sha256:0cb3f3035ab83500f7c458ba0aa563e67adeee7ab8cfa592a8c065cf7214a42e",
+      "tipo": "codigo",
+      "nombre": "e10_paquete_visor.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e11-reportes-py-2829c559",
+      "pid": "urn:x-cartovisor:fdo:sha256:2829c559dde1533b3ee0025c59adbabecd4fed3d5e484b6c4c6cf1ca863fd975",
+      "tipo": "codigo",
+      "nombre": "e11_reportes.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e12-tlali-py-42a5cde0",
+      "pid": "urn:x-cartovisor:fdo:sha256:42a5cde060cde446cc2f60575026cd0c5af4108cde66f45649a183369d32985e",
+      "tipo": "codigo",
+      "nombre": "e12_tlali.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-e13-publicar-py-8356f8d8",
+      "pid": "urn:x-cartovisor:fdo:sha256:8356f8d8cb4f914402029def077c39c2ca21e046e55a2ae6a33124ae9e298ad4",
+      "tipo": "codigo",
+      "nombre": "e13_publicar.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-estimadores-py-0f10f239",
+      "pid": "urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2",
+      "tipo": "codigo",
+      "nombre": "estimadores.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-exportar-a-tlali-py-9ab5391f",
+      "pid": "urn:x-cartovisor:fdo:sha256:9ab5391faa14415f301aad620bb70c4f6b0636a65fe57e84367ef6857ab9ea5b",
+      "tipo": "codigo",
+      "nombre": "exportar_a_tlali.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-glosario-py-03167f18",
+      "pid": "urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b",
+      "tipo": "codigo",
+      "nombre": "glosario.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-graficas-py-514ee17b",
+      "pid": "urn:x-cartovisor:fdo:sha256:514ee17b027233b9fa431c9ba2e79a5357988a799bfd8503c585fdec3585e691",
+      "tipo": "codigo",
+      "nombre": "graficas.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-nucleo-py-b68b3cb7",
+      "pid": "urn:x-cartovisor:fdo:sha256:b68b3cb7c305f8f104fff6f2ada7f50c62b30e4755bcb9fe89a7947dbfb38d30",
+      "tipo": "codigo",
+      "nombre": "nucleo.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-plan-politica-s-csv-d07d4c3c",
+      "pid": "urn:x-cartovisor:fdo:sha256:d07d4c3ca682ca866b0a1f327ec4b9bd6f57186db86370a227d87f59cc6d1b3a",
+      "tipo": "codigo",
+      "nombre": "plan_politica_s.csv",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-politica-s-css-e40c62ab",
+      "pid": "urn:x-cartovisor:fdo:sha256:e40c62ab1ae0b12d3f4e6c8006092baee8ba14c1a0be8a936aadd26fc7e33e91",
+      "tipo": "codigo",
+      "nombre": "politica_s.css",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-politica-s-js-504cc5ea",
+      "pid": "urn:x-cartovisor:fdo:sha256:504cc5eab17b9964d03c6a76fa7e219564873e258bdb53813b2bd1d93e654e1f",
+      "tipo": "codigo",
+      "nombre": "politica_s.js",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-requirements-txt-c6406b69",
+      "pid": "urn:x-cartovisor:fdo:sha256:c6406b696b1cf9413db3d7c45a3262761ca888384625c3ffe28fe2a28f63c574",
+      "tipo": "codigo",
+      "nombre": "requirements.txt",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-reunir-insumos-py-1e116f5c",
+      "pid": "urn:x-cartovisor:fdo:sha256:1e116f5cfbe243b04eacd7d36ca22ece3e59c78012d6c2c92d2f50b2bd770006",
+      "tipo": "codigo",
+      "nombre": "reunir_insumos.py",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-codigo-seccion-evalua-html-18ee5283",
+      "pid": "urn:x-cartovisor:fdo:sha256:18ee528336d69b4a7ed849873289523db41512b4f3ed34a49a1c4dc752979634",
+      "tipo": "codigo",
+      "nombre": "seccion_evalua.html",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-documento_politica-estrategia-experimental-4d606302",
+      "pid": "urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04",
+      "tipo": "documento_politica",
+      "nombre": "estrategia_experimental",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "pid": "urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8",
+      "tipo": "documento_politica",
+      "nombre": "teoria_de_cambio",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-fuente-alcaldias-50548997",
+      "pid": "urn:x-cartovisor:fdo:sha256:50548997431d5a00ac7c943958e02bebab536429d84e9127c24eb4aa48a9a01a",
+      "tipo": "fuente",
+      "nombre": "alcaldias",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-areas-verdes-5ec5c870",
+      "pid": "urn:x-cartovisor:fdo:sha256:5ec5c870353c12a3faac9ddcbc63c10eb61655f8cc64cecec9361b70b07c1e04",
+      "tipo": "fuente",
+      "nombre": "areas_verdes",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-banquetas-a43470e3",
+      "pid": "urn:x-cartovisor:fdo:sha256:a43470e3bc3ae2a2a835bd00ff8aa1914a7d6425e466ac12bb104ba6e186b6fc",
+      "tipo": "fuente",
+      "nombre": "banquetas",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-dsm-csv-6cf0c0e7",
+      "pid": "urn:x-cartovisor:fdo:sha256:6cf0c0e715d7f565e0831a0c5c3f423891b2d1f4483f5aa762e6c7cddc91e5bd",
+      "tipo": "fuente",
+      "nombre": "dsm_csv",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-dw-dir-fefdaa70",
+      "pid": "urn:x-cartovisor:fdo:sha256:fefdaa7068ca1f7d0a8b9a6a9d24892ce2dc608259120a4354cee00d9710b617",
+      "tipo": "fuente",
+      "nombre": "dw_dir",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-fgj-2022-77d19d7f",
+      "pid": "urn:x-cartovisor:fdo:sha256:77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307",
+      "tipo": "fuente",
+      "nombre": "fgj_2022",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-fgj-2023-c82746c7",
+      "pid": "urn:x-cartovisor:fdo:sha256:c82746c783811e7eefc7ab4fa33783a2b114914235775ceb0e5131249ef23705",
+      "tipo": "fuente",
+      "nombre": "fgj_2023",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-marginalidad-990722bc",
+      "pid": "urn:x-cartovisor:fdo:sha256:990722bc020a812b8e8e7a4c8085f9dc696d0083908ab859bd3da3b8b43d0c04",
+      "tipo": "fuente",
+      "nombre": "marginalidad",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-mercados-2149da38",
+      "pid": "urn:x-cartovisor:fdo:sha256:2149da38ee2c1570aaaa2914b3ce832557d48ee72cd30d66d262569b5e8fca01",
+      "tipo": "fuente",
+      "nombre": "mercados",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-metro-e258ef68",
+      "pid": "urn:x-cartovisor:fdo:sha256:e258ef683e925f88f95c54028481702a0392b5deba9b0ca77da8e3f70442a78e",
+      "tipo": "fuente",
+      "nombre": "metro",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-metrobus-19efffbf",
+      "pid": "urn:x-cartovisor:fdo:sha256:19efffbf399e4232043ce8d3764db470330d8c41d4ebb94e5e642c61d44a209e",
+      "tipo": "fuente",
+      "nombre": "metrobus",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-ndvi-dir-a432f3e2",
+      "pid": "urn:x-cartovisor:fdo:sha256:a432f3e27221dfeb745dc38475bf1967e05bb2c97d6d19c56d3501bc1626687c",
+      "tipo": "fuente",
+      "nombre": "ndvi_dir",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-red-primaria-ca9ec959",
+      "pid": "urn:x-cartovisor:fdo:sha256:ca9ec95952a82638ce44749985236b7e7665ae99fe6949ed95198a3e889384ae",
+      "tipo": "fuente",
+      "nombre": "red_primaria",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-fuente-vialidades-5722f445",
+      "pid": "urn:x-cartovisor:fdo:sha256:5722f44516f8460b0130aa0f2eebc2be630d22b7d512243c8084269bff1cb1d6",
+      "tipo": "fuente",
+      "nombre": "vialidades",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-indicador-mir-corte-final-4fde9ab9",
+      "pid": "urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d",
+      "tipo": "indicador",
+      "nombre": "mir_corte_final",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-indicador-mir-corte-linea-base-ca179c97",
+      "pid": "urn:x-cartovisor:fdo:sha256:ca179c97caeb7a6689f837300b03af81e6cf27f3724e685649345362a2cc007a",
+      "tipo": "indicador",
+      "nombre": "mir_corte_linea_base",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-indicador-mir-corte-seguimiento-1-25d170bb",
+      "pid": "urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e",
+      "tipo": "indicador",
+      "nombre": "mir_corte_seguimiento_1",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-indicador-mir-corte-seguimiento-2-1b34255f",
+      "pid": "urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d",
+      "tipo": "indicador",
+      "nombre": "mir_corte_seguimiento_2",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-indicador-mir-corte-seguimiento-3-dd53c72b",
+      "pid": "urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0",
+      "tipo": "indicador",
+      "nombre": "mir_corte_seguimiento_3",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-indicador-mir-corte-seguimiento-4-9c1ed073",
+      "pid": "urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591",
+      "tipo": "indicador",
+      "nombre": "mir_corte_seguimiento_4",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-metodo-did-encuesta-percepcion-96569dd0",
+      "pid": "urn:x-cartovisor:fdo:sha256:96569dd04ddbdd86f6c8ff3a8a4b3d91b070adb77d0f2091f133ec73544b3da6",
+      "tipo": "metodo",
+      "nombre": "did_encuesta_percepcion",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "pid": "urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a",
+      "tipo": "metodo",
+      "nombre": "did_escalonado_y_estudio_de_eventos",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-metodo-generador-encuesta-percepcion-7b0168fb",
+      "pid": "urn:x-cartovisor:fdo:sha256:7b0168fb121c4e4cd8b6bd277caff65e40633ce8596b6300a77fad67fdda742b",
+      "tipo": "metodo",
+      "nombre": "generador_encuesta_percepcion",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-metodo-generador-sintetico-52757b5f",
+      "pid": "urn:x-cartovisor:fdo:sha256:52757b5f11dfc5b9d1b4059b4de695e66d3ab5bc40dc52259a0b3a0966add45b",
+      "tipo": "metodo",
+      "nombre": "generador_sintetico",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-metodo-nb-asociacion-ecologica-58d05b4e",
+      "pid": "urn:x-cartovisor:fdo:sha256:58d05b4e9d2b1651ab1cdfc52f54e4b528c7ee1f7ed70dd31f685decb558f355",
+      "tipo": "metodo",
+      "nombre": "nb_asociacion_ecologica",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-poligonos-asignacion-corredores-1e62076c",
+      "pid": "urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d",
+      "tipo": "poligonos",
+      "nombre": "asignacion_corredores",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-poligonos-corredores-candidatos-65b234b5",
+      "pid": "urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159",
+      "tipo": "poligonos",
+      "nombre": "corredores_candidatos",
+      "data_kind": "real",
+      "release": "PS_r01"
+    },
+    {
+      "fdo_id": "fdo-prueba-bateria-calibracion-did-4757608f",
+      "pid": "urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5",
+      "tipo": "prueba",
+      "nombre": "bateria_calibracion_did",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-herencia-etapas-bd9684a5",
+      "pid": "urn:x-cartovisor:fdo:sha256:bd9684a51267c802e7e7dc75e15a09ce3759e392051744bb281da1f332e2fccb",
+      "tipo": "prueba",
+      "nombre": "herencia_etapas",
+      "data_kind": "documento",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-percepcion-vs-verdad-aae6c3a3",
+      "pid": "urn:x-cartovisor:fdo:sha256:aae6c3a3cdb4077b23c3cd28a64fa5436d4fe05f94ff2db828e5f8337473d5bf",
+      "tipo": "prueba",
+      "nombre": "percepcion_vs_verdad",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-prueba-p1-9f08ef88",
+      "pid": "urn:x-cartovisor:fdo:sha256:9f08ef88d8ffbc4d3328eae560892fdae520e57c5c2709ff29d66795917ea6f6",
+      "tipo": "prueba",
+      "nombre": "prueba_P1",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-prueba-p2-fec18f29",
+      "pid": "urn:x-cartovisor:fdo:sha256:fec18f29dd4528261fc9273e1b61aed343aeaf87cf4f6825f9ab85278fefc416",
+      "tipo": "prueba",
+      "nombre": "prueba_P2",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-prueba-p3-1296bedc",
+      "pid": "urn:x-cartovisor:fdo:sha256:1296bedc2cef2167eb72bf1835e89335ac3cb3c5744a5c937686983e7c5129a3",
+      "tipo": "prueba",
+      "nombre": "prueba_P3",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-prueba-p4-a23d08f8",
+      "pid": "urn:x-cartovisor:fdo:sha256:a23d08f88297dff67168d42eb5d9d583f6af7a4bb3060e0864b68b335344b17e",
+      "tipo": "prueba",
+      "nombre": "prueba_P4",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-prueba-p5-a95e950b",
+      "pid": "urn:x-cartovisor:fdo:sha256:a95e950b521bc722b96e6a6e3a2c86a08954b2c0fb86538b3395cec6297cdede",
+      "tipo": "prueba",
+      "nombre": "prueba_P5",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-prueba-p6-f809c2c0",
+      "pid": "urn:x-cartovisor:fdo:sha256:f809c2c068c97ff00a170f6455e1058027606ccb883dc2596d7c8d20a28e9ee7",
+      "tipo": "prueba",
+      "nombre": "prueba_P6",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-prueba-p7-71cd7736",
+      "pid": "urn:x-cartovisor:fdo:sha256:71cd7736483fcd088852bbeaeb6b57c2fcbcdd2174218372e841a73e880987ed",
+      "tipo": "prueba",
+      "nombre": "prueba_P7",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-prueba-p8-6287ce2a",
+      "pid": "urn:x-cartovisor:fdo:sha256:6287ce2a03ee77969250f9d5da1688fdabc0872804b718a53576363fa6869420",
+      "tipo": "prueba",
+      "nombre": "prueba_P8",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-prueba-prueba-p9-a26ab240",
+      "pid": "urn:x-cartovisor:fdo:sha256:a26ab240be23579530f1fa8cc44eaf67682114d6f585098ef01def985cd69f44",
+      "tipo": "prueba",
+      "nombre": "prueba_P9",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-aprendizajes-a84a1c21",
+      "pid": "urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69",
+      "tipo": "resultado",
+      "nombre": "aprendizajes",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-asociacion-p-trees-robos-e9619771",
+      "pid": "urn:x-cartovisor:fdo:sha256:e9619771f27e5e9cb01184367ce1efd4193c07784414b8771ae283ac7226a9bb",
+      "tipo": "resultado",
+      "nombre": "asociacion_p_trees_robos",
+      "data_kind": "real",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-decisiones-y-aprendizajes-21d67543",
+      "pid": "urn:x-cartovisor:fdo:sha256:21d67543550128e0c78f02f9d9ef0dac63ff016f1506850fed2836aa4c8d72a7",
+      "tipo": "resultado",
+      "nombre": "decisiones_y_aprendizajes",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-efecto-por-geometria-c9fb56bb",
+      "pid": "urn:x-cartovisor:fdo:sha256:c9fb56bbf3d03c4d80f21066b03a51a7ea23b34c2e75c4d1bf0f86cf56a77046",
+      "tipo": "resultado",
+      "nombre": "efecto_por_geometria",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-efecto-programa-final-cc48bf16",
+      "pid": "urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4",
+      "tipo": "resultado",
+      "nombre": "efecto_programa_final",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-encuesta-percepcion-observada-6d23db05",
+      "pid": "urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d",
+      "tipo": "resultado",
+      "nombre": "encuesta_percepcion_observada",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-encuesta-verdad-cac01d68",
+      "pid": "urn:x-cartovisor:fdo:sha256:cac01d6853d6c2351b790bfd90ab9066fd25dd30d398ec9f18be2e7089508c5c",
+      "tipo": "resultado",
+      "nombre": "encuesta_verdad",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "pid": "urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f",
+      "tipo": "resultado",
+      "nombre": "panel_sintetico_observado",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-percepcion-por-corte-9de02a07",
+      "pid": "urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5",
+      "tipo": "resultado",
+      "nombre": "percepcion_por_corte",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-verdad-sintetica-937dc75b",
+      "pid": "urn:x-cartovisor:fdo:sha256:937dc75b8ed66b178d11be8c9c5203cdfb3b1d67d9d183cd26aa666c8a55fb84",
+      "tipo": "resultado",
+      "nombre": "verdad_sintetica",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    },
+    {
+      "fdo_id": "fdo-resultado-voz-ciudadana-agregado-becc3f3d",
+      "pid": "urn:x-cartovisor:fdo:sha256:becc3f3de541dae8a59959e056c8b66ac12158d263a54f6d4d2880468511088f",
+      "tipo": "resultado",
+      "nombre": "voz_ciudadana_agregado",
+      "data_kind": "synthetic",
+      "release": "PS_r03"
+    }
+  ],
+  "aristas": [
+    [
+      "fdo-fuente-fgj-2022-77d19d7f",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-fgj-2023-c82746c7",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-alcaldias-50548997",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-dw-dir-fefdaa70",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-ndvi-dir-a432f3e2",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-dsm-csv-6cf0c0e7",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-metro-e258ef68",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-metrobus-19efffbf",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-mercados-2149da38",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-areas-verdes-5ec5c870",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-banquetas-a43470e3",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-marginalidad-990722bc",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ],
+    [
+      "fdo-fuente-fgj-2022-77d19d7f",
+      "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61"
+    ],
+    [
+      "fdo-fuente-fgj-2023-c82746c7",
+      "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61"
+    ],
+    [
+      "fdo-fuente-alcaldias-50548997",
+      "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61"
+    ],
+    [
+      "fdo-codigo-e01b-preregistro-py-8fab6067",
+      "fdo-documento_politica-estrategia-experimental-4d606302"
+    ],
+    [
+      "fdo-codigo-e01b-preregistro-py-8fab6067",
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81"
+    ],
+    [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-indicador-mir-corte-final-4fde9ab9"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-indicador-mir-corte-final-4fde9ab9"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-indicador-mir-corte-final-4fde9ab9"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-indicador-mir-corte-final-4fde9ab9"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-indicador-mir-corte-final-4fde9ab9"
+    ],
+    [
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-indicador-mir-corte-final-4fde9ab9"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-indicador-mir-corte-final-4fde9ab9"
+    ],
+    [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-indicador-mir-corte-linea-base-ca179c97"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-indicador-mir-corte-linea-base-ca179c97"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-indicador-mir-corte-linea-base-ca179c97"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-indicador-mir-corte-linea-base-ca179c97"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-indicador-mir-corte-linea-base-ca179c97"
+    ],
+    [
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-indicador-mir-corte-linea-base-ca179c97"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-indicador-mir-corte-linea-base-ca179c97"
+    ],
+    [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-indicador-mir-corte-seguimiento-1-25d170bb"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-indicador-mir-corte-seguimiento-1-25d170bb"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-indicador-mir-corte-seguimiento-1-25d170bb"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-indicador-mir-corte-seguimiento-1-25d170bb"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-indicador-mir-corte-seguimiento-1-25d170bb"
+    ],
+    [
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-indicador-mir-corte-seguimiento-1-25d170bb"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-indicador-mir-corte-seguimiento-1-25d170bb"
+    ],
+    [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-indicador-mir-corte-seguimiento-2-1b34255f"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-indicador-mir-corte-seguimiento-2-1b34255f"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-indicador-mir-corte-seguimiento-2-1b34255f"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-indicador-mir-corte-seguimiento-2-1b34255f"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-indicador-mir-corte-seguimiento-2-1b34255f"
+    ],
+    [
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-indicador-mir-corte-seguimiento-2-1b34255f"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-indicador-mir-corte-seguimiento-2-1b34255f"
+    ],
+    [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-indicador-mir-corte-seguimiento-3-dd53c72b"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-indicador-mir-corte-seguimiento-3-dd53c72b"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-indicador-mir-corte-seguimiento-3-dd53c72b"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-indicador-mir-corte-seguimiento-3-dd53c72b"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-indicador-mir-corte-seguimiento-3-dd53c72b"
+    ],
+    [
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-indicador-mir-corte-seguimiento-3-dd53c72b"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-indicador-mir-corte-seguimiento-3-dd53c72b"
+    ],
+    [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-indicador-mir-corte-seguimiento-4-9c1ed073"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-indicador-mir-corte-seguimiento-4-9c1ed073"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-indicador-mir-corte-seguimiento-4-9c1ed073"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-indicador-mir-corte-seguimiento-4-9c1ed073"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-indicador-mir-corte-seguimiento-4-9c1ed073"
+    ],
+    [
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-indicador-mir-corte-seguimiento-4-9c1ed073"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-indicador-mir-corte-seguimiento-4-9c1ed073"
+    ],
+    [
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05",
+      "fdo-metodo-did-encuesta-percepcion-96569dd0"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-metodo-did-encuesta-percepcion-96569dd0"
+    ],
+    [
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-metodo-did-encuesta-percepcion-96569dd0"
+    ],
+    [
+      "fdo-codigo-e07b-percepcion-py-1b139d3e",
+      "fdo-metodo-did-encuesta-percepcion-96569dd0"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-metodo-did-encuesta-percepcion-96569dd0"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-metodo-generador-encuesta-percepcion-7b0168fb"
+    ],
+    [
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-metodo-generador-encuesta-percepcion-7b0168fb"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-metodo-generador-encuesta-percepcion-7b0168fb"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-metodo-generador-encuesta-percepcion-7b0168fb"
+    ],
+    [
+      "fdo-codigo-e06b-encuesta-py-5203de90",
+      "fdo-metodo-generador-encuesta-percepcion-7b0168fb"
+    ],
+    [
+      "fdo-codigo-e06-simular-py-31d5e50e",
+      "fdo-metodo-generador-encuesta-percepcion-7b0168fb"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-metodo-generador-sintetico-52757b5f"
+    ],
+    [
+      "fdo-resultado-asociacion-p-trees-robos-e9619771",
+      "fdo-metodo-generador-sintetico-52757b5f"
+    ],
+    [
+      "fdo-armonizacion-celdas-covariables-300m-234fada3",
+      "fdo-metodo-generador-sintetico-52757b5f"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-metodo-generador-sintetico-52757b5f"
+    ],
+    [
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-metodo-generador-sintetico-52757b5f"
+    ],
+    [
+      "fdo-codigo-e06-simular-py-31d5e50e",
+      "fdo-metodo-generador-sintetico-52757b5f"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-metodo-generador-sintetico-52757b5f"
+    ],
+    [
+      "fdo-armonizacion-celdas-covariables-300m-234fada3",
+      "fdo-metodo-nb-asociacion-ecologica-58d05b4e"
+    ],
+    [
+      "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+      "fdo-metodo-nb-asociacion-ecologica-58d05b4e"
+    ],
+    [
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-metodo-nb-asociacion-ecologica-58d05b4e"
+    ],
+    [
+      "fdo-codigo-e04-analizar-real-py-b8f9e8fb",
+      "fdo-metodo-nb-asociacion-ecologica-58d05b4e"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-poligonos-asignacion-corredores-1e62076c"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-poligonos-asignacion-corredores-1e62076c"
+    ],
+    [
+      "fdo-resultado-asociacion-p-trees-robos-e9619771",
+      "fdo-poligonos-asignacion-corredores-1e62076c"
+    ],
+    [
+      "fdo-codigo-e05-seleccion-py-30aaaa84",
+      "fdo-poligonos-asignacion-corredores-1e62076c"
+    ],
+    [
+      "fdo-fuente-vialidades-5722f445",
+      "fdo-poligonos-corredores-candidatos-65b234b5"
+    ],
+    [
+      "fdo-fuente-red-primaria-ca9ec959",
+      "fdo-poligonos-corredores-candidatos-65b234b5"
+    ],
+    [
+      "fdo-fuente-metro-e258ef68",
+      "fdo-poligonos-corredores-candidatos-65b234b5"
+    ],
+    [
+      "fdo-fuente-metrobus-19efffbf",
+      "fdo-poligonos-corredores-candidatos-65b234b5"
+    ],
+    [
+      "fdo-fuente-mercados-2149da38",
+      "fdo-poligonos-corredores-candidatos-65b234b5"
+    ],
+    [
+      "fdo-armonizacion-celdas-covariables-300m-234fada3",
+      "fdo-poligonos-corredores-candidatos-65b234b5"
+    ],
+    [
+      "fdo-metodo-generador-sintetico-52757b5f",
+      "fdo-prueba-bateria-calibracion-did-4757608f"
+    ],
+    [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-prueba-bateria-calibracion-did-4757608f"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-bateria-calibracion-did-4757608f"
+    ],
+    [
+      "fdo-codigo-e08-bateria-py-81c7af73",
+      "fdo-prueba-bateria-calibracion-did-4757608f"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-prueba-bateria-calibracion-did-4757608f"
+    ],
+    [
+      "fdo-codigo-e06-simular-py-31d5e50e",
+      "fdo-prueba-bateria-calibracion-did-4757608f"
+    ],
+    [
+      "fdo-armonizacion-celdas-covariables-300m-234fada3",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-alcaldias-50548997",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-areas-verdes-5ec5c870",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-banquetas-a43470e3",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-dsm-csv-6cf0c0e7",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-dw-dir-fefdaa70",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-fgj-2022-77d19d7f",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-fgj-2023-c82746c7",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-marginalidad-990722bc",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-mercados-2149da38",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-metro-e258ef68",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-metrobus-19efffbf",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-ndvi-dir-a432f3e2",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-red-primaria-ca9ec959",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-fuente-vialidades-5722f445",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-codigo-e00-heredar-py-27f872f9",
+      "fdo-prueba-herencia-etapas-bd9684a5"
+    ],
+    [
+      "fdo-metodo-did-encuesta-percepcion-96569dd0",
+      "fdo-prueba-percepcion-vs-verdad-aae6c3a3"
+    ],
+    [
+      "fdo-resultado-encuesta-verdad-cac01d68",
+      "fdo-prueba-percepcion-vs-verdad-aae6c3a3"
+    ],
+    [
+      "fdo-codigo-e07b-percepcion-py-1b139d3e",
+      "fdo-prueba-percepcion-vs-verdad-aae6c3a3"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-prueba-percepcion-vs-verdad-aae6c3a3"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-prueba-prueba-p1-9f08ef88"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-prueba-p1-9f08ef88"
+    ],
+    [
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-prueba-prueba-p1-9f08ef88"
+    ],
+    [
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-prueba-prueba-p1-9f08ef88"
+    ],
+    [
+      "fdo-codigo-glosario-py-03167f18",
+      "fdo-prueba-prueba-p1-9f08ef88"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-prueba-prueba-p2-fec18f29"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-prueba-p2-fec18f29"
+    ],
+    [
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-prueba-prueba-p2-fec18f29"
+    ],
+    [
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-prueba-prueba-p2-fec18f29"
+    ],
+    [
+      "fdo-codigo-glosario-py-03167f18",
+      "fdo-prueba-prueba-p2-fec18f29"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-prueba-prueba-p3-1296bedc"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-prueba-p3-1296bedc"
+    ],
+    [
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-prueba-prueba-p3-1296bedc"
+    ],
+    [
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-prueba-prueba-p3-1296bedc"
+    ],
+    [
+      "fdo-codigo-glosario-py-03167f18",
+      "fdo-prueba-prueba-p3-1296bedc"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-prueba-prueba-p4-a23d08f8"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-prueba-p4-a23d08f8"
+    ],
+    [
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-prueba-prueba-p4-a23d08f8"
+    ],
+    [
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-prueba-prueba-p4-a23d08f8"
+    ],
+    [
+      "fdo-codigo-glosario-py-03167f18",
+      "fdo-prueba-prueba-p4-a23d08f8"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-prueba-prueba-p5-a95e950b"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-prueba-p5-a95e950b"
+    ],
+    [
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-prueba-prueba-p5-a95e950b"
+    ],
+    [
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-prueba-prueba-p5-a95e950b"
+    ],
+    [
+      "fdo-codigo-glosario-py-03167f18",
+      "fdo-prueba-prueba-p5-a95e950b"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-prueba-prueba-p6-f809c2c0"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-prueba-p6-f809c2c0"
+    ],
+    [
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-prueba-prueba-p6-f809c2c0"
+    ],
+    [
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-prueba-prueba-p6-f809c2c0"
+    ],
+    [
+      "fdo-codigo-glosario-py-03167f18",
+      "fdo-prueba-prueba-p6-f809c2c0"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-prueba-prueba-p7-71cd7736"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-prueba-p7-71cd7736"
+    ],
+    [
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-prueba-prueba-p7-71cd7736"
+    ],
+    [
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-prueba-prueba-p7-71cd7736"
+    ],
+    [
+      "fdo-codigo-glosario-py-03167f18",
+      "fdo-prueba-prueba-p7-71cd7736"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-prueba-prueba-p8-6287ce2a"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-prueba-p8-6287ce2a"
+    ],
+    [
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-prueba-prueba-p8-6287ce2a"
+    ],
+    [
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-prueba-prueba-p8-6287ce2a"
+    ],
+    [
+      "fdo-codigo-glosario-py-03167f18",
+      "fdo-prueba-prueba-p8-6287ce2a"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-prueba-prueba-p9-a26ab240"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-prueba-p9-a26ab240"
+    ],
+    [
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-prueba-prueba-p9-a26ab240"
+    ],
+    [
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-prueba-prueba-p9-a26ab240"
+    ],
+    [
+      "fdo-codigo-glosario-py-03167f18",
+      "fdo-prueba-prueba-p9-a26ab240"
+    ],
+    [
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543",
+      "fdo-resultado-aprendizajes-a84a1c21"
+    ],
+    [
+      "fdo-resultado-percepcion-por-corte-9de02a07",
+      "fdo-resultado-aprendizajes-a84a1c21"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-resultado-aprendizajes-a84a1c21"
+    ],
+    [
+      "fdo-codigo-e07c-aprendizajes-y-voz-py-04d2bd1c",
+      "fdo-resultado-aprendizajes-a84a1c21"
+    ],
+    [
+      "fdo-armonizacion-celdas-covariables-300m-234fada3",
+      "fdo-resultado-asociacion-p-trees-robos-e9619771"
+    ],
+    [
+      "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+      "fdo-resultado-asociacion-p-trees-robos-e9619771"
+    ],
+    [
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-resultado-asociacion-p-trees-robos-e9619771"
+    ],
+    [
+      "fdo-metodo-nb-asociacion-ecologica-58d05b4e",
+      "fdo-resultado-asociacion-p-trees-robos-e9619771"
+    ],
+    [
+      "fdo-codigo-e04-analizar-real-py-b8f9e8fb",
+      "fdo-resultado-asociacion-p-trees-robos-e9619771"
+    ],
+    [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543"
+    ],
+    [
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543"
+    ],
+    [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-resultado-efecto-por-geometria-c9fb56bb"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-resultado-efecto-por-geometria-c9fb56bb"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-resultado-efecto-por-geometria-c9fb56bb"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-resultado-efecto-por-geometria-c9fb56bb"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-resultado-efecto-por-geometria-c9fb56bb"
+    ],
+    [
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-resultado-efecto-por-geometria-c9fb56bb"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-resultado-efecto-por-geometria-c9fb56bb"
+    ],
+    [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-resultado-efecto-programa-final-cc48bf16"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-resultado-efecto-programa-final-cc48bf16"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-resultado-efecto-programa-final-cc48bf16"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-resultado-efecto-programa-final-cc48bf16"
+    ],
+    [
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-resultado-efecto-programa-final-cc48bf16"
+    ],
+    [
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-resultado-efecto-programa-final-cc48bf16"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-resultado-efecto-programa-final-cc48bf16"
+    ],
+    [
+      "fdo-metodo-generador-encuesta-percepcion-7b0168fb",
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05"
+    ],
+    [
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05"
+    ],
+    [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05"
+    ],
+    [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05"
+    ],
+    [
+      "fdo-codigo-e06b-encuesta-py-5203de90",
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05"
+    ],
+    [
+      "fdo-codigo-e06-simular-py-31d5e50e",
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05"
+    ],
+    [
+      "fdo-metodo-generador-encuesta-percepcion-7b0168fb",
+      "fdo-resultado-encuesta-verdad-cac01d68"
+    ],
+    [
+      "fdo-codigo-e06b-encuesta-py-5203de90",
+      "fdo-resultado-encuesta-verdad-cac01d68"
+    ],
+    [
+      "fdo-codigo-e06-simular-py-31d5e50e",
+      "fdo-resultado-encuesta-verdad-cac01d68"
+    ],
+    [
+      "fdo-metodo-generador-sintetico-52757b5f",
+      "fdo-resultado-panel-sintetico-observado-12d7711f"
+    ],
+    [
+      "fdo-codigo-e06-simular-py-31d5e50e",
+      "fdo-resultado-panel-sintetico-observado-12d7711f"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-resultado-panel-sintetico-observado-12d7711f"
+    ],
+    [
+      "fdo-metodo-did-encuesta-percepcion-96569dd0",
+      "fdo-resultado-percepcion-por-corte-9de02a07"
+    ],
+    [
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05",
+      "fdo-resultado-percepcion-por-corte-9de02a07"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-resultado-percepcion-por-corte-9de02a07"
+    ],
+    [
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-resultado-percepcion-por-corte-9de02a07"
+    ],
+    [
+      "fdo-codigo-e07b-percepcion-py-1b139d3e",
+      "fdo-resultado-percepcion-por-corte-9de02a07"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-resultado-percepcion-por-corte-9de02a07"
+    ],
+    [
+      "fdo-metodo-generador-sintetico-52757b5f",
+      "fdo-resultado-verdad-sintetica-937dc75b"
+    ],
+    [
+      "fdo-codigo-e06-simular-py-31d5e50e",
+      "fdo-resultado-verdad-sintetica-937dc75b"
+    ],
+    [
+      "fdo-codigo-estimadores-py-0f10f239",
+      "fdo-resultado-verdad-sintetica-937dc75b"
+    ],
+    [
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543",
+      "fdo-resultado-voz-ciudadana-agregado-becc3f3d"
+    ],
+    [
+      "fdo-resultado-percepcion-por-corte-9de02a07",
+      "fdo-resultado-voz-ciudadana-agregado-becc3f3d"
+    ],
+    [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-resultado-voz-ciudadana-agregado-becc3f3d"
+    ],
+    [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-resultado-voz-ciudadana-agregado-becc3f3d"
+    ],
+    [
+      "fdo-codigo-e07c-aprendizajes-y-voz-py-04d2bd1c",
+      "fdo-resultado-voz-ciudadana-agregado-becc3f3d"
+    ]
+  ]
+}

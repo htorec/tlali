@@ -1,0 +1,69 @@
+{
+  "tipo": "resultado",
+  "nombre": "encuesta_percepcion_observada",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e06b_encuesta.py",
+      "sha256": "a09e495309c401b00bdc54255eb17e950f40d01a99dc4eb9f83b3174ebc09185"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-generador-encuesta-percepcion-7b0168fb",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-codigo-e06b-encuesta-py-5203de90",
+      "fdo-codigo-e06-simular-py-31d5e50e"
+    ]
+  },
+  "simple": "Encuesta simulada: 6 olas × 229 corredores (30 del programa y 199 de comparación) × 50 personas = 68,700 respuestas.",
+  "experto": "Columnas: corredor_id, grupo, oleada, g_mes, ola, mes, n, seguros_dia, seguros_noche, evitaron_noche, alcaldia, cerca_metro.",
+  "indicador": null,
+  "implicacion": "Es el insumo de los indicadores PE1 y PE2; los estimadores sólo leen esta tabla.",
+  "limites": "Datos simulados. Agregado por corredor y ola; no hay microdatos de personas.",
+  "padres": [
+    "fdo-metodo-generador-encuesta-percepcion-7b0168fb",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+    "fdo-resultado-panel-sintetico-observado-12d7711f",
+    "fdo-poligonos-asignacion-corredores-1e62076c",
+    "fdo-codigo-e06b-encuesta-py-5203de90",
+    "fdo-codigo-e06-simular-py-31d5e50e"
+  ],
+  "padres_json": [
+    "fdo-metodo-generador-encuesta-percepcion-7b0168fb.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81.json",
+    "fdo-resultado-panel-sintetico-observado-12d7711f.json",
+    "fdo-poligonos-asignacion-corredores-1e62076c.json",
+    "fdo-codigo-e06b-encuesta-py-5203de90.json",
+    "fdo-codigo-e06-simular-py-31d5e50e.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "simulados/encuesta_percepcion.csv",
+      "sha256": "504e2b010c06cd63df017fd67fc6eecc9b0f5735ac0711a41c243b13accbf50e",
+      "bytes": 95412
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:28-06:00",
+  "fdo_id": "fdo-resultado-encuesta-percepcion-observada-6d23db05",
+  "id": "cartovisor:PS:r03:resultado:encuesta-percepcion-observada",
+  "pid": "urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d",
+  "huella": "6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d"
+}

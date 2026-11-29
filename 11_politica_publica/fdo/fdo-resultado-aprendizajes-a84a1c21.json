@@ -1,0 +1,67 @@
+{
+  "tipo": "resultado",
+  "nombre": "aprendizajes",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07c_aprendizajes_y_voz.py",
+      "sha256": "f33266eb1b7d1a7e9a099f1212992e18c623a80a660bc69739786c69db7811c1"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543",
+      "fdo-resultado-percepcion-por-corte-9de02a07",
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-codigo-e07c-aprendizajes-y-voz-py-04d2bd1c"
+    ]
+  },
+  "simple": "Cuatro aprendizajes de la política: A1 La obra hay que revisarla a tiempo; A2 El robo se mueve a la vuelta de la esquina; A3 Hay que darle tiempo y compararlo bien; A4 Sentirse seguro no va al ritmo de estar seguro.",
+  "experto": "[{'id': 'A1', 'titulo': 'La obra hay que revisarla a tiempo', 'texto': 'La inspección a los 6 meses detectó 6 de 30 corredores con falla de obra (luminarias sin conectar, arbolado muerto); 4 se repararon y 2 siguieron sin funcionar. La implementación efectiva (G3) pasó de 80% a 93%.', 'leccion': 'Sin la inspección de los 6 meses, uno de cada cinco corredores habría quedado sin funcionar y el programa habría parecido menos eficaz de lo que es.', 'que_haria_distinto': 'Inspeccionar al mes 3 (no al 6), con contratos que incluyan garantía y penalización por falla, y publicar el avance de obra por corredor.', 'basado_en': ['A2']}, {'id': 'A2', 'titulo': 'El robo se mueve a la vuelta de la esquina', 'texto': 'En el seguimiento 3 (mes +24) las calles vecinas mostraban +4.9% de robos (IC90 -4.9 a +14.6): se activó la regla RD2 y desde el mes +27 se amplió luz y mantenimiento a esas calles. Después del ajuste (desde el mes +33) el cambio en calles vecinas fue -2.4% (IC90 -10.1 a +5.3).', 'leccion': 'Una parte de los robos se mueve a la vuelta de la esquina; atender las calles vecinas desde el diseño evita perder parte del beneficio.', 'que_haria_distinto': 'Incluir luz y mantenimiento en las calles vecinas (0-250 m) desde la primera oleada y medirlas desde la línea base, en vez de esperar a que la regla se active.', 'basado_en': ['A3']}, {'id': 'A3', 'titulo': 'Hay que darle tiempo y compararlo bien', 'texto': 'En el mes +6 el efecto estimado era -12.2% con un margen amplio (IC90 -30.9 a +6.5); se volvió distinguible de cero en el mes +12 (-22.6%) y al final fue -26.3%. El costo acumulado por robo evitado neto pasó de 1.51 M MXN (mes +6) a 0.34 M MXN (mes +48): la inversión se paga una vez y los robos evitados se acumulan. Comparar directamente los corredores del programa con el resto da +73% (porque se eligieron los de más robos) y el antes-después da -34.9%; la comparación contra corredores parecidos (diferencias en diferencias) da -26.3%.', 'leccion': 'Juzgar el programa en su primer año o sin un grupo de comparación habría llevado a la conclusión equivocada: el efecto y la costo-efectividad mejoran con los años, y las comparaciones simples se equivocan por la forma en que se eligieron los corredores.', 'que_haria_distinto': 'Fijar desde el diseño el grupo de comparación y un horizonte de evaluación de al menos cuatro años; no decidir continuidad antes del mes +12.', 'basado_en': ['A1', 'A7', 'A8']}, {'id': 'A4', 'titulo': 'Sentirse seguro no va al ritmo de estar seguro', 'texto': 'La gente empezó a sentirse más segura de noche (mes +6) antes de que la baja de robos se distinguiera del azar (mes +12): la luz y la obra se ven antes de que cambien las cifras. De noche, 38 de cada 100 personas se sienten seguras en los corredores del programa (en la línea base eran 21); el cambio atribuible al programa es +15.8 puntos (IC90 +10.9 a +20.8) y quienes evitan la calle de noche cambiaron -18.4 puntos (IC90 -21.7 a -15.0).', 'leccion': 'La percepción es un resultado propio: medirla desde la línea base permitió ver un beneficio de calidad de vida (recuperar la calle de noche) que las carpetas no muestran.', 'que_haria_distinto': 'Medir percepción en cada corte desde la línea base, comunicar los resultados a vecinos en cada ficha y priorizar la iluminación nocturna en las primeras obras.', 'basado_en': ['encuesta']}]",
+  "indicador": {
+    "aprendizajes": [
+      "A1",
+      "A2",
+      "A3",
+      "A4"
+    ]
+  },
+  "implicacion": "Para el aprendizaje organizacional: qué pasó, qué lección deja y qué haríamos distinto al escalar o replicar el programa.",
+  "limites": "Datos simulados. Textos armados con reglas sobre los indicadores; requieren revisión experta. Se eligieron 4 de 8 candidatos (PS_r03, AD-16).",
+  "padres": [
+    "fdo-resultado-decisiones-y-aprendizajes-21d67543",
+    "fdo-resultado-percepcion-por-corte-9de02a07",
+    "fdo-resultado-efecto-programa-final-cc48bf16",
+    "fdo-codigo-e07c-aprendizajes-y-voz-py-04d2bd1c"
+  ],
+  "padres_json": [
+    "fdo-resultado-decisiones-y-aprendizajes-21d67543.json",
+    "fdo-resultado-percepcion-por-corte-9de02a07.json",
+    "fdo-resultado-efecto-programa-final-cc48bf16.json",
+    "fdo-codigo-e07c-aprendizajes-y-voz-py-04d2bd1c.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "evaluacion/aprendizajes.json",
+      "sha256": "86bb8453c3a569c9a19f68b461a4dcf08b46727ecc0124758f74bbcc55c22c8a",
+      "bytes": 4616
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:35-06:00",
+  "fdo_id": "fdo-resultado-aprendizajes-a84a1c21",
+  "id": "cartovisor:PS:r03:resultado:aprendizajes",
+  "pid": "urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69",
+  "huella": "a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69"
+}

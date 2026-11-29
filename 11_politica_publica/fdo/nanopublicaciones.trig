@@ -1,0 +1,862 @@
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tlali: <https://w3id.org/tlali/ps_r03/vocab#> .
+@prefix : <https://w3id.org/tlali/ps_r03/np/> .
+
+:real_concentracion_head {
+  :real_concentracion a np:Nanopublication ; np:hasAssertion :real_concentracion_assertion ; np:hasProvenance :real_concentracion_provenance ; np:hasPublicationInfo :real_concentracion_pubinfo .
+}
+:real_concentracion_assertion {
+  :real_concentracion_claim a tlali:Afirmacion ; rdfs:label "Las 18,873 carpetas de robo a transeúnte con apertura en 2022-2023 localizadas en la CDMX se concentran espacialmente: índice de Gini = 0.83 entre cuadros de 300 m y el 5% de los cuadros reúne 46% de las carpetas; 11,220 cuadros no registran ninguna."@es ; rdfs:comment "Unos pocos lugares concentran casi la mitad de los robos registrados: por eso conviene actuar en corredores específicos y no en toda la ciudad."@es ;
+     tlali:titulo "Los robos se concentran en pocas calles"@es ; tlali:categoria "dato_real" ; tlali:naturaleza "REAL" ;
+     tlali:valor "0.8282461347147777"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:real_concentracion_provenance {
+  :real_concentracion_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:d321ee61f6ecb67f3ee80a8305d6c71fb8ecdaddc42c30f4bb775b51bc021b83> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e9619771f27e5e9cb01184367ce1efd4193c07784414b8771ae283ac7226a9bb> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c82746c783811e7eefc7ab4fa33783a2b114914235775ceb0e5131249ef23705> .
+  <urn:x-cartovisor:fdo:sha256:d321ee61f6ecb67f3ee80a8305d6c71fb8ecdaddc42c30f4bb775b51bc021b83> dct:identifier "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61" .
+  <urn:x-cartovisor:fdo:sha256:234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619> dct:identifier "fdo-armonizacion-celdas-covariables-300m-234fada3" .
+  <urn:x-cartovisor:fdo:sha256:e9619771f27e5e9cb01184367ce1efd4193c07784414b8771ae283ac7226a9bb> dct:identifier "fdo-resultado-asociacion-p-trees-robos-e9619771" .
+  <urn:x-cartovisor:fdo:sha256:77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307> dct:identifier "fdo-fuente-fgj-2022-77d19d7f" .
+  <urn:x-cartovisor:fdo:sha256:c82746c783811e7eefc7ab4fa33783a2b114914235775ceb0e5131249ef23705> dct:identifier "fdo-fuente-fgj-2023-c82746c7" .
+}
+:real_concentracion_pubinfo {
+  :real_concentracion dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:real_asociacion_head {
+  :real_asociacion a np:Nanopublication ; np:hasAssertion :real_asociacion_assertion ; np:hasProvenance :real_asociacion_provenance ; np:hasPublicationInfo :real_asociacion_pubinfo .
+}
+:real_asociacion_assertion {
+  :real_asociacion_claim a tlali:Afirmacion ; rdfs:label "Sin controles, los cuadros con una desviación estándar (DE) más de p_trees registran -99.6% carpetas (Poisson, cuadro-año 2022-2023). Con un modelo binomial negativo (NB2) con efectos fijos de alcaldía y controles de entorno construido (p_built), distancia a Metro y a mercados y elevación, la asociación es +6.7% por DE (IC90 -11.4 a +28.4; p = 0.57)."@es ; rdfs:comment "A simple vista, donde hay más árboles hay muchos menos robos, pero esos lugares también tienen menos construcción, menos comercio y están lejos del Metro. Al comparar cuadros parecidos —misma alcaldía, mismo nivel de construcción, misma distancia al Metro y a mercados, misma altura— la diferencia con la medida de árboles (p_trees) se vuelve pequeña (+6.7%) y su margen de error va de -11% a +28%: con esa medida no hay evidencia de asociación. Con un índice de verdor general (NDVI) sí aparece una asociación negativa (-40.5% por DE). El resultado depende de cómo se mida el verde y en ningún caso demuestra un efecto: es asociación, no causa."@es ;
+     tlali:titulo "El resultado del verde depende de cómo se mida"@es ; tlali:categoria "dato_real" ; tlali:naturaleza "REAL" ;
+     tlali:valor "6.6780981285387675"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:real_asociacion_provenance {
+  :real_asociacion_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:58d05b4e9d2b1651ab1cdfc52f54e4b528c7ee1f7ed70dd31f685decb558f355> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e9619771f27e5e9cb01184367ce1efd4193c07784414b8771ae283ac7226a9bb> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:fefdaa7068ca1f7d0a8b9a6a9d24892ce2dc608259120a4354cee00d9710b617> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c82746c783811e7eefc7ab4fa33783a2b114914235775ceb0e5131249ef23705> .
+  <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> dct:identifier "fdo-documento_politica-teoria-de-cambio-c08b9a81" .
+  <urn:x-cartovisor:fdo:sha256:58d05b4e9d2b1651ab1cdfc52f54e4b528c7ee1f7ed70dd31f685decb558f355> dct:identifier "fdo-metodo-nb-asociacion-ecologica-58d05b4e" .
+  <urn:x-cartovisor:fdo:sha256:e9619771f27e5e9cb01184367ce1efd4193c07784414b8771ae283ac7226a9bb> dct:identifier "fdo-resultado-asociacion-p-trees-robos-e9619771" .
+  <urn:x-cartovisor:fdo:sha256:fefdaa7068ca1f7d0a8b9a6a9d24892ce2dc608259120a4354cee00d9710b617> dct:identifier "fdo-fuente-dw-dir-fefdaa70" .
+  <urn:x-cartovisor:fdo:sha256:77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307> dct:identifier "fdo-fuente-fgj-2022-77d19d7f" .
+  <urn:x-cartovisor:fdo:sha256:c82746c783811e7eefc7ab4fa33783a2b114914235775ceb0e5131249ef23705> dct:identifier "fdo-fuente-fgj-2023-c82746c7" .
+}
+:real_asociacion_pubinfo {
+  :real_asociacion dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:diseno_seleccion_head {
+  :diseno_seleccion a np:Nanopublication ; np:hasAssertion :diseno_seleccion_assertion ; np:hasProvenance :diseno_seleccion_provenance ; np:hasPublicationInfo :diseno_seleccion_pubinfo .
+}
+:diseno_seleccion_assertion {
+  :diseno_seleccion_claim a tlali:Afirmacion ; rdfs:label "De 246 corredores candidatos trazados sobre calles reales, el programa eligió 30 (30 tratados, 199 de comparación) por un puntaje de necesidad = z(robos/mes) − z(p_trees) − z(banqueta completa); los elegidos registraban 2.34 robos/mes frente a 0.85 en los de comparación."@es ; rdfs:comment "El programa va a donde hay más robos, menos árboles y peores banquetas. Eso es bueno para la política y da más precisión a la medición, pero hace que comparar «elegidos contra no elegidos» engañe: por eso se mide con diferencias en diferencias."@es ;
+     tlali:titulo "Se eligieron 30 corredores donde el problema es mayor"@es ; tlali:categoria "diseno" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "30"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:diseno_seleccion_provenance {
+  :diseno_seleccion_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> dct:identifier "fdo-poligonos-asignacion-corredores-1e62076c" .
+  <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> dct:identifier "fdo-poligonos-corredores-candidatos-65b234b5" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:diseno_seleccion_pubinfo {
+  :diseno_seleccion dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:gestion_seguimiento_1_head {
+  :gestion_seguimiento_1 a np:Nanopublication ; np:hasAssertion :gestion_seguimiento_1_assertion ; np:hasProvenance :gestion_seguimiento_1_provenance ; np:hasPublicationInfo :gestion_seguimiento_1_pubinfo .
+}
+:gestion_seguimiento_1_assertion {
+  :gestion_seguimiento_1_claim a tlali:Afirmacion ; rdfs:label "Al mes +6, 20 de 30 corredores tienen obra iniciada (19.7 km); de los 10 ya inspeccionados, 80% tiene implementación efectiva (G3); con falla de obra: COR0014, COR0148."@es ; rdfs:comment "El monitoreo de obra encontró corredores con fallas (luminarias sin conectar, arbolado muerto) y activó la regla de reparación."@es ;
+     tlali:titulo "Seguimiento 1: avance de obra"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "80.0"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:gestion_seguimiento_1_provenance {
+  :gestion_seguimiento_1_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> .
+  <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> dct:identifier "fdo-indicador-mir-corte-seguimiento-1-25d170bb" .
+  <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> dct:identifier "fdo-poligonos-asignacion-corredores-1e62076c" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+}
+:gestion_seguimiento_1_pubinfo {
+  :gestion_seguimiento_1 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:efecto_seguimiento_1_head {
+  :efecto_seguimiento_1 a np:Nanopublication ; np:hasAssertion :efecto_seguimiento_1_assertion ; np:hasProvenance :efecto_seguimiento_1_provenance ; np:hasPublicationInfo :efecto_seguimiento_1_pubinfo .
+}
+:efecto_seguimiento_1_assertion {
+  :efecto_seguimiento_1_claim a tlali:Afirmacion ; rdfs:label "Al mes +6, el ATT en los corredores del programa es -12.2% (IC90 -30.9 a +6.5) frente al contrafactual estimado con 199 corredores de comparación (DiD escalonado)."@es ; rdfs:comment "La estimación apunta a menos robos (-12%), pero el margen de error todavía incluye el cero: es pronto para afirmar un efecto."@es ;
+     tlali:titulo "Seguimiento 1: efecto en robos"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "-12.22962161300817"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:efecto_seguimiento_1_provenance {
+  :efecto_seguimiento_1_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> dct:identifier "fdo-indicador-mir-corte-seguimiento-1-25d170bb" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:efecto_seguimiento_1_pubinfo {
+  :efecto_seguimiento_1 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:netos_seguimiento_1_head {
+  :netos_seguimiento_1 a np:Nanopublication ; np:hasAssertion :netos_seguimiento_1_assertion ; np:hasProvenance :netos_seguimiento_1_provenance ; np:hasPublicationInfo :netos_seguimiento_1_pubinfo .
+}
+:netos_seguimiento_1_assertion {
+  :netos_seguimiento_1_claim a tlali:Afirmacion ; rdfs:label "Robos evitados estimados acumulados (R2) = 32; en calles vecinas 0-500 m el cambio es -8.0% (IC90 -26.2 a +10.2), ≈ -21 robos desplazados; robos evitados netos (N1) = 54; WDQ = 1.44."@es ; rdfs:comment "Descontando los robos que se movieron a calles cercanas, el programa evitó unos 54 robos hasta este momento."@es ;
+     tlali:titulo "Seguimiento 1: robos evitados y calles vecinas"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "53.58006562838677"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:netos_seguimiento_1_provenance {
+  :netos_seguimiento_1_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> .
+  <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> dct:identifier "fdo-indicador-mir-corte-seguimiento-1-25d170bb" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+}
+:netos_seguimiento_1_pubinfo {
+  :netos_seguimiento_1 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:costo_seguimiento_1_head {
+  :costo_seguimiento_1 a np:Nanopublication ; np:hasAssertion :costo_seguimiento_1_assertion ; np:hasProvenance :costo_seguimiento_1_provenance ; np:hasPublicationInfo :costo_seguimiento_1_pubinfo .
+}
+:costo_seguimiento_1_assertion {
+  :costo_seguimiento_1_claim a tlali:Afirmacion ; rdfs:label "Costo acumulado (supuesto) = 80.6 M MXN (inversión 78.6, mantenimiento 2.0, reparaciones 0.0, ampliación 0.0); E1 = costo acumulado ÷ robos evitados netos = 80.6 M ÷ 54 = 1.51 M MXN por robo evitado neto."@es ; rdfs:comment "Cada robo evitado ha costado, en promedio, 1.51 millones de pesos. No significa que se haya evitado un solo robo: se evitaron unos 54 y el gasto total se reparte entre ellos. No incluye otros beneficios (sombra, movilidad, percepción de seguridad)."@es ;
+     tlali:titulo "Seguimiento 1: costo por robo evitado"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "1505177.9534025604"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:costo_seguimiento_1_provenance {
+  :costo_seguimiento_1_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> dct:identifier "fdo-indicador-mir-corte-seguimiento-1-25d170bb" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:costo_seguimiento_1_pubinfo {
+  :costo_seguimiento_1 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:gestion_seguimiento_2_head {
+  :gestion_seguimiento_2 a np:Nanopublication ; np:hasAssertion :gestion_seguimiento_2_assertion ; np:hasProvenance :gestion_seguimiento_2_provenance ; np:hasPublicationInfo :gestion_seguimiento_2_pubinfo .
+}
+:gestion_seguimiento_2_assertion {
+  :gestion_seguimiento_2_claim a tlali:Afirmacion ; rdfs:label "Al mes +12, 30 de 30 corredores tienen obra iniciada (29.7 km); de los 20 ya inspeccionados, 85% tiene implementación efectiva (G3); con falla de obra: COR0098, COR0181, COR0242."@es ; rdfs:comment "El monitoreo de obra encontró corredores con fallas (luminarias sin conectar, arbolado muerto) y activó la regla de reparación."@es ;
+     tlali:titulo "Seguimiento 2: avance de obra"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "85.0"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:gestion_seguimiento_2_provenance {
+  :gestion_seguimiento_2_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> .
+  <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> dct:identifier "fdo-indicador-mir-corte-seguimiento-2-1b34255f" .
+  <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> dct:identifier "fdo-poligonos-asignacion-corredores-1e62076c" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+}
+:gestion_seguimiento_2_pubinfo {
+  :gestion_seguimiento_2 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:efecto_seguimiento_2_head {
+  :efecto_seguimiento_2 a np:Nanopublication ; np:hasAssertion :efecto_seguimiento_2_assertion ; np:hasProvenance :efecto_seguimiento_2_provenance ; np:hasPublicationInfo :efecto_seguimiento_2_pubinfo .
+}
+:efecto_seguimiento_2_assertion {
+  :efecto_seguimiento_2_claim a tlali:Afirmacion ; rdfs:label "Al mes +12, el ATT en los corredores del programa es -22.6% (IC90 -32.9 a -12.2) frente al contrafactual estimado con 199 corredores de comparación (DiD escalonado)."@es ; rdfs:comment "Los robos en los corredores son 23% menores de lo que habrían sido sin programa, y el margen de error ya no incluye el cero."@es ;
+     tlali:titulo "Seguimiento 2: efecto en robos"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "-22.574163872575546"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:efecto_seguimiento_2_provenance {
+  :efecto_seguimiento_2_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> dct:identifier "fdo-indicador-mir-corte-seguimiento-2-1b34255f" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:efecto_seguimiento_2_pubinfo {
+  :efecto_seguimiento_2 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:netos_seguimiento_2_head {
+  :netos_seguimiento_2 a np:Nanopublication ; np:hasAssertion :netos_seguimiento_2_assertion ; np:hasProvenance :netos_seguimiento_2_provenance ; np:hasPublicationInfo :netos_seguimiento_2_pubinfo .
+}
+:netos_seguimiento_2_assertion {
+  :netos_seguimiento_2_claim a tlali:Afirmacion ; rdfs:label "Robos evitados estimados acumulados (R2) = 124; en calles vecinas 0-500 m el cambio es -0.2% (IC90 -14.2 a +13.9), ≈ -1 robos desplazados; robos evitados netos (N1) = 125; WDQ = 0.45."@es ; rdfs:comment "Descontando los robos que se movieron a calles cercanas, el programa evitó unos 125 robos hasta este momento."@es ;
+     tlali:titulo "Seguimiento 2: robos evitados y calles vecinas"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "124.61169240116067"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:netos_seguimiento_2_provenance {
+  :netos_seguimiento_2_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> .
+  <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> dct:identifier "fdo-indicador-mir-corte-seguimiento-2-1b34255f" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+}
+:netos_seguimiento_2_pubinfo {
+  :netos_seguimiento_2 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:costo_seguimiento_2_head {
+  :costo_seguimiento_2 a np:Nanopublication ; np:hasAssertion :costo_seguimiento_2_assertion ; np:hasProvenance :costo_seguimiento_2_provenance ; np:hasPublicationInfo :costo_seguimiento_2_pubinfo .
+}
+:costo_seguimiento_2_assertion {
+  :costo_seguimiento_2_claim a tlali:Afirmacion ; rdfs:label "Costo acumulado (supuesto) = 126.3 M MXN (inversión 118.9, mantenimiento 5.2, reparaciones 2.2, ampliación 0.0); E1 = costo acumulado ÷ robos evitados netos = 126.3 M ÷ 125 = 1.01 M MXN por robo evitado neto."@es ; rdfs:comment "Cada robo evitado ha costado, en promedio, 1.01 millones de pesos. No significa que se haya evitado un solo robo: se evitaron unos 125 y el gasto total se reparte entre ellos. No incluye otros beneficios (sombra, movilidad, percepción de seguridad)."@es ;
+     tlali:titulo "Seguimiento 2: costo por robo evitado"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "1013182.1040616473"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:costo_seguimiento_2_provenance {
+  :costo_seguimiento_2_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> dct:identifier "fdo-indicador-mir-corte-seguimiento-2-1b34255f" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:costo_seguimiento_2_pubinfo {
+  :costo_seguimiento_2 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:gestion_seguimiento_3_head {
+  :gestion_seguimiento_3 a np:Nanopublication ; np:hasAssertion :gestion_seguimiento_3_assertion ; np:hasProvenance :gestion_seguimiento_3_provenance ; np:hasPublicationInfo :gestion_seguimiento_3_pubinfo .
+}
+:gestion_seguimiento_3_assertion {
+  :gestion_seguimiento_3_claim a tlali:Afirmacion ; rdfs:label "Al mes +24, 30 de 30 corredores tienen obra iniciada (29.7 km); de los 30 ya inspeccionados, 93% tiene implementación efectiva (G3); con falla de obra: COR0014, COR0181."@es ; rdfs:comment "La obra avanza según lo planeado y casi todos los corredores funcionan como se diseñaron."@es ;
+     tlali:titulo "Seguimiento 3: avance de obra"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "93.33333333333333"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:gestion_seguimiento_3_provenance {
+  :gestion_seguimiento_3_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> .
+  <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> dct:identifier "fdo-indicador-mir-corte-seguimiento-3-dd53c72b" .
+  <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> dct:identifier "fdo-poligonos-asignacion-corredores-1e62076c" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+}
+:gestion_seguimiento_3_pubinfo {
+  :gestion_seguimiento_3 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:efecto_seguimiento_3_head {
+  :efecto_seguimiento_3 a np:Nanopublication ; np:hasAssertion :efecto_seguimiento_3_assertion ; np:hasProvenance :efecto_seguimiento_3_provenance ; np:hasPublicationInfo :efecto_seguimiento_3_pubinfo .
+}
+:efecto_seguimiento_3_assertion {
+  :efecto_seguimiento_3_claim a tlali:Afirmacion ; rdfs:label "Al mes +24, el ATT en los corredores del programa es -27.0% (IC90 -33.8 a -20.2) frente al contrafactual estimado con 199 corredores de comparación (DiD escalonado)."@es ; rdfs:comment "Los robos en los corredores son 27% menores de lo que habrían sido sin programa, y el margen de error ya no incluye el cero."@es ;
+     tlali:titulo "Seguimiento 3: efecto en robos"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "-27.005487896564915"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:efecto_seguimiento_3_provenance {
+  :efecto_seguimiento_3_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> dct:identifier "fdo-indicador-mir-corte-seguimiento-3-dd53c72b" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:efecto_seguimiento_3_pubinfo {
+  :efecto_seguimiento_3 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:netos_seguimiento_3_head {
+  :netos_seguimiento_3 a np:Nanopublication ; np:hasAssertion :netos_seguimiento_3_assertion ; np:hasProvenance :netos_seguimiento_3_provenance ; np:hasPublicationInfo :netos_seguimiento_3_pubinfo .
+}
+:netos_seguimiento_3_assertion {
+  :netos_seguimiento_3_claim a tlali:Afirmacion ; rdfs:label "Robos evitados estimados acumulados (R2) = 329; en calles vecinas 0-500 m el cambio es +4.9% (IC90 -4.9 a +14.6), ≈ 67 robos desplazados; robos evitados netos (N1) = 262; WDQ = 0.00."@es ; rdfs:comment "Descontando los robos que se movieron a calles cercanas, el programa evitó unos 262 robos hasta este momento."@es ;
+     tlali:titulo "Seguimiento 3: robos evitados y calles vecinas"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "261.58262451515014"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:netos_seguimiento_3_provenance {
+  :netos_seguimiento_3_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> .
+  <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> dct:identifier "fdo-indicador-mir-corte-seguimiento-3-dd53c72b" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+}
+:netos_seguimiento_3_pubinfo {
+  :netos_seguimiento_3 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:costo_seguimiento_3_head {
+  :costo_seguimiento_3 a np:Nanopublication ; np:hasAssertion :costo_seguimiento_3_assertion ; np:hasProvenance :costo_seguimiento_3_provenance ; np:hasPublicationInfo :costo_seguimiento_3_pubinfo .
+}
+:costo_seguimiento_3_assertion {
+  :costo_seguimiento_3_claim a tlali:Afirmacion ; rdfs:label "Costo acumulado (supuesto) = 138.9 M MXN (inversión 118.9, mantenimiento 14.1, reparaciones 5.9, ampliación 0.0); E1 = costo acumulado ÷ robos evitados netos = 138.9 M ÷ 262 = 0.53 M MXN por robo evitado neto."@es ; rdfs:comment "Cada robo evitado ha costado, en promedio, 0.53 millones de pesos. No significa que se haya evitado un solo robo: se evitaron unos 262 y el gasto total se reparte entre ellos. No incluye otros beneficios (sombra, movilidad, percepción de seguridad)."@es ;
+     tlali:titulo "Seguimiento 3: costo por robo evitado"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "530873.8576949175"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:costo_seguimiento_3_provenance {
+  :costo_seguimiento_3_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> dct:identifier "fdo-indicador-mir-corte-seguimiento-3-dd53c72b" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:costo_seguimiento_3_pubinfo {
+  :costo_seguimiento_3 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:gestion_seguimiento_4_head {
+  :gestion_seguimiento_4 a np:Nanopublication ; np:hasAssertion :gestion_seguimiento_4_assertion ; np:hasProvenance :gestion_seguimiento_4_provenance ; np:hasPublicationInfo :gestion_seguimiento_4_pubinfo .
+}
+:gestion_seguimiento_4_assertion {
+  :gestion_seguimiento_4_claim a tlali:Afirmacion ; rdfs:label "Al mes +36, 30 de 30 corredores tienen obra iniciada (29.7 km); de los 30 ya inspeccionados, 93% tiene implementación efectiva (G3); con falla de obra: COR0014, COR0181."@es ; rdfs:comment "La obra avanza según lo planeado y casi todos los corredores funcionan como se diseñaron."@es ;
+     tlali:titulo "Seguimiento 4: avance de obra"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "93.33333333333333"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:gestion_seguimiento_4_provenance {
+  :gestion_seguimiento_4_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> .
+  <urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> dct:identifier "fdo-indicador-mir-corte-seguimiento-4-9c1ed073" .
+  <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> dct:identifier "fdo-poligonos-asignacion-corredores-1e62076c" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+}
+:gestion_seguimiento_4_pubinfo {
+  :gestion_seguimiento_4 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:efecto_seguimiento_4_head {
+  :efecto_seguimiento_4 a np:Nanopublication ; np:hasAssertion :efecto_seguimiento_4_assertion ; np:hasProvenance :efecto_seguimiento_4_provenance ; np:hasPublicationInfo :efecto_seguimiento_4_pubinfo .
+}
+:efecto_seguimiento_4_assertion {
+  :efecto_seguimiento_4_claim a tlali:Afirmacion ; rdfs:label "Al mes +36, el ATT en los corredores del programa es -27.0% (IC90 -32.6 a -21.4) frente al contrafactual estimado con 199 corredores de comparación (DiD escalonado)."@es ; rdfs:comment "Los robos en los corredores son 27% menores de lo que habrían sido sin programa, y el margen de error ya no incluye el cero."@es ;
+     tlali:titulo "Seguimiento 4: efecto en robos"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "-27.002331105861792"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:efecto_seguimiento_4_provenance {
+  :efecto_seguimiento_4_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> dct:identifier "fdo-indicador-mir-corte-seguimiento-4-9c1ed073" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:efecto_seguimiento_4_pubinfo {
+  :efecto_seguimiento_4 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:netos_seguimiento_4_head {
+  :netos_seguimiento_4 a np:Nanopublication ; np:hasAssertion :netos_seguimiento_4_assertion ; np:hasProvenance :netos_seguimiento_4_provenance ; np:hasPublicationInfo :netos_seguimiento_4_pubinfo .
+}
+:netos_seguimiento_4_assertion {
+  :netos_seguimiento_4_claim a tlali:Afirmacion ; rdfs:label "Robos evitados estimados acumulados (R2) = 492; en calles vecinas 0-500 m el cambio es +2.5% (IC90 -6.9 a +11.8), ≈ 53 robos desplazados; robos evitados netos (N1) = 439; WDQ = -0.00. Después de la ampliación (meses +33 a +36) el cambio en calles vecinas es -1.4% (IC90 -16.0 a +13.1)."@es ; rdfs:comment "Descontando los robos que se movieron a calles cercanas, el programa evitó unos 439 robos hasta este momento."@es ;
+     tlali:titulo "Seguimiento 4: robos evitados y calles vecinas"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "439.05886663075387"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:netos_seguimiento_4_provenance {
+  :netos_seguimiento_4_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> .
+  <urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> dct:identifier "fdo-indicador-mir-corte-seguimiento-4-9c1ed073" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+}
+:netos_seguimiento_4_pubinfo {
+  :netos_seguimiento_4 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:costo_seguimiento_4_head {
+  :costo_seguimiento_4 a np:Nanopublication ; np:hasAssertion :costo_seguimiento_4_assertion ; np:hasProvenance :costo_seguimiento_4_provenance ; np:hasPublicationInfo :costo_seguimiento_4_pubinfo .
+}
+:costo_seguimiento_4_assertion {
+  :costo_seguimiento_4_claim a tlali:Afirmacion ; rdfs:label "Costo acumulado (supuesto) = 192.4 M MXN (inversión 118.9, mantenimiento 23.0, reparaciones 5.9, ampliación 44.6); E1 = costo acumulado ÷ robos evitados netos = 192.4 M ÷ 439 = 0.44 M MXN por robo evitado neto."@es ; rdfs:comment "Cada robo evitado ha costado, en promedio, 0.44 millones de pesos. No significa que se haya evitado un solo robo: se evitaron unos 439 y el gasto total se reparte entre ellos. No incluye otros beneficios (sombra, movilidad, percepción de seguridad)."@es ;
+     tlali:titulo "Seguimiento 4: costo por robo evitado"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "438117.48057613097"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:costo_seguimiento_4_provenance {
+  :costo_seguimiento_4_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> dct:identifier "fdo-indicador-mir-corte-seguimiento-4-9c1ed073" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:costo_seguimiento_4_pubinfo {
+  :costo_seguimiento_4 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:gestion_final_head {
+  :gestion_final a np:Nanopublication ; np:hasAssertion :gestion_final_assertion ; np:hasProvenance :gestion_final_provenance ; np:hasPublicationInfo :gestion_final_pubinfo .
+}
+:gestion_final_assertion {
+  :gestion_final_claim a tlali:Afirmacion ; rdfs:label "Al mes +48, 30 de 30 corredores tienen obra iniciada (29.7 km); de los 30 ya inspeccionados, 93% tiene implementación efectiva (G3); con falla de obra: COR0014, COR0181."@es ; rdfs:comment "La obra avanza según lo planeado y casi todos los corredores funcionan como se diseñaron."@es ;
+     tlali:titulo "Evaluación final: avance de obra"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "93.33333333333333"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:gestion_final_provenance {
+  :gestion_final_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> dct:identifier "fdo-poligonos-asignacion-corredores-1e62076c" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+}
+:gestion_final_pubinfo {
+  :gestion_final dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:efecto_final_head {
+  :efecto_final a np:Nanopublication ; np:hasAssertion :efecto_final_assertion ; np:hasProvenance :efecto_final_provenance ; np:hasPublicationInfo :efecto_final_pubinfo .
+}
+:efecto_final_assertion {
+  :efecto_final_claim a tlali:Afirmacion ; rdfs:label "Al mes +48, el ATT en los corredores del programa es -26.3% (IC90 -31.3 a -21.2) frente al contrafactual estimado con 199 corredores de comparación (DiD escalonado)."@es ; rdfs:comment "Los robos en los corredores son 26% menores de lo que habrían sido sin programa, y el margen de error ya no incluye el cero."@es ;
+     tlali:titulo "Evaluación final: efecto en robos"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "-26.252490032764225"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:efecto_final_provenance {
+  :efecto_final_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:efecto_final_pubinfo {
+  :efecto_final dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:netos_final_head {
+  :netos_final a np:Nanopublication ; np:hasAssertion :netos_final_assertion ; np:hasProvenance :netos_final_provenance ; np:hasPublicationInfo :netos_final_pubinfo .
+}
+:netos_final_assertion {
+  :netos_final_claim a tlali:Afirmacion ; rdfs:label "Robos evitados estimados acumulados (R2) = 632; en calles vecinas 0-500 m el cambio es +1.2% (IC90 -6.9 a +9.4), ≈ 34 robos desplazados; robos evitados netos (N1) = 598; WDQ = 0.05. Después de la ampliación (meses +33 a +48) el cambio en calles vecinas es -2.4% (IC90 -10.1 a +5.3)."@es ; rdfs:comment "Descontando los robos que se movieron a calles cercanas, el programa evitó unos 598 robos hasta este momento."@es ;
+     tlali:titulo "Evaluación final: robos evitados y calles vecinas"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "598.4951528144971"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:netos_final_provenance {
+  :netos_final_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+}
+:netos_final_pubinfo {
+  :netos_final dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:costo_final_head {
+  :costo_final a np:Nanopublication ; np:hasAssertion :costo_final_assertion ; np:hasProvenance :costo_final_provenance ; np:hasPublicationInfo :costo_final_pubinfo .
+}
+:costo_final_assertion {
+  :costo_final_claim a tlali:Afirmacion ; rdfs:label "Costo acumulado (supuesto) = 201.3 M MXN (inversión 118.9, mantenimiento 31.9, reparaciones 5.9, ampliación 44.6); E1 = costo acumulado ÷ robos evitados netos = 201.3 M ÷ 598 = 0.34 M MXN por robo evitado neto."@es ; rdfs:comment "Cada robo evitado ha costado, en promedio, 0.34 millones de pesos. No significa que se haya evitado un solo robo: se evitaron unos 598 y el gasto total se reparte entre ellos. No incluye otros beneficios (sombra, movilidad, percepción de seguridad)."@es ;
+     tlali:titulo "Evaluación final: costo por robo evitado"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "336301.2963008719"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:costo_final_provenance {
+  :costo_final_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:costo_final_pubinfo {
+  :costo_final dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:peatonal_head {
+  :peatonal a np:Nanopublication ; np:hasAssertion :peatonal_assertion ; np:hasProvenance :peatonal_provenance ; np:hasPublicationInfo :peatonal_pubinfo .
+}
+:peatonal_assertion {
+  :peatonal_claim a tlali:Afirmacion ; rdfs:label "Al mes +48, el aforo peatonal (personas por día, promedio mensual) en los corredores del programa es +12.0% respecto al contrafactual (IC90 +10.9 a +13.1); I1 es el resultado intermedio de la teoría de cambio."@es ; rdfs:comment "Más personas caminan por los corredores intervenidos: es el mecanismo («ojos en la calle») por el que el programa reduce robos."@es ;
+     tlali:titulo "Más gente caminando por los corredores"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "12.009144311293745"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:peatonal_provenance {
+  :peatonal_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> dct:identifier "fdo-resultado-panel-sintetico-observado-12d7711f" .
+  <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> dct:identifier "fdo-documento_politica-teoria-de-cambio-c08b9a81" .
+}
+:peatonal_pubinfo {
+  :peatonal dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:heterogeneidad_head {
+  :heterogeneidad a np:Nanopublication ; np:hasAssertion :heterogeneidad_assertion ; np:hasProvenance :heterogeneidad_provenance ; np:hasPublicationInfo :heterogeneidad_pubinfo .
+}
+:heterogeneidad_assertion {
+  :heterogeneidad_claim a tlali:Afirmacion ; rdfs:label "ATT a ≤ 400 m del Metro (16 corredores) = -28.2% (IC90 -36.5 a -20.0); resto (14) = -20.8% (IC90 -32.4 a -9.1); diferencia -7.5 pp (IC90 -15.5 a +0.6)."@es ; rdfs:comment "Cerca del Metro el efecto estimado es mayor, pero la diferencia todavía no se distingue del azar."@es ;
+     tlali:titulo "Dónde funciona mejor"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "-7.452009577460178"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:heterogeneidad_provenance {
+  :heterogeneidad_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+}
+:heterogeneidad_pubinfo {
+  :heterogeneidad dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:equidad_head {
+  :equidad a np:Nanopublication ; np:hasAssertion :equidad_assertion ; np:hasProvenance :equidad_provenance ; np:hasPublicationInfo :equidad_pubinfo .
+}
+:equidad_assertion {
+  :equidad_claim a tlali:Afirmacion ; rdfs:label "ATT en corredores de colonias de alta marginación = -22.3%; resto = -27.9% (Q1; umbral: la mediana de marginación de los corredores tratados)."@es ; rdfs:comment "En colonias de alta marginación el beneficio es algo menor: conviene revisar el diseño ahí."@es ;
+     tlali:titulo "Equidad"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "-22.282506270612128"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:equidad_provenance {
+  :equidad_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+}
+:equidad_pubinfo {
+  :equidad dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:ajuste_rd2_head {
+  :ajuste_rd2 a np:Nanopublication ; np:hasAssertion :ajuste_rd2_assertion ; np:hasProvenance :ajuste_rd2_provenance ; np:hasPublicationInfo :ajuste_rd2_pubinfo .
+}
+:ajuste_rd2_assertion {
+  :ajuste_rd2_claim a tlali:Afirmacion ; rdfs:label "En el seguimiento 3 (mes +24) D1 = +4.9% (IC90 -4.9 a +14.6) cumplió la condición preregistrada de RD2 (D1 ≥ +3% o IC90 > 0); desde el mes +27 se amplió iluminación y mantenimiento a las calles vecinas (0-250 m)."@es ; rdfs:comment "La evaluación detectó señales de que los robos se movían a calles cercanas y el programa se ajustó según una regla fijada de antemano, no por intuición."@es ;
+     tlali:titulo "La regla de ajuste se activó"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "4.865161106991282"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:ajuste_rd2_provenance {
+  :ajuste_rd2_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:21d67543550128e0c78f02f9d9ef0dac63ff016f1506850fed2836aa4c8d72a7> .
+  <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> dct:identifier "fdo-indicador-mir-corte-seguimiento-3-dd53c72b" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+  <urn:x-cartovisor:fdo:sha256:21d67543550128e0c78f02f9d9ef0dac63ff016f1506850fed2836aa4c8d72a7> dct:identifier "fdo-resultado-decisiones-y-aprendizajes-21d67543" .
+}
+:ajuste_rd2_pubinfo {
+  :ajuste_rd2 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:respaldo_tendencias_head {
+  :respaldo_tendencias a np:Nanopublication ; np:hasAssertion :respaldo_tendencias_assertion ; np:hasProvenance :respaldo_tendencias_provenance ; np:hasPublicationInfo :respaldo_tendencias_pubinfo .
+}
+:respaldo_tendencias_assertion {
+  :respaldo_tendencias_claim a tlali:Afirmacion ; rdfs:label "Prueba P2 (aprobada): el efecto placebo promedio de los 12 meses previos a cada entrada es -8.3% (p = 0.22); los corredores del programa y los de comparación evolucionaban igual antes del programa (tendencias paralelas)."@es ; rdfs:comment "Antes de empezar, los corredores elegidos y los de comparación se movían igual. Por eso es válido usarlos para estimar qué habría pasado sin programa."@es ;
+     tlali:titulo "La comparación es justa"@es ; tlali:categoria "respaldo" ; tlali:naturaleza "PRUEBA" ;
+     tlali:valor "0.2184373716432877"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:respaldo_tendencias_provenance {
+  :respaldo_tendencias_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:fec18f29dd4528261fc9273e1b61aed343aeaf87cf4f6825f9ab85278fefc416> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> .
+  <urn:x-cartovisor:fdo:sha256:fec18f29dd4528261fc9273e1b61aed343aeaf87cf4f6825f9ab85278fefc416> dct:identifier "fdo-prueba-prueba-p2-fec18f29" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+}
+:respaldo_tendencias_pubinfo {
+  :respaldo_tendencias dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:respaldo_comparacion_head {
+  :respaldo_comparacion a np:Nanopublication ; np:hasAssertion :respaldo_comparacion_assertion ; np:hasProvenance :respaldo_comparacion_provenance ; np:hasPublicationInfo :respaldo_comparacion_pubinfo .
+}
+:respaldo_comparacion_assertion {
+  :respaldo_comparacion_claim a tlali:Afirmacion ; rdfs:label "Contraste de estimadores al mes +48: comparar directamente tratados contra no tratados da +73% y el antes-después -34.9%, frente al DiD escalonado preregistrado -26.3% (IC90 -31.3 a -21.2); los tratados registraban casi el triple de robos en la línea base, por lo que las comparaciones ingenuas están sesgadas por la selección."@es ; rdfs:comment "Si sólo comparáramos los corredores del programa con el resto, parecería que el programa aumentó los robos; si sólo comparáramos antes y después, exageraríamos la reducción. El método preregistrado corrige ambos errores."@es ;
+     tlali:titulo "Comparar bien cambia la conclusión"@es ; tlali:categoria "respaldo" ; tlali:naturaleza "PRUEBA" ;
+     tlali:valor "-26.252490032764225"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:respaldo_comparacion_provenance {
+  :respaldo_comparacion_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> dct:identifier "fdo-poligonos-asignacion-corredores-1e62076c" .
+}
+:respaldo_comparacion_pubinfo {
+  :respaldo_comparacion dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:respaldo_calibracion_head {
+  :respaldo_calibracion a np:Nanopublication ; np:hasAssertion :respaldo_calibracion_assertion ; np:hasProvenance :respaldo_calibracion_provenance ; np:hasPublicationInfo :respaldo_calibracion_pubinfo .
+}
+:respaldo_calibracion_assertion {
+  :respaldo_calibracion_claim a tlali:Afirmacion ; rdfs:label "Calibración (V2): en 200 repeticiones con efecto conocido, el DiD escalonado tuvo sesgo medio +0.35 pp, RMSE 4.0 pp y su IC90 contuvo el valor correcto 96% de las veces; criterios preregistrados: sesgo cumplido; cobertura fuera del rango 85-95% por exceso (IC conservador)."@es ; rdfs:comment "Antes de confiar en el método, se probó muchas veces en situaciones donde la respuesta correcta se conocía: acierta en promedio y su margen de error es honesto."@es ;
+     tlali:titulo "El método se calibró antes de usarse"@es ; tlali:categoria "respaldo" ; tlali:naturaleza "PRUEBA" ;
+     tlali:valor "0.955"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:respaldo_calibracion_provenance {
+  :respaldo_calibracion_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:52757b5f11dfc5b9d1b4059b4de695e66d3ab5bc40dc52259a0b3a0966add45b> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> .
+  <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> dct:identifier "fdo-prueba-bateria-calibracion-did-4757608f" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+  <urn:x-cartovisor:fdo:sha256:52757b5f11dfc5b9d1b4059b4de695e66d3ab5bc40dc52259a0b3a0966add45b> dct:identifier "fdo-metodo-generador-sintetico-52757b5f" .
+  <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> dct:identifier "fdo-documento_politica-estrategia-experimental-4d606302" .
+}
+:respaldo_calibracion_pubinfo {
+  :respaldo_calibracion dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:respaldo_mecanismo_head {
+  :respaldo_mecanismo a np:Nanopublication ; np:hasAssertion :respaldo_mecanismo_assertion ; np:hasProvenance :respaldo_mecanismo_provenance ; np:hasPublicationInfo :respaldo_mecanismo_pubinfo .
+}
+:respaldo_mecanismo_assertion {
+  :respaldo_mecanismo_claim a tlali:Afirmacion ; rdfs:label "Prueba P9 (aprobada): el aforo peatonal aumenta +12.0% (IC90 +10.9 a +13.1)."@es ; rdfs:comment "No sólo bajaron los robos: también cambió lo que la teoría del programa dice que debía cambiar primero (más gente en la calle)."@es ;
+     tlali:titulo "El mecanismo se observa"@es ; tlali:categoria "respaldo" ; tlali:naturaleza "PRUEBA" ;
+     tlali:valor "12.009144311293745"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:respaldo_mecanismo_provenance {
+  :respaldo_mecanismo_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:a26ab240be23579530f1fa8cc44eaf67682114d6f585098ef01def985cd69f44> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> .
+  <urn:x-cartovisor:fdo:sha256:a26ab240be23579530f1fa8cc44eaf67682114d6f585098ef01def985cd69f44> dct:identifier "fdo-prueba-prueba-p9-a26ab240" .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> dct:identifier "fdo-documento_politica-teoria-de-cambio-c08b9a81" .
+}
+:respaldo_mecanismo_pubinfo {
+  :respaldo_mecanismo dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:percepcion_seguimiento_1_head {
+  :percepcion_seguimiento_1 a np:Nanopublication ; np:hasAssertion :percepcion_seguimiento_1_assertion ; np:hasProvenance :percepcion_seguimiento_1_provenance ; np:hasPublicationInfo :percepcion_seguimiento_1_pubinfo .
+}
+:percepcion_seguimiento_1_assertion {
+  :percepcion_seguimiento_1_claim a tlali:Afirmacion ; rdfs:label "Al mes +6, encuesta a 11,450 personas: en los corredores del programa en operación (10.0) la proporción que se siente segura de noche cambió +8.9 pp (IC90 +3.7 a +14.1) y de día +10.2 pp; quienes evitaron la calle de noche cambiaron -14.1 pp (IC90 -21.4 a -6.8), frente a 199.0 corredores de comparación (DiD)."@es ; rdfs:comment "De noche, 24 de cada 100 personas se sienten seguras en los corredores; sin programa se esperarían 14."@es ;
+     tlali:titulo "Seguimiento 1: ¿la gente se siente más segura?"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "8.88040201005025"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:percepcion_seguimiento_1_provenance {
+  :percepcion_seguimiento_1_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> .
+  <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> dct:identifier "fdo-resultado-percepcion-por-corte-9de02a07" .
+  <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> dct:identifier "fdo-resultado-encuesta-percepcion-observada-6d23db05" .
+  <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> dct:identifier "fdo-indicador-mir-corte-seguimiento-1-25d170bb" .
+  <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> dct:identifier "fdo-documento_politica-teoria-de-cambio-c08b9a81" .
+}
+:percepcion_seguimiento_1_pubinfo {
+  :percepcion_seguimiento_1 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:percepcion_seguimiento_2_head {
+  :percepcion_seguimiento_2 a np:Nanopublication ; np:hasAssertion :percepcion_seguimiento_2_assertion ; np:hasProvenance :percepcion_seguimiento_2_provenance ; np:hasPublicationInfo :percepcion_seguimiento_2_pubinfo .
+}
+:percepcion_seguimiento_2_assertion {
+  :percepcion_seguimiento_2_claim a tlali:Afirmacion ; rdfs:label "Al mes +12, encuesta a 11,450 personas: en los corredores del programa en operación (20.0) la proporción que se siente segura de noche cambió +5.5 pp (IC90 +1.3 a +9.8) y de día +11.6 pp; quienes evitaron la calle de noche cambiaron -12.9 pp (IC90 -17.4 a -8.5), frente a 199.0 corredores de comparación (DiD)."@es ; rdfs:comment "De noche, 27 de cada 100 personas se sienten seguras en los corredores; sin programa se esperarían 20."@es ;
+     tlali:titulo "Seguimiento 2: ¿la gente se siente más segura?"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "5.524120603015076"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:percepcion_seguimiento_2_provenance {
+  :percepcion_seguimiento_2_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> .
+  <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> dct:identifier "fdo-resultado-percepcion-por-corte-9de02a07" .
+  <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> dct:identifier "fdo-resultado-encuesta-percepcion-observada-6d23db05" .
+  <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> dct:identifier "fdo-indicador-mir-corte-seguimiento-2-1b34255f" .
+  <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> dct:identifier "fdo-documento_politica-teoria-de-cambio-c08b9a81" .
+}
+:percepcion_seguimiento_2_pubinfo {
+  :percepcion_seguimiento_2 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:percepcion_seguimiento_3_head {
+  :percepcion_seguimiento_3 a np:Nanopublication ; np:hasAssertion :percepcion_seguimiento_3_assertion ; np:hasProvenance :percepcion_seguimiento_3_provenance ; np:hasPublicationInfo :percepcion_seguimiento_3_pubinfo .
+}
+:percepcion_seguimiento_3_assertion {
+  :percepcion_seguimiento_3_claim a tlali:Afirmacion ; rdfs:label "Al mes +24, encuesta a 11,450 personas: en los corredores del programa en operación (30.0) la proporción que se siente segura de noche cambió +12.2 pp (IC90 +8.5 a +15.9) y de día +13.3 pp; quienes evitaron la calle de noche cambiaron -17.6 pp (IC90 -22.1 a -13.1), frente a 199.0 corredores de comparación (DiD)."@es ; rdfs:comment "De noche, 35 de cada 100 personas se sienten seguras en los corredores; sin programa se esperarían 23."@es ;
+     tlali:titulo "Seguimiento 3: ¿la gente se siente más segura?"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "12.164489112227802"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:percepcion_seguimiento_3_provenance {
+  :percepcion_seguimiento_3_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> .
+  <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> dct:identifier "fdo-resultado-percepcion-por-corte-9de02a07" .
+  <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> dct:identifier "fdo-resultado-encuesta-percepcion-observada-6d23db05" .
+  <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> dct:identifier "fdo-indicador-mir-corte-seguimiento-3-dd53c72b" .
+  <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> dct:identifier "fdo-documento_politica-teoria-de-cambio-c08b9a81" .
+}
+:percepcion_seguimiento_3_pubinfo {
+  :percepcion_seguimiento_3 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:percepcion_seguimiento_4_head {
+  :percepcion_seguimiento_4 a np:Nanopublication ; np:hasAssertion :percepcion_seguimiento_4_assertion ; np:hasProvenance :percepcion_seguimiento_4_provenance ; np:hasPublicationInfo :percepcion_seguimiento_4_pubinfo .
+}
+:percepcion_seguimiento_4_assertion {
+  :percepcion_seguimiento_4_claim a tlali:Afirmacion ; rdfs:label "Al mes +36, encuesta a 11,450 personas: en los corredores del programa en operación (30.0) la proporción que se siente segura de noche cambió +10.4 pp (IC90 +6.9 a +14.0) y de día +13.8 pp; quienes evitaron la calle de noche cambiaron -16.0 pp (IC90 -20.2 a -11.8), frente a 199.0 corredores de comparación (DiD)."@es ; rdfs:comment "De noche, 33 de cada 100 personas se sienten seguras en los corredores; sin programa se esperarían 23."@es ;
+     tlali:titulo "Seguimiento 4: ¿la gente se siente más segura?"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "10.408375209380235"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:percepcion_seguimiento_4_provenance {
+  :percepcion_seguimiento_4_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> .
+  <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> dct:identifier "fdo-resultado-percepcion-por-corte-9de02a07" .
+  <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> dct:identifier "fdo-resultado-encuesta-percepcion-observada-6d23db05" .
+  <urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> dct:identifier "fdo-indicador-mir-corte-seguimiento-4-9c1ed073" .
+  <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> dct:identifier "fdo-documento_politica-teoria-de-cambio-c08b9a81" .
+}
+:percepcion_seguimiento_4_pubinfo {
+  :percepcion_seguimiento_4 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:percepcion_final_head {
+  :percepcion_final a np:Nanopublication ; np:hasAssertion :percepcion_final_assertion ; np:hasProvenance :percepcion_final_provenance ; np:hasPublicationInfo :percepcion_final_pubinfo .
+}
+:percepcion_final_assertion {
+  :percepcion_final_claim a tlali:Afirmacion ; rdfs:label "Al mes +48, encuesta a 11,450 personas: en los corredores del programa en operación (30.0) la proporción que se siente segura de noche cambió +15.8 pp (IC90 +10.9 a +20.8) y de día +11.7 pp; quienes evitaron la calle de noche cambiaron -18.4 pp (IC90 -21.7 a -15.0), frente a 199.0 corredores de comparación (DiD)."@es ; rdfs:comment "De noche, 38 de cada 100 personas se sienten seguras en los corredores; sin programa se esperarían 22."@es ;
+     tlali:titulo "Evaluación final: ¿la gente se siente más segura?"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "15.839530988274705"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:percepcion_final_provenance {
+  :percepcion_final_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> .
+  <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> dct:identifier "fdo-resultado-percepcion-por-corte-9de02a07" .
+  <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> dct:identifier "fdo-resultado-encuesta-percepcion-observada-6d23db05" .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> dct:identifier "fdo-documento_politica-teoria-de-cambio-c08b9a81" .
+}
+:percepcion_final_pubinfo {
+  :percepcion_final dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:aprendizaje_A1_head {
+  :aprendizaje_A1 a np:Nanopublication ; np:hasAssertion :aprendizaje_A1_assertion ; np:hasProvenance :aprendizaje_A1_provenance ; np:hasPublicationInfo :aprendizaje_A1_pubinfo .
+}
+:aprendizaje_A1_assertion {
+  :aprendizaje_A1_claim a tlali:Afirmacion ; rdfs:label "La inspección a los 6 meses detectó 6 de 30 corredores con falla de obra (luminarias sin conectar, arbolado muerto); 4 se repararon y 2 siguieron sin funcionar. La implementación efectiva (G3) pasó de 80% a 93%."@es ; rdfs:comment "Sin la inspección de los 6 meses, uno de cada cinco corredores habría quedado sin funcionar y el programa habría parecido menos eficaz de lo que es. Qué haríamos distinto: Inspeccionar al mes 3 (no al 6), con contratos que incluyan garantía y penalización por falla, y publicar el avance de obra por corredor."@es ;
+     tlali:titulo "La obra hay que revisarla a tiempo"@es ; tlali:categoria "aprendizaje" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "None"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:aprendizaje_A1_provenance {
+  :aprendizaje_A1_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> .
+  <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> dct:identifier "fdo-indicador-mir-corte-seguimiento-1-25d170bb" .
+  <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> dct:identifier "fdo-indicador-mir-corte-seguimiento-2-1b34255f" .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> dct:identifier "fdo-resultado-aprendizajes-a84a1c21" .
+}
+:aprendizaje_A1_pubinfo {
+  :aprendizaje_A1 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:aprendizaje_A2_head {
+  :aprendizaje_A2 a np:Nanopublication ; np:hasAssertion :aprendizaje_A2_assertion ; np:hasProvenance :aprendizaje_A2_provenance ; np:hasPublicationInfo :aprendizaje_A2_pubinfo .
+}
+:aprendizaje_A2_assertion {
+  :aprendizaje_A2_claim a tlali:Afirmacion ; rdfs:label "En el seguimiento 3 (mes +24) las calles vecinas mostraban +4.9% de robos (IC90 -4.9 a +14.6): se activó la regla RD2 y desde el mes +27 se amplió luz y mantenimiento a esas calles. Después del ajuste (desde el mes +33) el cambio en calles vecinas fue -2.4% (IC90 -10.1 a +5.3)."@es ; rdfs:comment "Una parte de los robos se mueve a la vuelta de la esquina; atender las calles vecinas desde el diseño evita perder parte del beneficio. Qué haríamos distinto: Incluir luz y mantenimiento en las calles vecinas (0-250 m) desde la primera oleada y medirlas desde la línea base, en vez de esperar a que la regla se active."@es ;
+     tlali:titulo "El robo se mueve a la vuelta de la esquina"@es ; tlali:categoria "aprendizaje" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "None"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:aprendizaje_A2_provenance {
+  :aprendizaje_A2_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> .
+  <urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> dct:identifier "fdo-indicador-mir-corte-seguimiento-3-dd53c72b" .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> dct:identifier "fdo-resultado-aprendizajes-a84a1c21" .
+}
+:aprendizaje_A2_pubinfo {
+  :aprendizaje_A2 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:aprendizaje_A3_head {
+  :aprendizaje_A3 a np:Nanopublication ; np:hasAssertion :aprendizaje_A3_assertion ; np:hasProvenance :aprendizaje_A3_provenance ; np:hasPublicationInfo :aprendizaje_A3_pubinfo .
+}
+:aprendizaje_A3_assertion {
+  :aprendizaje_A3_claim a tlali:Afirmacion ; rdfs:label "En el mes +6 el efecto estimado era -12.2% con un margen amplio (IC90 -30.9 a +6.5); se volvió distinguible de cero en el mes +12 (-22.6%) y al final fue -26.3%. El costo acumulado por robo evitado neto pasó de 1.51 M MXN (mes +6) a 0.34 M MXN (mes +48): la inversión se paga una vez y los robos evitados se acumulan. Comparar directamente los corredores del programa con el resto da +73% (porque se eligieron los de más robos) y el antes-después da -34.9%; la comparación contra corredores parecidos (diferencias en diferencias) da -26.3%."@es ; rdfs:comment "Juzgar el programa en su primer año o sin un grupo de comparación habría llevado a la conclusión equivocada: el efecto y la costo-efectividad mejoran con los años, y las comparaciones simples se equivocan por la forma en que se eligieron los corredores. Qué haríamos distinto: Fijar desde el diseño el grupo de comparación y un horizonte de evaluación de al menos cuatro años; no decidir continuidad antes del mes +12."@es ;
+     tlali:titulo "Hay que darle tiempo y compararlo bien"@es ; tlali:categoria "aprendizaje" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "None"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:aprendizaje_A3_provenance {
+  :aprendizaje_A3_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> .
+  <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> dct:identifier "fdo-indicador-mir-corte-seguimiento-1-25d170bb" .
+  <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> dct:identifier "fdo-indicador-mir-corte-seguimiento-2-1b34255f" .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> dct:identifier "fdo-resultado-aprendizajes-a84a1c21" .
+}
+:aprendizaje_A3_pubinfo {
+  :aprendizaje_A3 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:aprendizaje_A4_head {
+  :aprendizaje_A4 a np:Nanopublication ; np:hasAssertion :aprendizaje_A4_assertion ; np:hasProvenance :aprendizaje_A4_provenance ; np:hasPublicationInfo :aprendizaje_A4_pubinfo .
+}
+:aprendizaje_A4_assertion {
+  :aprendizaje_A4_claim a tlali:Afirmacion ; rdfs:label "La gente empezó a sentirse más segura de noche (mes +6) antes de que la baja de robos se distinguiera del azar (mes +12): la luz y la obra se ven antes de que cambien las cifras. De noche, 38 de cada 100 personas se sienten seguras en los corredores del programa (en la línea base eran 21); el cambio atribuible al programa es +15.8 puntos (IC90 +10.9 a +20.8) y quienes evitan la calle de noche cambiaron -18.4 puntos (IC90 -21.7 a -15.0)."@es ; rdfs:comment "La percepción es un resultado propio: medirla desde la línea base permitió ver un beneficio de calidad de vida (recuperar la calle de noche) que las carpetas no muestran. Qué haríamos distinto: Medir percepción en cada corte desde la línea base, comunicar los resultados a vecinos en cada ficha y priorizar la iluminación nocturna en las primeras obras."@es ;
+     tlali:titulo "Sentirse seguro no va al ritmo de estar seguro"@es ; tlali:categoria "aprendizaje" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "None"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:aprendizaje_A4_provenance {
+  :aprendizaje_A4_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> .
+  <urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> dct:identifier "fdo-indicador-mir-corte-seguimiento-1-25d170bb" .
+  <urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> dct:identifier "fdo-indicador-mir-corte-final-4fde9ab9" .
+  <urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> dct:identifier "fdo-indicador-mir-corte-seguimiento-2-1b34255f" .
+  <urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> dct:identifier "fdo-resultado-aprendizajes-a84a1c21" .
+  <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> dct:identifier "fdo-resultado-percepcion-por-corte-9de02a07" .
+}
+:aprendizaje_A4_pubinfo {
+  :aprendizaje_A4 dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:voz_ciudadana_head {
+  :voz_ciudadana a np:Nanopublication ; np:hasAssertion :voz_ciudadana_assertion ; np:hasProvenance :voz_ciudadana_provenance ; np:hasPublicationInfo :voz_ciudadana_pubinfo .
+}
+:voz_ciudadana_assertion {
+  :voz_ciudadana_claim a tlali:Afirmacion ; rdfs:label "Valoración simulada de 600 personas (esquema PS-voz-1.0) sobre cinco dimensiones del programa en el corte final."@es ; rdfs:comment "Prototipo: la opinión de quienes usan los corredores se pone junto a los indicadores para decidir. Es una valoración de pertinencia, no un voto."@es ;
+     tlali:titulo "¿Los resultados reflejan lo que la gente necesita?"@es ; tlali:categoria "resultado" ; tlali:naturaleza "SIMULADO" ;
+     tlali:valor "None"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:voz_ciudadana_provenance {
+  :voz_ciudadana_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:becc3f3de541dae8a59959e056c8b66ac12158d263a54f6d4d2880468511088f> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> .
+  <urn:x-cartovisor:fdo:sha256:becc3f3de541dae8a59959e056c8b66ac12158d263a54f6d4d2880468511088f> dct:identifier "fdo-resultado-voz-ciudadana-agregado-becc3f3d" .
+  <urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> dct:identifier "fdo-resultado-aprendizajes-a84a1c21" .
+}
+:voz_ciudadana_pubinfo {
+  :voz_ciudadana dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico true ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}
+
+:validacion_verdad_head {
+  :validacion_verdad a np:Nanopublication ; np:hasAssertion :validacion_verdad_assertion ; np:hasProvenance :validacion_verdad_provenance ; np:hasPublicationInfo :validacion_verdad_pubinfo .
+}
+:validacion_verdad_assertion {
+  :validacion_verdad_claim a tlali:Afirmacion ; rdfs:label "En la corrida oficial el ATT verdadero de la simulación al mes +48 fue -24.9% y el estimado -26.3% (IC90 -31.3 a -21.2): error -1.3 pp; el IC contiene la verdad (P3 aprobada, P7 aprobada)."@es ; rdfs:comment "Como los datos son simulados, se conoce el efecto verdadero (la «línea de verdad») y se puede comprobar si el método lo recupera. Esta comprobación es parte de la metodología; en una evaluación con datos reales la verdad no se conoce."@es ;
+     tlali:titulo "Validación contra la verdad de la simulación"@es ; tlali:categoria "validacion" ; tlali:naturaleza "PRUEBA" ;
+     tlali:valor "-1.315888173085444"^^xsd:string ; tlali:politica tlali:CorredoresSegurosYVerdes ; tlali:release "PS_r03" .
+}
+:validacion_verdad_provenance {
+  :validacion_verdad_assertion prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:937dc75b8ed66b178d11be8c9c5203cdfb3b1d67d9d183cd26aa666c8a55fb84> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1296bedc2cef2167eb72bf1835e89335ac3cb3c5744a5c937686983e7c5129a3> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:71cd7736483fcd088852bbeaeb6b57c2fcbcdd2174218372e841a73e880987ed> ; prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> .
+  <urn:x-cartovisor:fdo:sha256:937dc75b8ed66b178d11be8c9c5203cdfb3b1d67d9d183cd26aa666c8a55fb84> dct:identifier "fdo-resultado-verdad-sintetica-937dc75b" .
+  <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> dct:identifier "fdo-resultado-efecto-programa-final-cc48bf16" .
+  <urn:x-cartovisor:fdo:sha256:1296bedc2cef2167eb72bf1835e89335ac3cb3c5744a5c937686983e7c5129a3> dct:identifier "fdo-prueba-prueba-p3-1296bedc" .
+  <urn:x-cartovisor:fdo:sha256:71cd7736483fcd088852bbeaeb6b57c2fcbcdd2174218372e841a73e880987ed> dct:identifier "fdo-prueba-prueba-p7-71cd7736" .
+  <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> dct:identifier "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31" .
+}
+:validacion_verdad_pubinfo {
+  :validacion_verdad dct:creator "Equipo Tlali (Carto-Visor, Bloque Integrador LTP)" ; dct:created "2026-11-28T17:46:31-06:00"^^xsd:dateTime ;
+     dct:license <https://creativecommons.org/licenses/by/4.0/> ; tlali:acceso "restringido" ; tlali:publico false ;
+     tlali:scientific_eligible false ; tlali:public_release_authorized false .
+}

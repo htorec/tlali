@@ -1,0 +1,86 @@
+{
+  "tipo": "resultado",
+  "nombre": "decisiones_y_aprendizajes",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07_evaluar.py",
+      "sha256": "5d9220767f0337e05c237a499dbe935d9ac81b8362f37d869cdcd1a03a73795a"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Bitácora de decisiones por corte (ARRANCAR → CONTINUAR CON MONITOREO Y CORREGIR OBRA → CONTINUAR Y CORREGIR OBRA → AJUSTAR → CONTINUAR → ESCALAR CON CONDICIONES) y 8 aprendizajes candidatos (e07c elige los 4 finales).",
+  "experto": "{\"decisiones\": [{\"corte\": \"linea_base\", \"nombre_corte\": \"Línea base\", \"mes\": -1, \"decision\": \"ARRANCAR\", \"texto\": \"Arrancar la oleada 1 (10 corredores) con la línea base levantada: robos, aforos y balance entre corredores del programa y de comparación.\", \"acciones\": [\"Iniciar obra en los 10 corredores de mayor necesidad.\", \"Instalar aforos peatonales en corredores del programa y de comparación.\", \"Programar la inspección de obra a los 6 meses de cada entrada.\"], \"semaforo\": {\"G1\": \"gris\"}, \"rd2_activada_en_este_corte\": false}, {\"corte\": \"seguimiento_1\", \"nombre_corte\": \"Seguimiento 1\", \"mes\": 6, \"decision\": \"CONTINUAR CON MONITOREO Y CORREGIR OBRA\", \"texto\": \"Todavía no hay evidencia suficiente para afirmar un efecto: es pronto (los árboles y la luz tardan ~9 meses en madurar).\", \"acciones\": [\"Alerta de implementación (RD1): 2 corredor(es) con falla de obra; repararlos antes del siguiente corte.\", \"Revisar equidad: en colonias de alta marginación el efecto es menor.\"], \"semaforo\": {\"G1\": \"verde\", \"G3\": \"ambar\", \"I1\": \"verde\", \"R1\": \"ambar\", \"D1\": \"verde\", \"N1\": \"verde\", \"Q1\": \"ambar\", \"V1\": \"verde\"}, \"rd2_activada_en_este_corte\": false}, {\"corte\": \"seguimiento_2\", \"nombre_corte\": \"Seguimiento 2\", \"mes\": 12, \"decision\": \"CONTINUAR Y CORREGIR OBRA\", \"texto\": \"La reducción ya es distinguible de cero: continuar y vigilar las calles vecinas.\", \"acciones\": [\"Alerta de implementación (RD1): 3 corredor(es) con falla de obra; repararlos antes del siguiente corte.\", \"Revisar equidad: en colonias de alta marginación el efecto es menor.\"], \"semaforo\": {\"G1\": \"verde\", \"G3\": \"ambar\", \"I1\": \"verde\", \"R1\": \"verde\", \"D1\": \"verde\", \"N1\": \"verde\", \"Q1\": \"ambar\", \"V1\": \"verde\"}, \"rd2_activada_en_este_corte\": false}, {\"corte\": \"seguimiento_3\", \"nombre_corte\": \"Seguimiento 3\", \"mes\": 24, \"decision\": \"AJUSTAR\", \"texto\": \"El programa reduce robos en los corredores, pero las calles vecinas suben +4.9%: se activa la regla RD2 y se amplía luz y mantenimiento a esas calles desde el mes +27.\", \"acciones\": [\"Ampliar iluminación y mantenimiento a las calles vecinas (0-250 m) de los 30 corredores a partir del mes +27 (regla RD2).\", \"Revisar equidad: en colonias de alta marginación el efecto es menor.\"], \"semaforo\": {\"G1\": \"verde\", \"G3\": \"verde\", \"I1\": \"verde\", \"R1\": \"verde\", \"D1\": \"ambar\", \"N1\": \"verde\", \"Q1\": \"ambar\", \"V1\": \"verde\"}, \"rd2_activada_en_este_corte\": true}, {\"corte\": \"seguimiento_4\", \"nombre_corte\": \"Seguimiento 4\", \"mes\": 36, \"decision\": \"CONTINUAR\", \"texto\": \"La reducción ya es distinguible de cero: continuar y vigilar las calles vecinas.\", \"acciones\": [\"Revisar equidad: en colonias de alta marginación el efecto es menor.\"], \"semaforo\": {\"G1\": \"verde\", \"G3\": \"verde\", \"I1\": \"verde\", \"R1\": \"verde\", \"D1\": \"verde\", \"N1\": \"verde\", \"Q1\": \"ambar\", \"V1\": \"verde\"}, \"rd2_activada_en_este_corte\": false}, {\"corte\": \"final\", \"nombre_corte\": \"Evaluación final\", \"mes\": 48, \"decision\": \"ESCALAR CON CONDICIONES\", \"texto\": \"La reducción es clara y sostenida y no hay desplazamiento significativo después del ajuste: escalar el programa a nuevos corredores.\", \"acciones\": [\"Incluir las calles vecinas en el diseño desde el inicio (no como ajuste posterior).\", \"Mantener la inspección de obra a los 6 meses y el monitoreo trimestral.\", \"Revisar equidad: en colonias de alta marginación el efecto es menor.\"], \"semaforo\": {\"G1\": \"verde\", \"G3\": \"verde\", \"I1\": \"verde\", \"R1\": \"verde\", \"D1\": \"verde\", \"N1\": \"verde\", \"Q1\": \"ambar\", \"V1\": \"verde\"}, \"rd2_activada_en_este_corte\": false}], \"aprendizajes\": [{\"id\": \"A1\", \"titulo\": \"El efecto tarda en aparecer\", \"texto\": \"En el mes +6 el efecto estimado era -12.2% con un margen amplio (IC90 -30.9 a +6.5); se volvió distinguible de cero en el mes +12 (-22.6%) y al final fue -26.3%.\", \"leccion\": \"No juzgar un programa de arbolado e iluminación antes de su primer año: la vegetación y la luz tardan meses en cambiar el uso de la calle.\", \"evidencia\": [[\"R1\", \"seguimiento_1\"], [\"R1\", \"seguimiento_2\"], [\"R1\", \"final\"]], \"disponible_desde\": \"seguimiento_1\"}, {\"id\": \"A2\", \"titulo\": \"La obra importa tanto como el diseño\", \"texto\": \"La inspección a los 6 meses detectó 6 de 30 corredores con falla de obra (luminarias sin conectar, arbolado muerto); 4 se repararon y 2 siguieron sin funcionar. La implementación efectiva (G3) pasó de 80% a 93%.\", \"leccion\": \"La inspección temprana con reparación obligatoria rescató la mayoría de los corredores con falla; conviene incluirla en los contratos (garantía y penalización).\", \"evidencia\": [[\"G3\", \"seguimiento_1\"], [\"G3\", \"seguimiento_2\"], [\"G3\", \"final\"]], \"disponible_desde\": \"seguimiento_1\"}, {\"id\": \"A3\", \"titulo\": \"El delito se mueve y el programa se ajustó\", \"texto\": \"En el seguimiento 3 (mes +24) las calles vecinas mostraban +4.9% de robos (IC90 -4.9 a +14.6): se activó la regla RD2 y desde el mes +27 se amplió luz y mantenimiento a esas calles. Después del ajuste (desde el mes +33) el cambio en calles vecinas fue -2.4% (IC90 -10.1 a +5.3).\", \"leccion\": \"Una parte de los robos se mueve a la vuelta de la esquina; atender las calles vecinas desde el diseño evita perder parte del beneficio.\", \"evidencia\": [[\"D1\", \"seguimiento_3\"], [\"D1\", \"final\"]], \"disponible_desde\": \"seguimiento_3\"}, {\"id\": \"A4\", \"titulo\": \"Funciona mejor donde hay más gente\", \"texto\": \"Cerca del Metro (≤ 400 m, 16 corredores) el efecto fue -28.2% (IC90 -36.5 a -20.0); en el resto (14) fue -20.8% (IC90 -32.4 a -9.1). Diferencia: -7.5 puntos (IC90 -15.5 a +0.6).\", \"leccion\": \"No hay evidencia suficiente de que el efecto dependa de la cercanía al Metro.\", \"evidencia\": [[\"H1\", \"final\"]], \"disponible_desde\": \"seguimiento_3\"}, {\"id\": \"A5\", \"titulo\": \"Más gente caminando: el mecanismo se sostiene\", \"texto\": \"El aforo peatonal en los corredores cambió +12.0% (IC90 +10.9 a +13.1) frente a lo esperado sin programa.\", \"leccion\": \"La cadena de la teoría de cambio (más uso peatonal, más vigilancia natural, menos robos) es consistente con los datos.\", \"evidencia\": [[\"I1\", \"final\"]], \"disponible_desde\": \"seguimiento_2\"}, {\"id\": \"A6\", \"titulo\": \"Equidad\", \"texto\": \"En colonias de alta marginación el efecto fue -22.3% y en el resto -27.9%.\", \"leccion\": \"El beneficio es menor en colonias de alta marginación: revisar el diseño para esas colonias.\", \"evidencia\": [[\"Q1\", \"final\"]], \"disponible_desde\": \"seguimiento_1\"}, {\"id\": \"A7\", \"titulo\": \"El costo por robo evitado baja con el tiempo\", \"texto\": \"El costo acumulado por robo evitado neto pasó de 1.51 M MXN (mes +6) a 0.34 M MXN (mes +48): la inversión se paga una vez y los robos evitados se acumulan.\", \"leccion\": \"Evaluar la costo-efectividad con horizonte de varios años; un corte temprano la subestima.\", \"evidencia\": [[\"E1\", \"seguimiento_1\"], [\"E1\", \"final\"]], \"disponible_desde\": \"seguimiento_2\"}, {\"id\": \"A8\", \"titulo\": \"Comparar bien cambia la conclusión\", \"texto\": \"Comparar directamente los corredores del programa con el resto da +73% (porque se eligieron los de más robos) y el antes-después da -34.9%; la comparación contra corredores parecidos (diferencias en diferencias) da -26.3%.\", \"leccion\": \"Sin un grupo de comparación definido desde la línea base, el programa no se habría podido evaluar.\", \"evidencia\": [[\"R1\", \"final\"], [\"V1\", \"final\"]], \"disponible_desde\": \"seguimiento_1\"}]}",
+  "indicador": {
+    "aprendizajes": [
+      "A1",
+      "A2",
+      "A3",
+      "A4",
+      "A5",
+      "A6",
+      "A7",
+      "A8"
+    ],
+    "decision_final": "ESCALAR CON CONDICIONES"
+  },
+  "implicacion": "Qué se decidió en cada momento, por qué, y qué lecciones deja el programa para escalarlo o replicarlo.",
+  "limites": "Datos simulados. Las lecciones se derivan de reglas automáticas sobre los indicadores; requieren revisión experta antes de usarse.",
+  "padres": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+    "fdo-resultado-panel-sintetico-observado-12d7711f",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-poligonos-asignacion-corredores-1e62076c",
+    "fdo-poligonos-corredores-candidatos-65b234b5",
+    "fdo-codigo-e07-evaluar-py-78872603",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31.json",
+    "fdo-resultado-panel-sintetico-observado-12d7711f.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-poligonos-asignacion-corredores-1e62076c.json",
+    "fdo-poligonos-corredores-candidatos-65b234b5.json",
+    "fdo-codigo-e07-evaluar-py-78872603.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "evaluacion/aprendizajes_candidatos.json",
+      "sha256": "4f2e7d3094d2c8d1be24d50b6f78bfb6e52f98ba176dbaaa8fb52b005270b644",
+      "bytes": 4509
+    },
+    {
+      "ruta": "evaluacion/decisiones_por_corte.json",
+      "sha256": "85b873f13adb97aab92867c0288d6ea2af2a8025be944b88f10fd9df0a08ae2c",
+      "bytes": 4132
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:34-06:00",
+  "fdo_id": "fdo-resultado-decisiones-y-aprendizajes-21d67543",
+  "id": "cartovisor:PS:r03:resultado:decisiones-y-aprendizajes",
+  "pid": "urn:x-cartovisor:fdo:sha256:21d67543550128e0c78f02f9d9ef0dac63ff016f1506850fed2836aa4c8d72a7",
+  "huella": "21d67543550128e0c78f02f9d9ef0dac63ff016f1506850fed2836aa4c8d72a7"
+}

@@ -1,0 +1,117 @@
+{
+  "id": "c4_032_rtp_lineas",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c4_032_rtp_lineas",
+  "version": "1.0.0",
+  "clave_inventario": "C4-032",
+  "fila_excel": 100,
+  "titulo_inventario": "Ubicación de rutas y paradas de la Red de Transporte de Pasajeros",
+  "titulo_portal": "Ubicación de rutas y paradas de la Red de Transporte de Pasajeros",
+  "tema": "4. Movilidad",
+  "subtema": "Transporte público (RTP / concesionado)",
+  "descripcion_oficial": "Geolocalización de rutas y paradas de la Red de Transporte de Pasajeros\r\n",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/rutas-de-rtp",
+  "productor": "Red de Transporte de Pasajeros",
+  "organizacion": "Secretaría de Movilidad (SEMOVI)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:27.273603+00:00",
+      "2026-11-19T00:27:27.275378+00:00"
+    ],
+    "metadata_created": "2026-08-27T21:05:20.715286",
+    "metadata_modified": "2026-09-01T22:59:18.137353",
+    "version_declarada": "",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C4-032",
+    "modo": "archivo",
+    "ruta": "extraidos/C4-032/391b1ea2-d5e6-4a60-a1fe-114ccb99ee82/rtp_shp/RTP_lineas.shp",
+    "recurso": "391b1ea2-d5e6-4a60-a1fe-114ccb99ee82",
+    "id": "c4_032_rtp_lineas"
+  },
+  "entrada_sha256": "43e7daf3fda0eb57c8782cc45ceaf533c5ace48bf9595218e7ea4fab79c313d9",
+  "recursos_originales": [
+    {
+      "clave": "C4-032",
+      "fila_excel": 100,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "Ubicación de rutas y paradas de la Red de Transporte de Pasajeros",
+      "id_conjunto": "e5e67126-8964-4457-a88b-ed0194bb5eb5",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/rutas-de-rtp",
+      "id_recurso": "76f8b52b-1b21-4bc7-b667-936195850a5d",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "XLSX",
+      "bytes_declarados": 10625,
+      "url": "https://datos.cdmx.gob.mx/dataset/e5e67126-8964-4457-a88b-ed0194bb5eb5/resource/76f8b52b-1b21-4bc7-b667-936195850a5d/download/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "ruta": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "estado": "descargado",
+      "bytes": 10625,
+      "tamano_coincide_ficha": true,
+      "sha256": "764975d09e060e5902ea451f121c69b57ff426e027598eb83122bd20e77e25b9",
+      "md5": "592f44d2b9288d6653a653ebe3307ad5",
+      "fecha_recepcion_utc": "2026-11-19T00:27:27.273603+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400060008000000"
+    },
+    {
+      "clave": "C4-032",
+      "fila_excel": 100,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "Ubicación de rutas y paradas de la Red de Transporte de Pasajeros",
+      "id_conjunto": "e5e67126-8964-4457-a88b-ed0194bb5eb5",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/rutas-de-rtp",
+      "id_recurso": "391b1ea2-d5e6-4a60-a1fe-114ccb99ee82",
+      "nombre_recurso": "Rutas y paradas de la RTP",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 880910,
+      "url": "https://datos.cdmx.gob.mx/dataset/e5e67126-8964-4457-a88b-ed0194bb5eb5/resource/391b1ea2-d5e6-4a60-a1fe-114ccb99ee82/download/391b1ea2-d5e6-4a60-a1fe-114ccb99ee82.zip",
+      "ruta": "entradas/C4-032/391b1ea2-d5e6-4a60-a1fe-114ccb99ee82.zip",
+      "estado": "descargado",
+      "bytes": 880910,
+      "tamano_coincide_ficha": true,
+      "sha256": "69d55e0c23b9f965bd2cbd468c049e055db5e61749d104170919bdc3ab977e72",
+      "md5": "1b783065d24b45e387efa16dee85d6d2",
+      "fecha_recepcion_utc": "2026-11-19T00:27:27.275378+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000002586"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "NOMBRE": "nombre",
+    "SISTEMA": "sistema",
+    "RUTA": "ruta",
+    "MODULO": "modulo",
+    "ORIGEN": "origen",
+    "DESTINO": "destino",
+    "ORDINARIO": "ordinario",
+    "ATENEA": "atenea",
+    "EXPRESO": "expreso",
+    "ECOBUS": "ecobus",
+    "EXPRESO_DI": "expreso_di",
+    "NOCHEBUS": "nochebus",
+    "ESTATUS": "estatus"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Hay geometrías no simples. Los recorridos pueden cruzarse a sí mismos; no se enderezaron.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

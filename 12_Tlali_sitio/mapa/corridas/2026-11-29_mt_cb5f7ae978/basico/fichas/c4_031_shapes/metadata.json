@@ -1,0 +1,92 @@
+{
+  "id": "c4_031_shapes",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c4_031_shapes",
+  "version": "1.0.0",
+  "clave_inventario": "C4-031",
+  "fila_excel": 99,
+  "titulo_inventario": "GTFS estático (General Transit Feed Specification) de la Ciudad de México",
+  "titulo_portal": "GTFS estático (General Transit Feed Specification) de la Ciudad de México",
+  "tema": "4. Movilidad",
+  "subtema": "Transporte público (GTFS)",
+  "descripcion_oficial": "El GTFS estático es un estándar para dar a conocer la operación del transporte público y la información geográfica asociada. Se usa generalmente para suministrar datos que son utilizados por aplicaciones de navegación y planificación de viajes multimodales.\r\nSe compone de archivos de texto relacionados entre sí que modelan cada aspecto de los servicios de transporte público: agencias, rutas, viajes, frecuencias, horarios, entre otros. Los archivos que se publican comprenden información de Corredores Concesionados, Metro, Metrobús, Trolebús, RTP, Tren Ligero, Ferrocarril Suburbano, Cablebús y Pumabús.\r\n\r\nAquí se publica la última versión del GTFS estático de la Ciudad de México (31 de octubre de 2022), el cual se mantiene en continua mejora y expansión a otros modos de transporte público. Entre las actualizaciones realizadas se tiene el cambio de los identificadores únicos de cada archivo. Los [nuevos identificadores](https://docs.google.com/document/d/1mVOvV9Yg6U-lj7kBT2a88999OQtAUgTUThc5VzI8SA0/edit?usp=sharing) codifican la información de manera más concisa y permiten identificar fácilmente la información a la que hacen referencia. Además se incorporó la nueva [nomenclatura](https://www.ort.cdmx.gob.mx/storage/app/media/nomenclatura.pdf) utilizada en Corredores Concesionados y se agregó la información relativa al servicio de PUMABUS (transporte gratuito dentro de CU).\r\n\r\nNOTA: los corredores TRIOXA, CONGESA y COREVSA tienen una nomenclatura provisional.\r\n\r\nEl GTFS actual comprende ocho archivos en formato texto con sintaxis tipo csv (comma-separated values). Cada archivo contiene al menos un identificador, el cual permite relacionar la información entre los diferentes archivos. La información que describe cada uno de los archivos se encuentra a continuación.\r\n\r\n  * agency.txt: contiene el nombre de cada una de las agencias, así como páginas de internet donde se puede consultar más información sobre estas.\r\n\r\n\r\n  * routes.txt: incluye el origen y destino de cada una de las líneas, corredores o rutas  que integran el Sistema, así como la agencia a la cual pertenecen  y el nombre corto de la ruta correspondiente.\r\n\r\n\r\n  * trips.txt:  contiene las distintas ramificaciones o variaciones que puede tener una ruta, se indica el sentido de la ruta de transporte y los días de servicio.\r\n\r\n\r\n  * calendar.txt: especifica los días de la semana en que operan los distintos servicios de transporte.\r\n\r\n\r\n  * frequencies.txt: contiene las frecuencias promedio de arribo entre las estaciones de cada viaje que se indican en el archivo trips.txt, así como los horarios de operación.\r\n\r\n\r\n  * shapes.txt: incluye los puntos que conforman el trazado de las rutas de transporte.\r\n\r\n\r\n  * stops.txt: indica la ubicación geográfica de las estaciones, así como el nombre con el que son comúnmente conocidas.\r\n\r\n\r\n  * stop_times.txt: cuenta con la información del tiempo estimado de arribo entre las estaciones o paradas que conforman cada viaje.\r\n",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/gtfs",
+  "productor": "Secretaría de Movilidad",
+  "organizacion": "Secretaría de Movilidad (SEMOVI)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:27.225183+00:00"
+    ],
+    "metadata_created": "2026-08-27T21:05:16.104433",
+    "metadata_modified": "2026-09-01T23:10:41.142302",
+    "version_declarada": "",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [
+      "2022"
+    ],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C4-031",
+    "modo": "gtfs_shapes",
+    "ruta": "extraidos/C4-031/32ed1b6b-41cd-49b3-b7f0-b57acb0eb819/shapes.txt",
+    "recurso": "32ed1b6b-41cd-49b3-b7f0-b57acb0eb819",
+    "separador": ",",
+    "encoding": "utf-8-sig",
+    "id": "c4_031_shapes"
+  },
+  "entrada_sha256": "a315b8e4adc737ed1a29c36fd500704fae882184329f31d3fa1cd31c9545860a",
+  "recursos_originales": [
+    {
+      "clave": "C4-031",
+      "fila_excel": 99,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "GTFS estático (General Transit Feed Specification) de la Ciudad de México",
+      "id_conjunto": "75538d96-3ade-4bc5-ae7d-d85595e4522d",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/gtfs",
+      "id_recurso": "32ed1b6b-41cd-49b3-b7f0-b57acb0eb819",
+      "nombre_recurso": "GTFS",
+      "formato_declarado": "ZIP",
+      "bytes_declarados": 2397374,
+      "url": "https://datos.cdmx.gob.mx/dataset/75538d96-3ade-4bc5-ae7d-d85595e4522d/resource/32ed1b6b-41cd-49b3-b7f0-b57acb0eb819/download/32ed1b6b-41cd-49b3-b7f0-b57acb0eb819.zip",
+      "ruta": "entradas/C4-031/32ed1b6b-41cd-49b3-b7f0-b57acb0eb819.zip",
+      "estado": "descargado",
+      "bytes": 2397374,
+      "tamano_coincide_ficha": true,
+      "sha256": "a2ecd0fbdf56e787b8eee3a6a3719043667b022a849f7f510812054677225384",
+      "md5": "aa026f5483cf508ee24ceca0e0a72652",
+      "fecha_recepcion_utc": "2026-11-19T00:27:27.225183+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b030414000000080031b3"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "shape_id": "shape_id",
+    "puntos_origen": "puntos_origen",
+    "secuencia_min": "secuencia_min",
+    "secuencia_max": "secuencia_max",
+    "secuencias_repetidas": "secuencias_repetidas"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición.",
+    "Hay geometrías no simples. Los recorridos pueden cruzarse a sí mismos; no se enderezaron.",
+    "GTFS: paradas y trazos derivados. Calendarios mezclan vigencias; no se afirma que todas las rutas estén activas hoy. Se conservan tablas GTFS para auditoría.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

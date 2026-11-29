@@ -1,0 +1,448 @@
+{
+  "campos": [
+    {
+      "campo_origen": "N°",
+      "campo_entrega": "n",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "DELEGACION",
+      "campo_entrega": "delegacion",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "MERCADO",
+      "campo_entrega": "mercado",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "NUM_OFIC",
+      "campo_entrega": "num_ofic",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "NUM_LOCALE",
+      "campo_entrega": "num_locale",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "Coord_Y",
+      "campo_entrega": "coord_y",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "Coord_Y",
+          "definicion": "Longitud sobre la que opera el mercado sobre ruedas",
+          "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "7",
+            "nombre_de_variable": "Longitud",
+            "variable": "Coord_Y",
+            "descripción_de_variable": "Longitud sobre la que opera el mercado sobre ruedas",
+            "clasificación_variable": "Coordenada",
+            "tipo_variable": "Continua"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "Coord_X",
+      "campo_entrega": "coord_x",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "Coord_X",
+          "definicion": "Latitud sobre la que opera el mercado sobre ruedas",
+          "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "6",
+            "nombre_de_variable": "Latitud",
+            "variable": "Coord_X",
+            "descripción_de_variable": "Latitud sobre la que opera el mercado sobre ruedas",
+            "clasificación_variable": "Coordenada",
+            "tipo_variable": "Continua"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "DIRECCION",
+      "campo_entrega": "direccion",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "Dirección",
+          "definicion": "Calle exacta en la que opera el mercado sobre ruedas",
+          "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "4",
+            "nombre_de_variable": "Dirección",
+            "variable": "Dirección",
+            "descripción_de_variable": "Calle exacta en la que opera el mercado sobre ruedas",
+            "clasificación_variable": "Texto",
+            "tipo_variable": "Policotómicas"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "COLONIA",
+      "campo_entrega": "colonia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "Colonia",
+          "definicion": "Colonia en donde opera el mercado sobre ruedas",
+          "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "11",
+            "nombre_de_variable": "Colonia",
+            "variable": "Colonia",
+            "descripción_de_variable": "Colonia en donde opera el mercado sobre ruedas",
+            "clasificación_variable": "Texto",
+            "tipo_variable": "Categorica"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "TIPO",
+      "campo_entrega": "tipo",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "SUPERF_M2",
+      "campo_entrega": "superf_m2",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "INAUGURACI",
+      "campo_entrega": "inauguraci",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "ANTIGÜEDA",
+      "campo_entrega": "antigueda",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "VOCACIÓN",
+      "campo_entrega": "vocacion",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "DETALLE",
+      "campo_entrega": "detalle",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "FORMA",
+      "campo_entrega": "forma",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "NIVELES",
+      "campo_entrega": "niveles",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "TAMAÑO1",
+      "campo_entrega": "tamano1",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "PROTEGIDO",
+      "campo_entrega": "protegido",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "COORGEOG_X",
+      "campo_entrega": "coorgeog_x",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "COORGEOG_Y",
+      "campo_entrega": "coorgeog_y",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "Ruta",
+      "definicion": "Ruta sobre la que opera el mercado sobre ruedas",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "1",
+        "nombre_de_variable": "Ruta de operación",
+        "variable": "Ruta",
+        "descripción_de_variable": "Ruta sobre la que opera el mercado sobre ruedas",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Policotómicas"
+      }
+    },
+    {
+      "campo": "Día_Oper",
+      "definicion": "Días en los que opera el mercado sobre ruedas",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "2",
+        "nombre_de_variable": "Días de operación",
+        "variable": "Día_Oper",
+        "descripción_de_variable": "Días en los que opera el mercado sobre ruedas",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Categorica"
+      }
+    },
+    {
+      "campo": "Num_Oferen",
+      "definicion": "Número",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "3",
+        "nombre_de_variable": "",
+        "variable": "Num_Oferen",
+        "descripción_de_variable": "Número",
+        "clasificación_variable": "Número",
+        "tipo_variable": "Continua"
+      }
+    },
+    {
+      "campo": "Dirección",
+      "definicion": "Calle exacta en la que opera el mercado sobre ruedas",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "4",
+        "nombre_de_variable": "Dirección",
+        "variable": "Dirección",
+        "descripción_de_variable": "Calle exacta en la que opera el mercado sobre ruedas",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Policotómicas"
+      }
+    },
+    {
+      "campo": "Alcaldía",
+      "definicion": "Alcaldía en donde opera el mercado sobre ruedas",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "5",
+        "nombre_de_variable": "Alcaldía",
+        "variable": "Alcaldía",
+        "descripción_de_variable": "Alcaldía en donde opera el mercado sobre ruedas",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Categorica"
+      }
+    },
+    {
+      "campo": "Coord_X",
+      "definicion": "Latitud sobre la que opera el mercado sobre ruedas",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "6",
+        "nombre_de_variable": "Latitud",
+        "variable": "Coord_X",
+        "descripción_de_variable": "Latitud sobre la que opera el mercado sobre ruedas",
+        "clasificación_variable": "Coordenada",
+        "tipo_variable": "Continua"
+      }
+    },
+    {
+      "campo": "Coord_Y",
+      "definicion": "Longitud sobre la que opera el mercado sobre ruedas",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "7",
+        "nombre_de_variable": "Longitud",
+        "variable": "Coord_Y",
+        "descripción_de_variable": "Longitud sobre la que opera el mercado sobre ruedas",
+        "clasificación_variable": "Coordenada",
+        "tipo_variable": "Continua"
+      }
+    },
+    {
+      "campo": "PUNTO",
+      "definicion": "Número de mercado sobre ruedas registrado",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "8",
+        "nombre_de_variable": "ID",
+        "variable": "PUNTO",
+        "descripción_de_variable": "Número de mercado sobre ruedas registrado",
+        "clasificación_variable": "Número",
+        "tipo_variable": "Discreta"
+      }
+    },
+    {
+      "campo": "Coor_GeogX",
+      "definicion": "Coordenada UTM sobre eje X",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "9",
+        "nombre_de_variable": "Coordenada X UTM",
+        "variable": "Coor_GeogX",
+        "descripción_de_variable": "Coordenada UTM sobre eje X",
+        "clasificación_variable": "Coordenada",
+        "tipo_variable": "Continua"
+      }
+    },
+    {
+      "campo": "Coor_GeogY",
+      "definicion": "Coordenada UTM sobre eje Y",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "10",
+        "nombre_de_variable": "Coordenada Y UTM",
+        "variable": "Coor_GeogY",
+        "descripción_de_variable": "Coordenada UTM sobre eje Y",
+        "clasificación_variable": "Coordenada",
+        "tipo_variable": "Continua"
+      }
+    },
+    {
+      "campo": "Colonia",
+      "definicion": "Colonia en donde opera el mercado sobre ruedas",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "11",
+        "nombre_de_variable": "Colonia",
+        "variable": "Colonia",
+        "descripción_de_variable": "Colonia en donde opera el mercado sobre ruedas",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Categorica"
+      }
+    },
+    {
+      "campo": "ESTADO",
+      "definicion": "Estado en donde opera el mercado sobre ruedas",
+      "documento": "entradas/C6-019/e41ba5fd-faa6-4f32-8354-90d8a709cb24.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "12",
+        "nombre_de_variable": "Estado",
+        "variable": "ESTADO",
+        "descripción_de_variable": "Estado en donde opera el mercado sobre ruedas",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Categorica"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "tipo": "documento_politica",
+  "nombre": "teoria_de_cambio",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "/home/claude/ps/salidas/2026-11-28_politica-s_885a99179b18/extraidos/politica/teoria_de_cambio.yaml",
+        "sha256": "a1efbfaa0ef82c0348c5d071a82ad79230cc1e784f994e13b9ccbe7557fff87c",
+        "bytes": 6246
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e01b_preregistro.py",
+      "sha256": "e05971a6b384eba27237e90992729db13e06fdc01de0f23809f2e33f7db88891"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-codigo-e01b-preregistro-py-8fab6067"
+    ]
+  },
+  "simple": "Teoría de cambio de «Corredores Seguros y Verdes»: Menos carpetas por robo a transeúnte en los corredores intervenidos, sin trasladar el problema a la vecindad.",
+  "experto": "Supuestos: Un entorno arbolado, iluminado y mantenido aumenta el uso peatonal y la vigilancia natural (ojos en la calle). | Más vigilancia natural reduce las oportunidades de robo en el corredor intervenido. | El arbolado y la iluminación tardan en madurar: el efecto crece durante unos 9 meses. | El efecto es mayor donde hay más gente caminando (cerca del Metro) que en calles de poco tránsito. | Ver la obra (luz, árboles, banquetas) y vivir menos robos hace que la gente se sienta más segura y deje de evitar la calle de noche; la percepción puede adelantarse o rezagarse respecto al delito (PS_r03). | Parte del delito puede desplazarse a calles vecinas (0-500 m); extender luz y mantenimiento a esas calles lo reduce. | Algunas obras pueden quedar mal ejecutadas; la inspección a los 6 meses permite detectarlas y repararlas.. Indicadores: G1 (gestion): Corredores en operación / meta (30); G2 (gestion): Kilómetros intervenidos; G3 (gestion): % de corredores en operación con implementación efectiva (monitoreo de obra); I1 (resultado_intermedio): Cambio % en el flujo peatonal de los corredores (aforos), con IC 90%; PE1 (resultado): Cambio en el % de personas que se sienten seguras caminando por el corredor (de día y de noche), encuesta, con IC 90% (PS_r03); R1 (resultado): Efecto promedio en los corredores tratados (ATT, %), con IC 90%; R2 (resultado): Robos evitados en los corredores (estimados, acumulados); D1 (impacto_neto): Cambio % en calles vecinas 0-500 m (desplazamiento), con IC 90%; N1 (impacto_neto): Robos evitados netos (descontando los desplazados); N2 (impacto_neto): WDQ (cociente ponderado de desplazamiento); PE2 (impacto_calidad_de_vida): Cambio en el % de personas que evitaron el corredor de noche en el último mes, encuesta, con IC 90% (PS_r03); E1 (eficiencia): Costo acumulado por robo evitado neto (MXN, costos supuestos); Q1 (equidad): ATT en colonias de alta marginación vs resto; H1 (aprendizaje): ATT en corredores a <=400 m del Metro vs resto; V1 (validez): Tendencias previas (efecto placebo de los 12 meses previos); V2 (validez): Calibración del método (sesgo y cobertura en 200 simulaciones)",
+  "indicador": null,
+  "implicacion": "Los resultados de la corrida dependen de este documento; si se edita después, su huella cambia y con ella la de todo lo que depende de él.",
+  "limites": "El pipeline revisa la estructura del documento, no su validez teórica. Programa ficticio con resultados simulados. Riesgos declarados: Desplazamiento del delito a calles vecinas. | Cambio en la propensión a denunciar (una caída de carpetas no siempre es una caída de robos). | Selección por necesidad: los corredores elegidos son distintos de los no elegidos (sesgo del estimador ingenuo y regresión a la media). | Efecto del paquete completo: no atribuible a un solo componente (árboles, luz, cruces). | Fallas de obra que reducen el efecto si no se detectan. | La percepción de seguridad puede no seguir al delito registrado (por noticias, rumores o por la sola presencia de obra). | Sin capa real de alumbrado: la iluminación de línea base no se observa.",
+  "padres": [
+    "fdo-codigo-e01b-preregistro-py-8fab6067"
+  ],
+  "padres_json": [
+    "fdo-codigo-e01b-preregistro-py-8fab6067.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "extraidos/politica/teoria_de_cambio.yaml",
+      "sha256": "a1efbfaa0ef82c0348c5d071a82ad79230cc1e784f994e13b9ccbe7557fff87c",
+      "bytes": 6246
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "CC-BY 4.0 (equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+  "id": "cartovisor:PS:r03:documento_politica:teoria-de-cambio",
+  "pid": "urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8",
+  "huella": "c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8"
+}

@@ -1,0 +1,197 @@
+{
+  "campos": [
+    {
+      "campo_origen": "nombre",
+      "campo_entrega": "nombre",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 6003,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "nombre",
+          "definicion": "NOMBRE",
+          "documento": "entradas/C5-052/9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Fauna y Flora",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "inventario_areas_verdes_1",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Inventario de áreas verdes de la CDMX",
+            "Descripción de capa": "Capa de información geoespacial del Inventario de Áreas Verdes para Ciudad de México, para la proyección y ejecución de acciones que permitan visualizar el manejo, distribución y creación de áreas verdes por categorías y subcategorías de gestión.",
+            "Etiqueta del campo o variable ": "nombre",
+            "Descripció de Campo": "NOMBRE",
+            "Tipo de dato\n": "Alfanumerico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Con datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "categoria_",
+      "campo_entrega": "categoria",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "categoria_",
+          "definicion": "CATEGORÍA",
+          "documento": "entradas/C5-052/9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Fauna y Flora",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "inventario_areas_verdes_1",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Inventario de áreas verdes de la CDMX",
+            "Descripción de capa": "Capa de información geoespacial del Inventario de Áreas Verdes para Ciudad de México, para la proyección y ejecución de acciones que permitan visualizar el manejo, distribución y creación de áreas verdes por categorías y subcategorías de gestión.",
+            "Etiqueta del campo o variable ": "categoria_",
+            "Descripció de Campo": "CATEGORÍA",
+            "Tipo de dato\n": "Alfanumerico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "subcat_sed",
+      "campo_entrega": "subcat_sed",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 47,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "subcat_sed",
+          "definicion": "SUBCATECORÍA",
+          "documento": "entradas/C5-052/9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Fauna y Flora",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "inventario_areas_verdes_1",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Inventario de áreas verdes de la CDMX",
+            "Descripción de capa": "Capa de información geoespacial del Inventario de Áreas Verdes para Ciudad de México, para la proyección y ejecución de acciones que permitan visualizar el manejo, distribución y creación de áreas verdes por categorías y subcategorías de gestión.",
+            "Etiqueta del campo o variable ": "subcat_sed",
+            "Descripció de Campo": "SUBCATECORÍA",
+            "Tipo de dato\n": "Alfanumerico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Con datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "ID",
+      "definicion": "IDENTIFICADOR ",
+      "documento": "entradas/C5-052/9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Fauna y Flora",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "inventario_areas_verdes_1",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Inventario de áreas verdes de la CDMX",
+        "Descripción de capa": "Capa de información geoespacial del Inventario de Áreas Verdes para Ciudad de México, para la proyección y ejecución de acciones que permitan visualizar el manejo, distribución y creación de áreas verdes por categorías y subcategorías de gestión.",
+        "Etiqueta del campo o variable ": "ID",
+        "Descripció de Campo": "IDENTIFICADOR ",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "nombre",
+      "definicion": "NOMBRE",
+      "documento": "entradas/C5-052/9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Fauna y Flora",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "inventario_areas_verdes_1",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Inventario de áreas verdes de la CDMX",
+        "Descripción de capa": "Capa de información geoespacial del Inventario de Áreas Verdes para Ciudad de México, para la proyección y ejecución de acciones que permitan visualizar el manejo, distribución y creación de áreas verdes por categorías y subcategorías de gestión.",
+        "Etiqueta del campo o variable ": "nombre",
+        "Descripció de Campo": "NOMBRE",
+        "Tipo de dato\n": "Alfanumerico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Con datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "categoria_",
+      "definicion": "CATEGORÍA",
+      "documento": "entradas/C5-052/9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Fauna y Flora",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "inventario_areas_verdes_1",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Inventario de áreas verdes de la CDMX",
+        "Descripción de capa": "Capa de información geoespacial del Inventario de Áreas Verdes para Ciudad de México, para la proyección y ejecución de acciones que permitan visualizar el manejo, distribución y creación de áreas verdes por categorías y subcategorías de gestión.",
+        "Etiqueta del campo o variable ": "categoria_",
+        "Descripció de Campo": "CATEGORÍA",
+        "Tipo de dato\n": "Alfanumerico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "subcat_sed",
+      "definicion": "SUBCATECORÍA",
+      "documento": "entradas/C5-052/9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Fauna y Flora",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "inventario_areas_verdes_1",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Inventario de áreas verdes de la CDMX",
+        "Descripción de capa": "Capa de información geoespacial del Inventario de Áreas Verdes para Ciudad de México, para la proyección y ejecución de acciones que permitan visualizar el manejo, distribución y creación de áreas verdes por categorías y subcategorías de gestión.",
+        "Etiqueta del campo o variable ": "subcat_sed",
+        "Descripció de Campo": "SUBCATECORÍA",
+        "Tipo de dato\n": "Alfanumerico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Con datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

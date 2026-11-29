@@ -1,0 +1,112 @@
+{
+  "id": "c6_002_factibilidad_hidrica",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c6_002_factibilidad_hidrica",
+  "version": "1.0.0",
+  "clave_inventario": "C6-002",
+  "fila_excel": 167,
+  "titulo_inventario": "Factibilidad hídrica",
+  "titulo_portal": "Factibilidad hídrica",
+  "tema": "6. Infraestructura, agua, equipamiento y obras",
+  "subtema": "Agua potable y drenaje",
+  "descripcion_oficial": "Contiene la distribución del grado de factibilidad hídrica que permite mitigar el riesgo de escasez de agua en la Ciudad de México",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/factibilidad-hidrica",
+  "productor": "SACMEX",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:29.274030+00:00",
+      "2026-11-19T00:27:29.719227+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:39:56.576063",
+    "metadata_modified": "2026-09-01T23:05:10.773209",
+    "version_declarada": "2016",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C6-002",
+    "modo": "archivo",
+    "ruta": "extraidos/C6-002/31baf803-bd60-4d89-92a5-6a9d8f84b127/factibilidad_hidrica/factibilidad_hidrica.shp",
+    "recurso": "31baf803-bd60-4d89-92a5-6a9d8f84b127",
+    "id": "c6_002_factibilidad_hidrica"
+  },
+  "entrada_sha256": "73b991ed733bce850826ef4e5bc0229528c1f42fb87c9d76cbd0ab8c325c258f",
+  "recursos_originales": [
+    {
+      "clave": "C6-002",
+      "fila_excel": 167,
+      "tema": "6. Infraestructura, agua, equipamiento y obras",
+      "titulo_conjunto": "Factibilidad hídrica",
+      "id_conjunto": "6f6d6748-013f-4f93-936a-7bb5ee93dc4a",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/factibilidad-hidrica",
+      "id_recurso": "553d404e-c3f7-4b29-a033-fbc3299fd546",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 2648,
+      "url": "https://datos.cdmx.gob.mx/dataset/6f6d6748-013f-4f93-936a-7bb5ee93dc4a/resource/553d404e-c3f7-4b29-a033-fbc3299fd546/download/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+      "ruta": "entradas/C6-002/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+      "estado": "descargado",
+      "bytes": 2648,
+      "tamano_coincide_ficha": true,
+      "sha256": "fe03f747278dfde90b6c5a8ba3f9aa19f71aaf617be88ef3cd0a6dc7920b4c61",
+      "md5": "17645222e2c02fc0c992724312d222c3",
+      "fecha_recepcion_utc": "2026-11-19T00:27:29.274030+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "436c61766520537562736973"
+    },
+    {
+      "clave": "C6-002",
+      "fila_excel": 167,
+      "tema": "6. Infraestructura, agua, equipamiento y obras",
+      "titulo_conjunto": "Factibilidad hídrica",
+      "id_conjunto": "6f6d6748-013f-4f93-936a-7bb5ee93dc4a",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/factibilidad-hidrica",
+      "id_recurso": "31baf803-bd60-4d89-92a5-6a9d8f84b127",
+      "nombre_recurso": "Factibilidad Hídrica",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1475327,
+      "url": "https://datos.cdmx.gob.mx/dataset/6f6d6748-013f-4f93-936a-7bb5ee93dc4a/resource/31baf803-bd60-4d89-92a5-6a9d8f84b127/download/31baf803-bd60-4d89-92a5-6a9d8f84b127.zip",
+      "ruta": "entradas/C6-002/31baf803-bd60-4d89-92a5-6a9d8f84b127.zip",
+      "estado": "descargado",
+      "bytes": 1475327,
+      "tamano_coincide_ficha": true,
+      "sha256": "a1e811e702ce8d642346adfa212fb8d6633791504f764a1c030876c12541c012",
+      "md5": "5cc5815313b9f2eb4500d7c02e134f71",
+      "fecha_recepcion_utc": "2026-11-19T00:27:29.719227+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000008003756"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "ID": "id",
+    "ENTIDAD": "entidad",
+    "MUNICIP": "municip",
+    "NOMBRE": "nombre",
+    "DELEGAC": "delegac",
+    "fct_hdr": "fct_hdr",
+    "cv_fctb": "cv_fctb"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "1 registros conservados en revision, fuera de la capa dibujable. No se inventó ubicación.",
+    "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

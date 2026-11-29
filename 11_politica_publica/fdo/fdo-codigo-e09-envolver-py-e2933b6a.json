@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "e09_envolver.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/e09_envolver.py»: e09_envolver.py · califica las pruebas falsables, publica nanopublicaciones y verifica la cadena de FDO.",
+  "experto": "292 líneas; SHA-256 593f73e6852f352ce0ff4254692002c922f19d92a8e151d50aa1ab84721a5c13; copia en codigo_usado/codigo/pipeline/e09_envolver.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/e09_envolver.py",
+      "sha256": "593f73e6852f352ce0ff4254692002c922f19d92a8e151d50aa1ab84721a5c13",
+      "bytes": 30930
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/e09_envolver.py",
+    "lineas": 292
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-e09-envolver-py-e2933b6a",
+  "id": "cartovisor:PS:r03:codigo:e09-envolver-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d",
+  "huella": "e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d"
+}

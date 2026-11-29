@@ -1,0 +1,63 @@
+{
+  "campos": [
+    {
+      "campo_origen": "Id",
+      "campo_entrega": "id",
+      "tipo_origen": "int32",
+      "tipo_entrega": "int32",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "Id",
+          "definicion": "Identificador",
+          "documento": "entradas/C3-012/94f330c7-333a-4233-8048-f8123e965bdc.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "espacio_publico_cdmx",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Espacios públicos de la Ciudad de México",
+            "Descripción de capa": "Localización de los espacios públicos en CDMX como áreas verdes, camellones, instalaciones deportivas o recreativas,  plazas y parques nacionales, estatales o urbanos a través de la compilación de información de las siguientes fuentes: Centro Geo (2020), cartas topográficas de escala 1:20,000, de la Ciudad de México provenientes del INEGI (2008), Marco Geoestadístico (INEGI, 2019), Censo de Población y Vivienda (INEGI, 2010)yComisión Nacional de Áreas Naturales Protegidas (CONANP)",
+            "Etiqueta del campo o variable (atributo)": "Id",
+            "Descripción de Campo": "Identificador",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "Id",
+      "definicion": "Identificador",
+      "documento": "entradas/C3-012/94f330c7-333a-4233-8048-f8123e965bdc.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "espacio_publico_cdmx",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Espacios públicos de la Ciudad de México",
+        "Descripción de capa": "Localización de los espacios públicos en CDMX como áreas verdes, camellones, instalaciones deportivas o recreativas,  plazas y parques nacionales, estatales o urbanos a través de la compilación de información de las siguientes fuentes: Centro Geo (2020), cartas topográficas de escala 1:20,000, de la Ciudad de México provenientes del INEGI (2008), Marco Geoestadístico (INEGI, 2019), Censo de Población y Vivienda (INEGI, 2010)yComisión Nacional de Áreas Naturales Protegidas (CONANP)",
+        "Etiqueta del campo o variable (atributo)": "Id",
+        "Descripción de Campo": "Identificador",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

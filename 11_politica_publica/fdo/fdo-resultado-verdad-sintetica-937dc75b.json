@@ -1,0 +1,67 @@
+{
+  "tipo": "resultado",
+  "nombre": "verdad_sintetica",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e06_simular.py",
+      "sha256": "2ae187b70d48c724085da2f724a32a2bbf3016540b42b2d0579555cbe5db2461"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-generador-sintetico-52757b5f",
+      "fdo-codigo-e06-simular-py-31d5e50e",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Verdad de la simulación (robos y aforo sin programa, efecto por corredor y desplazados). Sólo la usa la validación del método en el anexo técnico.",
+  "experto": "Fallas de obra (necesidad): ['COR0014', 'COR0078', 'COR0098', 'COR0148', 'COR0181', 'COR0242']; permanentes: ['COR0014', 'COR0181']; decisión RD2 (principal): {'activada': True, 'inicio_mes': 27, 'revisiones': [{'corte_mes': 24, 'activada': True, 'd1_pct': 4.865161106991282, 'd1_ic90': [-4.891851567218536, 14.6221737812011]}], 'condicion': 'D1 (efecto estimado en calles vecinas 0-500 m) >= +3% o el límite inferior de su IC 90% > 0'}",
+  "indicador": null,
+  "implicacion": "Permite medir sesgo y cobertura de cada estimador.",
+  "limites": "SIMULADO. Carpeta verdad/ excluida de los estimadores y de las publicaciones (Tlali, fichas, paquete del visor).",
+  "padres": [
+    "fdo-metodo-generador-sintetico-52757b5f",
+    "fdo-codigo-e06-simular-py-31d5e50e",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-metodo-generador-sintetico-52757b5f.json",
+    "fdo-codigo-e06-simular-py-31d5e50e.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "verdad/Y0.npz",
+      "sha256": "4fc23d15895975b53c9854123d06e7a0a0c75f9fc25e8f4b0c964bf18ec81389",
+      "bytes": 2393470
+    },
+    {
+      "ruta": "verdad/aforo_sin_programa.npz",
+      "sha256": "a9fd50c73741c97ac86354974846676b31d73fc25f68c1839e01b1bc7de9e574",
+      "bytes": 64338
+    },
+    {
+      "ruta": "verdad/verdad_corredores.json",
+      "sha256": "0f80afcea224a553a03e2ea7689b500ced708cc4336fb56b8e86b3b943af26be",
+      "bytes": 524316
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:27-06:00",
+  "fdo_id": "fdo-resultado-verdad-sintetica-937dc75b",
+  "id": "cartovisor:PS:r03:resultado:verdad-sintetica",
+  "pid": "urn:x-cartovisor:fdo:sha256:937dc75b8ed66b178d11be8c9c5203cdfb3b1d67d9d183cd26aa666c8a55fb84",
+  "huella": "937dc75b8ed66b178d11be8c9c5203cdfb3b1d67d9d183cd26aa666c8a55fb84"
+}

@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "e06_simular.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/e06_simular.py»: e06_simular.py · GENERADOR SINTÉTICO de la política (verdad conocida) · PS_r02.",
+  "experto": "267 líneas; SHA-256 2ae187b70d48c724085da2f724a32a2bbf3016540b42b2d0579555cbe5db2461; copia en codigo_usado/codigo/pipeline/e06_simular.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/e06_simular.py",
+      "sha256": "2ae187b70d48c724085da2f724a32a2bbf3016540b42b2d0579555cbe5db2461",
+      "bytes": 17876
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/e06_simular.py",
+    "lineas": 267
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-e06-simular-py-31d5e50e",
+  "id": "cartovisor:PS:r03:codigo:e06-simular-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42",
+  "huella": "31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42"
+}

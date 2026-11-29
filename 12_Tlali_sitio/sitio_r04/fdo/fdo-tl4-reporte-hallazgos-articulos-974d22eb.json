@@ -1,0 +1,50 @@
+{
+ "tipo": "reporte",
+ "nombre": "hallazgos_articulos",
+ "release": "Tlali_r04",
+ "version_esquema": "TL-1.1",
+ "data_kind": "real",
+ "simple": "6 hallazgos redactados como artículos, con respuesta corta y detallada para ciudadanía y para técnicos.",
+ "experto": "Cifras tomadas de data_hallazgos.js (con archivo, selector y huella de cada una); textos generados por plantillas sin cifras escritas a mano; enlaces al mapa resueltos contra el contrato vigente.",
+ "implicacion": "Lectura descriptiva de los análisis del equipo; ninguno prueba causalidad.",
+ "limites": "Textos para ciudadanía pendientes de revisión por el autor de los análisis.",
+ "padres": [
+  "fdo-tl-reporte-hallazgos-3ba25929"
+ ],
+ "fuente_traza": {
+  "insumos": [
+   {
+    "ruta": "12_Tlali_sitio/datos/data_hallazgos.js",
+    "sha256": "0dd68655709aab69768260c8b0f54b54062e5b82e9b436a0bb40e7779f77d57b"
+   },
+   {
+    "ruta": "12_Tlali_sitio/mapa/corridas/2026-11-29_mt_cb5f7ae978/contrato_mapa.js",
+    "sha256": "a4439a71d56e65cd82e3864ceb862e8836d62162d8d2d0693c8f789e526a715d"
+   }
+  ],
+  "script": {
+   "ruta": "12_Tlali_sitio/generadores/exportar_hallazgos_r04.py",
+   "sha256": "2f898237357d00daab67c04eea6fa962b81835a6899ac5988ede9482cd9b20aa"
+  }
+ },
+ "salidas": [
+  {
+   "ruta": "12_Tlali_sitio/datos_r04/data_hallazgos_r04.js",
+   "sha256": "3d4115544f687eb9bb8b5b12be29956d16c89231757137732abd8cfa24a06e5b"
+  },
+  {
+   "ruta": "12_Tlali_sitio/mapa/hallazgos_geo.json",
+   "sha256": "0314cb9b851d52c55f125f27a34f7d32f7c4e56ac10516e0d74bb70c59617242"
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "fdo_id": "fdo-tl4-reporte-hallazgos-articulos-974d22eb",
+ "pid": "urn:x-cartovisor:fdo:sha256:974d22eb21949869d0a4a7308cbd18b2d141f21a38ef226ba64e9b080a580e81",
+ "huella": "974d22eb21949869d0a4a7308cbd18b2d141f21a38ef226ba64e9b080a580e81",
+ "creado": "2026-11-29T05:21:20-06:00"
+}

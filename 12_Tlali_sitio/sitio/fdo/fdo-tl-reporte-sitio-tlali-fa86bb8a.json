@@ -1,0 +1,129 @@
+{
+ "tipo": "reporte",
+ "nombre": "sitio_tlali",
+ "release": "Tlali_r03",
+ "version_esquema": "TL-1.0 (JANUS 6 campos + huellas SHA-256; compatible con PS-1.1)",
+ "data_kind": "mixed",
+ "fuente_traza": {
+  "insumos": [
+   {
+    "clave": "ps_datos",
+    "ruta": "11_politica_publica/tlali/data_politica_s.js",
+    "sha256": "2bf54f35de49de5962c441798ada73ee81e7a387c15b70c013e421efe1d851ef",
+    "bytes": 1330809,
+    "autoria": "equipo de Hector (Política S)",
+    "release": "PS_r03"
+   },
+   {
+    "clave": "participa",
+    "ruta": "12_Tlali_sitio/fuente/ejemplos_ciudad_en_claro/data_misc.js",
+    "sha256": "46955d7e035dcbfbc772a72e6208156e776cee06715eab94337fedc55e38dc48",
+    "bytes": 10242,
+    "autoria": "Ciudad en Claro (trámites, contacto y asistente)",
+    "release": "Ciudad en Claro"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente/estilo_base.css",
+    "sha256": "1db53b69698b6d7edae91cba3191fe88c559d35b1206bd81e07f44b2a12423ca"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente/estilo_resultados.css",
+    "sha256": "6980b11fd82591a38044c89031be52e83bc2d1feb79211f81ae6996f44efcbf3"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente/estilo_tlali.css",
+    "sha256": "403e297f2ca01023060984dc1034be482d92b5809e4b8d85964e3825d9c96f41"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente/tlali.js",
+    "sha256": "6dacbabe4ed99c1331e9ade5426717d6820433425f16511dd8ec7df28e52f4b2"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente/resultados.js",
+    "sha256": "a3dbe8ee98dd37e1289dba235f0b586f2b18cb202ff15a1d7d6d241ff6e58bcf"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente/body.html",
+    "sha256": "696df4847ecf70621d5b45c98098e69eb73387ffe7a985f082c98126b1b08a4a"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos/data_capas.js",
+    "sha256": "ad5f7caec878998e3bdb764e3ac629649509a7248e78b547264d034b2b7ec29b"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos/data_vistas.js",
+    "sha256": "9060ca499d0c157fc2abbbee0d8ebe19c7bd3376ce0cf933966d463ebb9845d5"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos/data_hallazgos.js",
+    "sha256": "0dd68655709aab69768260c8b0f54b54062e5b82e9b436a0bb40e7779f77d57b"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos/data_ejemplos.js",
+    "sha256": "815cf62c9b3214a09c73ab021ef2210006e0d4cfd28bad7f5ef86c3816a1274b"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos/data_medios.js",
+    "sha256": "7550295d1a6587fa872bb04a1b1e622b40ac18bdbbe6edab32706a2f233165cb"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos/data_politica_s.js",
+    "sha256": "2bf54f35de49de5962c441798ada73ee81e7a387c15b70c013e421efe1d851ef"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos/data_fdo_tlali.js",
+    "sha256": "22484baa2cfa31bc04e54a637866e51d6b6c744400801049300827586bd6f930"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos/data_contactos.js",
+    "sha256": "61a1cb0ba6210a58e126682cc63e7e71ef7adba0e45058ca9974e01c0029d67e"
+   }
+  ],
+  "script": {
+   "ruta": "12_Tlali_sitio/generadores/../build.py",
+   "sha256": "da1fe95e17048e6c3ad594f7edeaa3063381effd6d792dba0c83d2ca114331b5"
+  }
+ },
+ "simple": "Sitio Tlali_r03: recorrido del pipeline en cuatro pasos (capas, mapa, hallazgos, resultados) más portada y Participa, con dos perfiles de lectura y visor de FDO incrustado.",
+ "experto": "index.html autocontenido (1,655,840 caracteres); vistas del mapa en sitio/vistas, reportes de Ricardo en sitio/ricardo, FDO en sitio/fdo, Leaflet local en sitio/lib.",
+ "indicador": null,
+ "implicacion": "Edición que se presenta; cada dato visible proviene de un archivo con huella.",
+ "limites": "ui_verified=false: requiere revisión humana en navegador y móvil. Uso académico interno; la Política S usa datos simulados.",
+ "padres": [
+  "fdo-tl-reporte-hallazgos-3ba25929",
+  "fdo-tl-reporte-inventario-de-capas-5e273cd0",
+  "fdo-tl-reporte-vista-aire-pm25-568349bb",
+  "fdo-tl-reporte-vista-altura-dsm-25cd5a0e",
+  "fdo-tl-reporte-vista-arboles-dw-4f0e538a",
+  "fdo-tl-reporte-vista-calor-superficie-bb8343dc",
+  "fdo-tl-reporte-vista-encharcamientos-ageb-4dc302ad",
+  "fdo-tl-reporte-vista-lluvia-chirps-7de64c43",
+  "fdo-tl-reporte-vista-ndvi-sentinel-f73c5d96",
+  "fdo-tl-reporte-vista-paradas-sector-a6291c86",
+  "fdo-tl-reporte-vista-pendiente-3d5dc641",
+  "fdo-tl-reporte-vista-robos-ageb-bcd78873",
+  "fdo-tl-reporte-vista-scall-sector-ba7bda1b",
+  "fdo-tl-reporte-vista-sismo-mmi-8946c2dc",
+  "fdo-tl-reporte-vistas-del-mapa-beda7084"
+ ],
+ "salidas": [
+  {
+   "ruta": "12_Tlali_sitio/sitio/index.html",
+   "sha256": "4ad935006fcb97f376610ad4bf48c644bb77d581861501fc396066855c697acc",
+   "bytes": 1661331
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "ver insumos (uso académico interno)",
+ "acceso": "restringido",
+ "creado": "2026-11-28T18:36:21-06:00",
+ "fdo_id": "fdo-tl-reporte-sitio-tlali-fa86bb8a",
+ "id": "tlali:r03:reporte:sitio-tlali",
+ "pid": "urn:x-cartovisor:fdo:sha256:fa86bb8afc02d7f317c078cd2786f10f8f60b2fb0648049b65852d9e9eb0c5e0",
+ "huella": "fa86bb8afc02d7f317c078cd2786f10f8f60b2fb0648049b65852d9e9eb0c5e0"
+}

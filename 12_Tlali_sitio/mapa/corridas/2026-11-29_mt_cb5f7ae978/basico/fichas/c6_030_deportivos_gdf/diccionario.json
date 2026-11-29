@@ -1,0 +1,222 @@
+{
+  "campos": [
+    {
+      "campo_origen": "no",
+      "campo_entrega": "no",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "no",
+          "definicion": "Identificador asignado de forma aleatoria ",
+          "documento": "entradas/C6-030/89aa3526-53e1-4f0d-8fb4-d39b350df560.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+            "Nombre de la base y/o conjunto de datos": "deportivos_gdf",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Instalaciones deportivas",
+            "Descripción de capa": "Contiene 32 deportivos de las Alcaldías de Azcapotzalco, Álvaro Obregón, Coyoacán, Gustavo A. Madero, Iztacalco, Iztapalapa, Tlalpan y Xochimilco de la Ciudad de México, con nombre y domicilio",
+            "Etiqueta del campo o variable": "no",
+            "Descripció de Campo": "Identificador asignado de forma aleatoria ",
+            "Tipo de dato\n": "Número entero",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ALCALDIA",
+      "campo_entrega": "alcaldia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ALCALDIA",
+          "definicion": "Alcaldía",
+          "documento": "entradas/C6-030/89aa3526-53e1-4f0d-8fb4-d39b350df560.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+            "Nombre de la base y/o conjunto de datos": "deportivos_gdf",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Instalaciones deportivas",
+            "Descripción de capa": "Contiene 32 deportivos de las Alcaldías de Azcapotzalco, Álvaro Obregón, Coyoacán, Gustavo A. Madero, Iztacalco, Iztapalapa, Tlalpan y Xochimilco de la Ciudad de México, con nombre y domicilio",
+            "Etiqueta del campo o variable": "ALCALDIA",
+            "Descripció de Campo": "Alcaldía",
+            "Tipo de dato\n": "Alfanumérico",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo ENTIDAD, de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "NOM_INSTA",
+      "campo_entrega": "nom_insta",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NOM_INSTA",
+          "definicion": "Nombre de las instalaciones",
+          "documento": "entradas/C6-030/89aa3526-53e1-4f0d-8fb4-d39b350df560.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+            "Nombre de la base y/o conjunto de datos": "deportivos_gdf",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Instalaciones deportivas",
+            "Descripción de capa": "Contiene 32 deportivos de las Alcaldías de Azcapotzalco, Álvaro Obregón, Coyoacán, Gustavo A. Madero, Iztacalco, Iztapalapa, Tlalpan y Xochimilco de la Ciudad de México, con nombre y domicilio",
+            "Etiqueta del campo o variable": "NOM_INSTA",
+            "Descripció de Campo": "Nombre de las instalaciones",
+            "Tipo de dato\n": "Alfanumérico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "DIRECCION",
+      "campo_entrega": "direccion",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "DIRECCION",
+          "definicion": "Dirección",
+          "documento": "entradas/C6-030/89aa3526-53e1-4f0d-8fb4-d39b350df560.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+            "Nombre de la base y/o conjunto de datos": "deportivos_gdf",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Instalaciones deportivas",
+            "Descripción de capa": "Contiene 32 deportivos de las Alcaldías de Azcapotzalco, Álvaro Obregón, Coyoacán, Gustavo A. Madero, Iztacalco, Iztapalapa, Tlalpan y Xochimilco de la Ciudad de México, con nombre y domicilio",
+            "Etiqueta del campo o variable": "DIRECCION",
+            "Descripció de Campo": "Dirección",
+            "Tipo de dato\n": "Alfanumérico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "no",
+      "definicion": "Identificador asignado de forma aleatoria ",
+      "documento": "entradas/C6-030/89aa3526-53e1-4f0d-8fb4-d39b350df560.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+        "Nombre de la base y/o conjunto de datos": "deportivos_gdf",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Instalaciones deportivas",
+        "Descripción de capa": "Contiene 32 deportivos de las Alcaldías de Azcapotzalco, Álvaro Obregón, Coyoacán, Gustavo A. Madero, Iztacalco, Iztapalapa, Tlalpan y Xochimilco de la Ciudad de México, con nombre y domicilio",
+        "Etiqueta del campo o variable": "no",
+        "Descripció de Campo": "Identificador asignado de forma aleatoria ",
+        "Tipo de dato\n": "Número entero",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "ALCALDIA",
+      "definicion": "Alcaldía",
+      "documento": "entradas/C6-030/89aa3526-53e1-4f0d-8fb4-d39b350df560.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+        "Nombre de la base y/o conjunto de datos": "deportivos_gdf",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Instalaciones deportivas",
+        "Descripción de capa": "Contiene 32 deportivos de las Alcaldías de Azcapotzalco, Álvaro Obregón, Coyoacán, Gustavo A. Madero, Iztacalco, Iztapalapa, Tlalpan y Xochimilco de la Ciudad de México, con nombre y domicilio",
+        "Etiqueta del campo o variable": "ALCALDIA",
+        "Descripció de Campo": "Alcaldía",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo ENTIDAD, de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "NOM_INSTA",
+      "definicion": "Nombre de las instalaciones",
+      "documento": "entradas/C6-030/89aa3526-53e1-4f0d-8fb4-d39b350df560.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+        "Nombre de la base y/o conjunto de datos": "deportivos_gdf",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Instalaciones deportivas",
+        "Descripción de capa": "Contiene 32 deportivos de las Alcaldías de Azcapotzalco, Álvaro Obregón, Coyoacán, Gustavo A. Madero, Iztacalco, Iztapalapa, Tlalpan y Xochimilco de la Ciudad de México, con nombre y domicilio",
+        "Etiqueta del campo o variable": "NOM_INSTA",
+        "Descripció de Campo": "Nombre de las instalaciones",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "DIRECCION",
+      "definicion": "Dirección",
+      "documento": "entradas/C6-030/89aa3526-53e1-4f0d-8fb4-d39b350df560.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+        "Nombre de la base y/o conjunto de datos": "deportivos_gdf",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Instalaciones deportivas",
+        "Descripción de capa": "Contiene 32 deportivos de las Alcaldías de Azcapotzalco, Álvaro Obregón, Coyoacán, Gustavo A. Madero, Iztacalco, Iztapalapa, Tlalpan y Xochimilco de la Ciudad de México, con nombre y domicilio",
+        "Etiqueta del campo o variable": "DIRECCION",
+        "Descripció de Campo": "Dirección",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

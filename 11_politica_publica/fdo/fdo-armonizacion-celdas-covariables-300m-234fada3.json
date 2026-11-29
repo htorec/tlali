@@ -1,0 +1,85 @@
+{
+  "tipo": "armonizacion",
+  "nombre": "celdas_covariables_300m",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e02_unificar_panel_real.py",
+      "sha256": "2e1b8ad53aaf6971d24e0a285a14ca59954f1a2c4e515017b26995855d778e32"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": [
+      "fdo-fuente-fgj-2022-77d19d7f",
+      "fdo-fuente-fgj-2023-c82746c7",
+      "fdo-fuente-alcaldias-50548997",
+      "fdo-fuente-dw-dir-fefdaa70",
+      "fdo-fuente-ndvi-dir-a432f3e2",
+      "fdo-fuente-dsm-csv-6cf0c0e7",
+      "fdo-fuente-metro-e258ef68",
+      "fdo-fuente-metrobus-19efffbf",
+      "fdo-fuente-mercados-2149da38",
+      "fdo-fuente-areas-verdes-5ec5c870",
+      "fdo-fuente-banquetas-a43470e3",
+      "fdo-fuente-marginalidad-990722bc"
+    ]
+  },
+  "simple": "16,474 cuadros de 300 m de la CDMX con robos reales y covariables de entorno en la misma rejilla.",
+  "experto": "Covariables: p_trees, p_built (DW I40), NDVI (I37, umbral 60), elevación y relieve (I43), distancias a Metro/Metrobús/mercado, fracción de área verde (C5-052), fracción de manzanas con banqueta completa (C4-015), marginalidad c_us por colonia.",
+  "indicador": {
+    "n": 16474,
+    "sin_p_trees": 0,
+    "sin_ndvi": 0,
+    "sin_dsm": 0,
+    "sin_marginalidad": 0,
+    "sin_banquetas": 8711,
+    "robos_en_panel": 18771
+  },
+  "implicacion": "Base común para la rama real (asociación) y para calibrar el generador sintético.",
+  "limites": "Coordenadas FGJ interpretadas como EPSG:4326 de forma provisional (datum no confirmado; igual que I38). DW p_trees/p_built: media de las seis medias mensuales ponderada por valid_equiv_days (derivación nueva; no es porcentaje de copa). NDVI: umbral Cloud Score+ 60 elegido como opción intermedia operativa; I37 no recomienda umbral. Banquetas C4-015: códigos 1/2/3 interpretados como todas/alguna/ninguna vialidad con banqueta (INEGI); 0/4/5 excluidos. Cuadros incluidos: centro dentro de alcaldías INEGI dic-2025; robos localizados en cuadros de borde con centro fuera se cuentan aparte.",
+  "padres": [
+    "fdo-fuente-fgj-2022-77d19d7f",
+    "fdo-fuente-fgj-2023-c82746c7",
+    "fdo-fuente-alcaldias-50548997",
+    "fdo-fuente-dw-dir-fefdaa70",
+    "fdo-fuente-ndvi-dir-a432f3e2",
+    "fdo-fuente-dsm-csv-6cf0c0e7",
+    "fdo-fuente-metro-e258ef68",
+    "fdo-fuente-metrobus-19efffbf",
+    "fdo-fuente-mercados-2149da38",
+    "fdo-fuente-areas-verdes-5ec5c870",
+    "fdo-fuente-banquetas-a43470e3",
+    "fdo-fuente-marginalidad-990722bc"
+  ],
+  "salidas": [
+    {
+      "ruta": "unificados/celdas.csv",
+      "sha256": "7a934b37f88f489897b2b7e1d4a61397995bb258b9ea113ea44ea7d383d85918",
+      "bytes": 4316331
+    },
+    {
+      "ruta": "unificados/qa_unificar.json",
+      "sha256": "fdeeaed9ceabf3853ef9e4739e22e969e6edb34ecaec65990590a0ee63735849",
+      "bytes": 1443
+    }
+  ],
+  "parametros": {
+    "ndvi_umbral": 60
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:24:42-06:00",
+  "fdo_id": "fdo-armonizacion-celdas-covariables-300m-234fada3",
+  "id": "cartovisor:PS:r01:armonizacion:celdas-covariables-300m",
+  "pid": "urn:x-cartovisor:fdo:sha256:234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619",
+  "huella": "234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619"
+}

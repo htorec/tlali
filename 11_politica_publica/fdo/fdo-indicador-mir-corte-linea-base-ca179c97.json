@@ -1,0 +1,89 @@
+{
+  "tipo": "indicador",
+  "nombre": "mir_corte_linea_base",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07_evaluar.py",
+      "sha256": "5d9220767f0337e05c237a499dbe935d9ac81b8362f37d869cdcd1a03a73795a"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Línea base (mes -1): el programa aún no inicia; se fija la comparación y las metas. Decisión: ARRANCAR.",
+  "experto": "{\"asignacion\": \"necesidad\", \"escenario\": \"interferencia\", \"corte\": \"linea_base\", \"nombre_corte\": \"Línea base\", \"mes\": -1, \"G1_corredores_intervenidos\": 0, \"G2_km_intervenidos\": 0.0, \"G3_pct_implementacion_efectiva\": null, \"G3_fallas_activas\": [], \"G3_reparados\": [], \"G3_sin_efecto_permanente\": [], \"G3_inspeccionados\": 0, \"estado\": \"sin_tratados_aun\", \"rd2_activada\": false, \"semaforo\": {\"G1\": \"gris\"}, \"decision\": \"ARRANCAR\", \"recomendacion\": \"Arrancar la oleada 1 (10 corredores) con la línea base levantada: robos, aforos y balance entre corredores del programa y de comparación.\", \"acciones\": [\"Iniciar obra en los 10 corredores de mayor necesidad.\", \"Instalar aforos peatonales en corredores del programa y de comparación.\", \"Programar la inspección de obra a los 6 meses de cada entrada.\"]}",
+  "indicador": {
+    "G1_corredores_intervenidos": 0,
+    "G2_km_intervenidos": 0.0,
+    "G3_pct_implementacion_efectiva": null,
+    "I1_peatonal_pct": null,
+    "I1_ic90_inf": null,
+    "I1_ic90_sup": null,
+    "R1_att_pct": null,
+    "R1_ic90_inf": null,
+    "R1_ic90_sup": null,
+    "R2_robos_evitados_estimados": null,
+    "D1_pct": null,
+    "D1_ic90_inf": null,
+    "D1_ic90_sup": null,
+    "D1_post_ajuste_pct": null,
+    "N1_robos_evitados_netos_estimados": null,
+    "N2_WDQ": null,
+    "costo_acumulado_mxn": null,
+    "E1_costo_por_robo_evitado_neto_mxn": null,
+    "Q1_att_pct_alta_marginacion": null,
+    "Q1_att_pct_resto": null,
+    "H1_att_pct_cerca_metro": null,
+    "H1_att_pct_resto": null,
+    "H1_diferencia_pp": null,
+    "pretendencia_p": null,
+    "decision": "ARRANCAR"
+  },
+  "implicacion": "Insumo de la ficha ejecutiva y del tablero de este corte. Arrancar la oleada 1 (10 corredores) con la línea base levantada: robos, aforos y balance entre corredores del programa y de comparación.",
+  "limites": "Datos simulados (escenario interferencia, asignación por necesidad). Costos supuestos. Marginación c_us: se asume que valores mayores indican más marginación (dirección no documentada en la ficha de origen) y el índice incluye carpetas de investigación entre sus insumos.",
+  "padres": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+    "fdo-resultado-panel-sintetico-observado-12d7711f",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-poligonos-asignacion-corredores-1e62076c",
+    "fdo-poligonos-corredores-candidatos-65b234b5",
+    "fdo-codigo-e07-evaluar-py-78872603",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31.json",
+    "fdo-resultado-panel-sintetico-observado-12d7711f.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-poligonos-asignacion-corredores-1e62076c.json",
+    "fdo-poligonos-corredores-candidatos-65b234b5.json",
+    "fdo-codigo-e07-evaluar-py-78872603.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:34-06:00",
+  "fdo_id": "fdo-indicador-mir-corte-linea-base-ca179c97",
+  "id": "cartovisor:PS:r03:indicador:mir-corte-linea-base",
+  "pid": "urn:x-cartovisor:fdo:sha256:ca179c97caeb7a6689f837300b03af81e6cf27f3724e685649345362a2cc007a",
+  "huella": "ca179c97caeb7a6689f837300b03af81e6cf27f3724e685649345362a2cc007a"
+}

@@ -1,0 +1,60 @@
+{
+  "tipo": "calidad",
+  "nombre": "fgj_robo_transeunte_localizacion",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e02_unificar_panel_real.py",
+      "sha256": "2e1b8ad53aaf6971d24e0a285a14ca59954f1a2c4e515017b26995855d778e32"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": [
+      "fdo-fuente-fgj-2022-77d19d7f",
+      "fdo-fuente-fgj-2023-c82746c7",
+      "fdo-fuente-alcaldias-50548997"
+    ]
+  },
+  "simple": "18,873 de 19,361 carpetas de robo a transeúnte (aperturas 2022-2023) quedaron ubicadas en la rejilla de la CDMX.",
+  "experto": "{\"filas_categoria\": 19361, \"localizadas\": 18873, \"no_localizadas\": 488, \"por_motivo\": {\"localizada\": 18873, \"sin_coordenadas\": 488}, \"localizadas_en_cuadros_con_centro_fuera_cdmx\": 102}",
+  "indicador": {
+    "localizadas": 18873,
+    "no_localizadas": 488
+  },
+  "implicacion": "El universo del análisis real son carpetas localizadas por mes de apertura; las no localizadas se reportan, no se reasignan.",
+  "limites": "Cohorte por apertura, no todos los hechos ocurridos. Subregistro. Sin ID de carpeta. Datum de coordenadas provisional.",
+  "padres": [
+    "fdo-fuente-fgj-2022-77d19d7f",
+    "fdo-fuente-fgj-2023-c82746c7",
+    "fdo-fuente-alcaldias-50548997"
+  ],
+  "salidas": [
+    {
+      "ruta": "unificados/excluidos_fgj.csv",
+      "sha256": "fe4c707120869061adf85a259b651d3716146dc79a9b982285b5ef84189b05f1",
+      "bytes": 120
+    },
+    {
+      "ruta": "unificados/panel_real_mensual.csv",
+      "sha256": "d31782aecad247c2070558510746f7537a5df75106e398f79cf3240c439221f8",
+      "bytes": 29016483
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:24:42-06:00",
+  "fdo_id": "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+  "id": "cartovisor:PS:r01:calidad:fgj-robo-transeunte-localizacion",
+  "pid": "urn:x-cartovisor:fdo:sha256:d321ee61f6ecb67f3ee80a8305d6c71fb8ecdaddc42c30f4bb775b51bc021b83",
+  "huella": "d321ee61f6ecb67f3ee80a8305d6c71fb8ecdaddc42c30f4bb775b51bc021b83"
+}

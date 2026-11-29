@@ -1,0 +1,222 @@
+{
+  "campos": [
+    {
+      "campo_origen": "CVEGEO",
+      "campo_entrega": "cvegeo",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "CVEGEO",
+          "definicion": "CLAVE MANZANA",
+          "documento": "entradas/C4-015/70a1260b-f287-4930-91c4-6f55e54eb9c3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "rampas_banquetas_x_manzanas",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Banquetas y Rampas por manzana",
+            "Descripción de capa": "Capa de información geoespacial de Banquetas y Rampas por manzana en Ciudad de México",
+            "Etiqueta del campo o variable ": "CVEGEO",
+            "Descripció de Campo": "CLAVE MANZANA",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Clave geoestadística, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "El código debe tener dieciséis caracteres",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "BANQUETA_",
+      "campo_entrega": "banqueta",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "BANQUETA_",
+          "definicion": "BANQUETA",
+          "documento": "entradas/C4-015/70a1260b-f287-4930-91c4-6f55e54eb9c3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "rampas_banquetas_x_manzanas",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Banquetas y Rampas por manzana",
+            "Descripción de capa": "Capa de información geoespacial de Banquetas y Rampas por manzana en Ciudad de México",
+            "Etiqueta del campo o variable ": "BANQUETA_",
+            "Descripció de Campo": "BANQUETA",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "1 = Todas las vialidades\n2 = Alguna vialidad\n3 = Ninguna vialidad\n4 = No especificado\n5 = Conjunto Habitacional\n",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "RAMPAS_",
+      "campo_entrega": "rampas",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "RAMPAS_",
+          "definicion": "RAMPAS ",
+          "documento": "entradas/C4-015/70a1260b-f287-4930-91c4-6f55e54eb9c3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "rampas_banquetas_x_manzanas",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Banquetas y Rampas por manzana",
+            "Descripción de capa": "Capa de información geoespacial de Banquetas y Rampas por manzana en Ciudad de México",
+            "Etiqueta del campo o variable ": "RAMPAS_",
+            "Descripció de Campo": "RAMPAS ",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "1 = Todas las vialidades\n2 = Alguna vialidad\n3 = Ninguna vialidad\n4 = No especificado\n5 = Conjunto Habitacional\n",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ID",
+      "campo_entrega": "id",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ID",
+          "definicion": "IDENTIFICADOR",
+          "documento": "entradas/C4-015/70a1260b-f287-4930-91c4-6f55e54eb9c3.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "rampas_banquetas_x_manzanas",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Banquetas y Rampas por manzana",
+            "Descripción de capa": "Capa de información geoespacial de Banquetas y Rampas por manzana en Ciudad de México",
+            "Etiqueta del campo o variable ": "ID",
+            "Descripció de Campo": "IDENTIFICADOR",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "ID",
+      "definicion": "IDENTIFICADOR",
+      "documento": "entradas/C4-015/70a1260b-f287-4930-91c4-6f55e54eb9c3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "rampas_banquetas_x_manzanas",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Banquetas y Rampas por manzana",
+        "Descripción de capa": "Capa de información geoespacial de Banquetas y Rampas por manzana en Ciudad de México",
+        "Etiqueta del campo o variable ": "ID",
+        "Descripció de Campo": "IDENTIFICADOR",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "CVEGEO",
+      "definicion": "CLAVE MANZANA",
+      "documento": "entradas/C4-015/70a1260b-f287-4930-91c4-6f55e54eb9c3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "rampas_banquetas_x_manzanas",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Banquetas y Rampas por manzana",
+        "Descripción de capa": "Capa de información geoespacial de Banquetas y Rampas por manzana en Ciudad de México",
+        "Etiqueta del campo o variable ": "CVEGEO",
+        "Descripció de Campo": "CLAVE MANZANA",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Clave geoestadística, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "El código debe tener dieciséis caracteres",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "BANQUETA_",
+      "definicion": "BANQUETA",
+      "documento": "entradas/C4-015/70a1260b-f287-4930-91c4-6f55e54eb9c3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "rampas_banquetas_x_manzanas",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Banquetas y Rampas por manzana",
+        "Descripción de capa": "Capa de información geoespacial de Banquetas y Rampas por manzana en Ciudad de México",
+        "Etiqueta del campo o variable ": "BANQUETA_",
+        "Descripció de Campo": "BANQUETA",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "1 = Todas las vialidades\n2 = Alguna vialidad\n3 = Ninguna vialidad\n4 = No especificado\n5 = Conjunto Habitacional\n",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "RAMPAS_",
+      "definicion": "RAMPAS ",
+      "documento": "entradas/C4-015/70a1260b-f287-4930-91c4-6f55e54eb9c3.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "rampas_banquetas_x_manzanas",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Banquetas y Rampas por manzana",
+        "Descripción de capa": "Capa de información geoespacial de Banquetas y Rampas por manzana en Ciudad de México",
+        "Etiqueta del campo o variable ": "RAMPAS_",
+        "Descripció de Campo": "RAMPAS ",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "1 = Todas las vialidades\n2 = Alguna vialidad\n3 = Ninguna vialidad\n4 = No especificado\n5 = Conjunto Habitacional\n",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

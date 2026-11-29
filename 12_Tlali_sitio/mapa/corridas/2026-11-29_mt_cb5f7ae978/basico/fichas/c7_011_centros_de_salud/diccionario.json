@@ -1,0 +1,752 @@
+{
+  "campos": [
+    {
+      "campo_origen": "ID",
+      "campo_entrega": "id",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ID",
+          "definicion": "ID",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "ID",
+            "Descripció de Campo": "ID",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "NOM_ENT",
+      "campo_entrega": "nom_ent",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NOM_ENT",
+          "definicion": "NOMBRE DE LA ENTIDAD",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "NOM_ENT",
+            "Descripció de Campo": "NOMBRE DE LA ENTIDAD",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Nombre de AGEE (Área Geoestadistica Estatal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "C__ENTIDAD",
+      "campo_entrega": "c_entidad",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "C__ENTIDAD",
+          "definicion": "CLAVE DE LA ENTIDAD",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "C__ENTIDAD",
+            "Descripció de Campo": "CLAVE DE LA ENTIDAD",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Clave de AGEM (Área Geoestadistica Municipal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "El código debe tener dos caracteres",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "N_MUNICI",
+      "campo_entrega": "n_munici",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "N_MUNICI",
+          "definicion": "NOMBRE DEL MUNICIPIO",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "N_MUNICI",
+            "Descripció de Campo": "NOMBRE DEL MUNICIPIO",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Nombre de AGEM (Área Geoestadistica Municipal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "C_MUNI",
+      "campo_entrega": "c_muni",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "C_MUNI",
+          "definicion": "CLAVE DEL MUNICIPIO",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "C_MUNI",
+            "Descripció de Campo": "CLAVE DEL MUNICIPIO",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Clave de AGEM (Área Geoestadistica Municipal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "El código debe tener tres caracteres",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "N_LOC",
+      "campo_entrega": "n_loc",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "N_LOC",
+          "definicion": "NOMBRE DE LA LOCALIDAD",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "N_LOC",
+            "Descripció de Campo": "NOMBRE DE LA LOCALIDAD",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Nombre de Localidad Geoestadística, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "C_LOC",
+      "campo_entrega": "c_loc",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "C_LOC",
+          "definicion": "CLAVE DE LA LOCALIDAD",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "C_LOC",
+            "Descripció de Campo": "CLAVE DE LA LOCALIDAD",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Clave de Localidad Geoestadística, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "El código debe tener cuatro caracteres",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "N_INSTITU",
+      "campo_entrega": "n_institu",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "N_INSTITU",
+          "definicion": "NOMBRE DE LA INSTITUCION",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "N_INSTITU",
+            "Descripció de Campo": "NOMBRE DE LA INSTITUCION",
+            "Tipo de dato\n": "Alfanumérico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "TOT_CONSU",
+      "campo_entrega": "tot_consu",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "TOT_CONSU",
+          "definicion": "TOTAL DE CONSULTORIOS",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "TOT_CONSU",
+            "Descripció de Campo": "TOTAL DE CONSULTORIOS",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "1    a    9",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Con datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "NOM_UNIDAD",
+      "campo_entrega": "nom_unidad",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NOM_UNIDAD",
+          "definicion": "NOMBRE DE LA UNIDAD",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "NOM_UNIDAD",
+            "Descripció de Campo": "NOMBRE DE LA UNIDAD",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ESTATU_OPE",
+      "campo_entrega": "estatu_ope",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ESTATU_OPE",
+          "definicion": "ESTATUS DE OPERACION",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "ESTATU_OPE",
+            "Descripció de Campo": "ESTATUS DE OPERACION",
+            "Tipo de dato\n": "Alfanumérico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "LONGITUD",
+      "campo_entrega": "longitud",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "LONGITUD",
+          "definicion": "LATITUD",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "LONGITUD",
+            "Descripció de Campo": "LATITUD",
+            "Tipo de dato\n": "Número decimales",
+            "Rango o valores que permite el campo": "Valor Y",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "Proyección cartografica UTM zona 14",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "LATITUD",
+      "campo_entrega": "latitud",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "LATITUD",
+          "definicion": "LONGITUD",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "LATITUD",
+            "Descripció de Campo": "LONGITUD",
+            "Tipo de dato\n": "Número decimales",
+            "Rango o valores que permite el campo": "Valor X",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "Proyección cartografica UTM zona 14",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "tipo_centr",
+      "campo_entrega": "tipo_centr",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "tipo_centr",
+          "definicion": "CLAVE DE CENTRO DE SALUD",
+          "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Salud; Infraestructura y Obra Pública",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+            "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+            "Etiqueta del campo o variable ": "tipo_centr",
+            "Descripció de Campo": "CLAVE DE CENTRO DE SALUD",
+            "Tipo de dato\n": "Alfanumérico",
+            "Rango o valores que permite el campo": "T-I  T-II T-III",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "ID",
+      "definicion": "ID",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "ID",
+        "Descripció de Campo": "ID",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "NOM_ENT",
+      "definicion": "NOMBRE DE LA ENTIDAD",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "NOM_ENT",
+        "Descripció de Campo": "NOMBRE DE LA ENTIDAD",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Nombre de AGEE (Área Geoestadistica Estatal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "C__ENTIDAD",
+      "definicion": "CLAVE DE LA ENTIDAD",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "C__ENTIDAD",
+        "Descripció de Campo": "CLAVE DE LA ENTIDAD",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Clave de AGEM (Área Geoestadistica Municipal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "El código debe tener dos caracteres",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "N_MUNICI",
+      "definicion": "NOMBRE DEL MUNICIPIO",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "N_MUNICI",
+        "Descripció de Campo": "NOMBRE DEL MUNICIPIO",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Nombre de AGEM (Área Geoestadistica Municipal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "C_MUNI",
+      "definicion": "CLAVE DEL MUNICIPIO",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "C_MUNI",
+        "Descripció de Campo": "CLAVE DEL MUNICIPIO",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Clave de AGEM (Área Geoestadistica Municipal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "El código debe tener tres caracteres",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "N_LOC",
+      "definicion": "NOMBRE DE LA LOCALIDAD",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "N_LOC",
+        "Descripció de Campo": "NOMBRE DE LA LOCALIDAD",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Nombre de Localidad Geoestadística, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "C_LOC",
+      "definicion": "CLAVE DE LA LOCALIDAD",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "C_LOC",
+        "Descripció de Campo": "CLAVE DE LA LOCALIDAD",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Clave de Localidad Geoestadística, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "El código debe tener cuatro caracteres",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "N_INSTITU",
+      "definicion": "NOMBRE DE LA INSTITUCION",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "N_INSTITU",
+        "Descripció de Campo": "NOMBRE DE LA INSTITUCION",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "TOT_CONSU",
+      "definicion": "TOTAL DE CONSULTORIOS",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "TOT_CONSU",
+        "Descripció de Campo": "TOTAL DE CONSULTORIOS",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "1    a    9",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Con datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "NOM_UNIDAD",
+      "definicion": "NOMBRE DE LA UNIDAD",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "NOM_UNIDAD",
+        "Descripció de Campo": "NOMBRE DE LA UNIDAD",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "ESTATU_OPE",
+      "definicion": "ESTATUS DE OPERACION",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "ESTATU_OPE",
+        "Descripció de Campo": "ESTATUS DE OPERACION",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "LONGITUD",
+      "definicion": "LATITUD",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "LONGITUD",
+        "Descripció de Campo": "LATITUD",
+        "Tipo de dato\n": "Número decimales",
+        "Rango o valores que permite el campo": "Valor Y",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "Proyección cartografica UTM zona 14",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "LATITUD",
+      "definicion": "LONGITUD",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "LATITUD",
+        "Descripció de Campo": "LONGITUD",
+        "Tipo de dato\n": "Número decimales",
+        "Rango o valores que permite el campo": "Valor X",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "Proyección cartografica UTM zona 14",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "tipo_centr",
+      "definicion": "CLAVE DE CENTRO DE SALUD",
+      "documento": "entradas/C7-011/7be2c92e-3b84-402a-b698-afffe3190d78.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Salud; Infraestructura y Obra Pública",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "Centros_de_salud",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Centros de salud",
+        "Descripción de capa": "Capa de información geoespacial con la ubicación de los Centros de salud, en Ciudad de México",
+        "Etiqueta del campo o variable ": "tipo_centr",
+        "Descripció de Campo": "CLAVE DE CENTRO DE SALUD",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "T-I  T-II T-III",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

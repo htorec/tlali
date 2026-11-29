@@ -1,0 +1,295 @@
+{
+  "campos": [
+    {
+      "campo_origen": "ID",
+      "campo_entrega": "id",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ID",
+          "definicion": "IDENTIFICADOR",
+          "documento": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Agua",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "tandeo2019",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Colonias con distribución de agua por tandeo 2019",
+            "Descripción de capa": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+            "Etiqueta del campo o variable ": "ID",
+            "Descripció de Campo": "IDENTIFICADOR",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ENTIDAD",
+      "campo_entrega": "entidad",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ENTIDAD",
+          "definicion": "ENTIDAD",
+          "documento": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Agua",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "tandeo2019",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Colonias con distribución de agua por tandeo 2019",
+            "Descripción de capa": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+            "Etiqueta del campo o variable ": "ENTIDAD",
+            "Descripció de Campo": "ENTIDAD",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Clave de AGEE (Área Geoestadistica Estatal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "El código debe tener dos caracteres",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "MUNICIPIO",
+      "campo_entrega": "municipio",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "NOMBRE",
+      "campo_entrega": "nombre",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NOMBRE",
+          "definicion": "NOMBRE COLONIA",
+          "documento": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Agua",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "tandeo2019",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Colonias con distribución de agua por tandeo 2019",
+            "Descripción de capa": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+            "Etiqueta del campo o variable ": "NOMBRE",
+            "Descripció de Campo": "NOMBRE COLONIA",
+            "Tipo de dato\n": "Alfanumerico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "DELEGACIO",
+      "campo_entrega": "delegacio",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "DELEGACIO",
+          "definicion": "DELEGACION",
+          "documento": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Agua",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "tandeo2019",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Colonias con distribución de agua por tandeo 2019",
+            "Descripción de capa": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+            "Etiqueta del campo o variable ": "DELEGACIO",
+            "Descripció de Campo": "DELEGACION",
+            "Tipo de dato\n": "Nombre de AGEM (Área Geoestadistica Municipal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "tnd_2019",
+      "campo_entrega": "tnd_2019",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "tnd_2019",
+          "definicion": "TANDEO 2019",
+          "documento": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacional de Información": "03",
+            "Subsistemas Nacionales de Información": "Agua",
+            "                                            Nombre de la base y/o conjunto de datos\n\n": "tandeo2019",
+            "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Colonias con distribución de agua por tandeo 2019",
+            "Descripción de capa": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+            "Etiqueta del campo o variable ": "tnd_2019",
+            "Descripció de Campo": "TANDEO 2019",
+            "Tipo de dato\n": "Alfanumerico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información\n": "Pública",
+            "Especificaciones y/o reglas de cálculo\n \n": "",
+            "Obligatoriedad del campo\n \n": "Obligatorio",
+            "Registro de campos vacíos \n \n": "Sin datos vacios",
+            "Tipo de archivo:\n": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "ID",
+      "definicion": "IDENTIFICADOR",
+      "documento": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "tandeo2019",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Colonias con distribución de agua por tandeo 2019",
+        "Descripción de capa": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+        "Etiqueta del campo o variable ": "ID",
+        "Descripció de Campo": "IDENTIFICADOR",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "ENTIDAD",
+      "definicion": "ENTIDAD",
+      "documento": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "tandeo2019",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Colonias con distribución de agua por tandeo 2019",
+        "Descripción de capa": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+        "Etiqueta del campo o variable ": "ENTIDAD",
+        "Descripció de Campo": "ENTIDAD",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Clave de AGEE (Área Geoestadistica Estatal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "El código debe tener dos caracteres",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "NOMBRE",
+      "definicion": "NOMBRE COLONIA",
+      "documento": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "tandeo2019",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Colonias con distribución de agua por tandeo 2019",
+        "Descripción de capa": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+        "Etiqueta del campo o variable ": "NOMBRE",
+        "Descripció de Campo": "NOMBRE COLONIA",
+        "Tipo de dato\n": "Alfanumerico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "DELEGACIO",
+      "definicion": "DELEGACION",
+      "documento": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "tandeo2019",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Colonias con distribución de agua por tandeo 2019",
+        "Descripción de capa": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+        "Etiqueta del campo o variable ": "DELEGACIO",
+        "Descripció de Campo": "DELEGACION",
+        "Tipo de dato\n": "Nombre de AGEM (Área Geoestadistica Municipal), de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "tnd_2019",
+      "definicion": "TANDEO 2019",
+      "documento": "entradas/C6-001/c921a561-64a3-402f-a4e9-74bfbbf88c63.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacional de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "                                            Nombre de la base y/o conjunto de datos\n\n": "tandeo2019",
+        "                                                     Nombre de la tabla de la base de datos / hoja del conjunto de datos\n\n": "Colonias con distribución de agua por tandeo 2019",
+        "Descripción de capa": "Capa de información geoespacial que muestra la distribución de agua por tandeo en las Colonias, 2019, en Ciudad de México.",
+        "Etiqueta del campo o variable ": "tnd_2019",
+        "Descripció de Campo": "TANDEO 2019",
+        "Tipo de dato\n": "Alfanumerico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información\n": "Pública",
+        "Especificaciones y/o reglas de cálculo\n \n": "",
+        "Obligatoriedad del campo\n \n": "Obligatorio",
+        "Registro de campos vacíos \n \n": "Sin datos vacios",
+        "Tipo de archivo:\n": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

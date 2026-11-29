@@ -1,0 +1,88 @@
+{
+  "tipo": "resultado",
+  "nombre": "encuesta_verdad",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e06b_encuesta.py",
+      "sha256": "a09e495309c401b00bdc54255eb17e950f40d01a99dc4eb9f83b3174ebc09185"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-generador-encuesta-percepcion-7b0168fb",
+      "fdo-codigo-e06b-encuesta-py-5203de90",
+      "fdo-codigo-e06-simular-py-31d5e50e"
+    ]
+  },
+  "simple": "Probabilidades verdaderas de la encuesta simulada, con y sin programa (sólo para validar el método).",
+  "experto": "{'final': {'PE1_dia_pp': np.float64(10.369167632920389), 'PE1_noche_pp': np.float64(12.082270577462664), 'PE2_pp': np.float64(-14.412044811272274)}, 'seguimiento_1': {'PE1_dia_pp': np.float64(5.810301965587334), 'PE1_noche_pp': np.float64(6.062445430961979), 'PE2_pp': np.float64(-9.6889795909691)}, 'seguimiento_2': {'PE1_dia_pp': np.float64(6.602510215552454), 'PE1_noche_pp': np.float64(7.171791208897385), 'PE2_pp': np.float64(-10.240054250048658)}, 'seguimiento_3': {'PE1_dia_pp': np.float64(10.121942142113728), 'PE1_noche_pp': np.float64(11.588925948333682), 'PE2_pp': np.float64(-14.097163269593304)}, 'seguimiento_4': {'PE1_dia_pp': np.float64(11.894786874898855), 'PE1_noche_pp': np.float64(12.969304813265383), 'PE2_pp': np.float64(-15.858863161733433)}}",
+  "indicador": {
+    "final": {
+      "PE1_dia_pp": 10.369167632920389,
+      "PE1_noche_pp": 12.082270577462664,
+      "PE2_pp": -14.412044811272274
+    },
+    "seguimiento_1": {
+      "PE1_dia_pp": 5.810301965587334,
+      "PE1_noche_pp": 6.062445430961979,
+      "PE2_pp": -9.6889795909691
+    },
+    "seguimiento_2": {
+      "PE1_dia_pp": 6.602510215552454,
+      "PE1_noche_pp": 7.171791208897385,
+      "PE2_pp": -10.240054250048658
+    },
+    "seguimiento_3": {
+      "PE1_dia_pp": 10.121942142113728,
+      "PE1_noche_pp": 11.588925948333682,
+      "PE2_pp": -14.097163269593304
+    },
+    "seguimiento_4": {
+      "PE1_dia_pp": 11.894786874898855,
+      "PE1_noche_pp": 12.969304813265383,
+      "PE2_pp": -15.858863161733433
+    }
+  },
+  "implicacion": "Sólo anexo técnico: en una encuesta real no se conocería.",
+  "limites": "Datos simulados.",
+  "padres": [
+    "fdo-metodo-generador-encuesta-percepcion-7b0168fb",
+    "fdo-codigo-e06b-encuesta-py-5203de90",
+    "fdo-codigo-e06-simular-py-31d5e50e"
+  ],
+  "padres_json": [
+    "fdo-metodo-generador-encuesta-percepcion-7b0168fb.json",
+    "fdo-codigo-e06b-encuesta-py-5203de90.json",
+    "fdo-codigo-e06-simular-py-31d5e50e.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "verdad/encuesta_verdad.csv",
+      "sha256": "ed57efa717e5d6579acfd8ea8762bbb3c49426dd54755c283fa2d21a5ba6c3a8",
+      "bytes": 220812
+    },
+    {
+      "ruta": "verdad/encuesta_verdad_resumen.json",
+      "sha256": "94dfb3c19fa94dea1d909310ef66a1397b05470f21a833bc8fa1a5b7aaaafcf6",
+      "bytes": 677
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:28-06:00",
+  "fdo_id": "fdo-resultado-encuesta-verdad-cac01d68",
+  "id": "cartovisor:PS:r03:resultado:encuesta-verdad",
+  "pid": "urn:x-cartovisor:fdo:sha256:cac01d6853d6c2351b790bfd90ab9066fd25dd30d398ec9f18be2e7089508c5c",
+  "huella": "cac01d6853d6c2351b790bfd90ab9066fd25dd30d398ec9f18be2e7089508c5c"
+}

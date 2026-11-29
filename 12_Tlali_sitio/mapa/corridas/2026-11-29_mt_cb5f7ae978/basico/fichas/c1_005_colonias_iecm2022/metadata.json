@@ -1,0 +1,116 @@
+{
+  "id": "c1_005_colonias_iecm2022",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c1_005_colonias_iecm2022",
+  "version": "1.0.0",
+  "clave_inventario": "C1-005",
+  "fila_excel": 6,
+  "titulo_inventario": "Colonias del IECM - 2022",
+  "titulo_portal": "Colonias del IECM - 2022",
+  "tema": "1. Límites territoriales y administrativos",
+  "subtema": "Colonias / unidades territoriales",
+  "descripcion_oficial": "Delimitación territorial de las colonias de la Ciudad de México por el Instituto Electoral de la ciudad de México, versión 2022.",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/colonias-del-iecm-2022",
+  "productor": "Instituto Electoral de la Ciudad de México (IECM)",
+  "organizacion": "Instituto Electoral de la Ciudad de México",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:20.975621+00:00",
+      "2026-11-19T00:27:21.023598+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:38:09.948223",
+    "metadata_modified": "2026-09-01T22:59:57.171989",
+    "version_declarada": "",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [
+      "2022"
+    ],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C1-005",
+    "modo": "archivo",
+    "ruta": "extraidos/C1-005/e3bbadb4-f3de-4c52-b3f4-a4ffea4466a3/colonias_iecm_2022/colonias_iecm2022_.shp",
+    "recurso": "e3bbadb4-f3de-4c52-b3f4-a4ffea4466a3",
+    "id": "c1_005_colonias_iecm2022"
+  },
+  "entrada_sha256": "eafb13e5d84aa4b417f6d668a6307a8330c8914f356ade659df081fa068368f8",
+  "recursos_originales": [
+    {
+      "clave": "C1-005",
+      "fila_excel": 6,
+      "tema": "1. Límites territoriales y administrativos",
+      "titulo_conjunto": "Colonias del IECM - 2022",
+      "id_conjunto": "d8f83ce7-163d-4c2a-96e0-ae38d304c4a0",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/colonias-del-iecm-2022",
+      "id_recurso": "e3bbadb4-f3de-4c52-b3f4-a4ffea4466a3",
+      "nombre_recurso": "Colonias electorales 2022",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1424886,
+      "url": "https://datos.cdmx.gob.mx/dataset/d8f83ce7-163d-4c2a-96e0-ae38d304c4a0/resource/e3bbadb4-f3de-4c52-b3f4-a4ffea4466a3/download/e3bbadb4-f3de-4c52-b3f4-a4ffea4466a3.zip",
+      "ruta": "entradas/C1-005/e3bbadb4-f3de-4c52-b3f4-a4ffea4466a3.zip",
+      "estado": "descargado",
+      "bytes": 1424886,
+      "tamano_coincide_ficha": true,
+      "sha256": "3c752131c0bcf3391fe402c8ead33c2056190659d39f70ce909e5c2fe985e80b",
+      "md5": "a286ca2a2bab6abe920c86ddf47475fb",
+      "fecha_recepcion_utc": "2026-11-19T00:27:20.975621+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000005b57"
+    },
+    {
+      "clave": "C1-005",
+      "fila_excel": 6,
+      "tema": "1. Límites territoriales y administrativos",
+      "titulo_conjunto": "Colonias del IECM - 2022",
+      "id_conjunto": "d8f83ce7-163d-4c2a-96e0-ae38d304c4a0",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/colonias-del-iecm-2022",
+      "id_recurso": "cee6dbd2-7225-4d5d-ac70-6a843e501325",
+      "nombre_recurso": "Diccionario de datos",
+      "formato_declarado": "XLSX",
+      "bytes_declarados": 8174,
+      "url": "https://datos.cdmx.gob.mx/dataset/d8f83ce7-163d-4c2a-96e0-ae38d304c4a0/resource/cee6dbd2-7225-4d5d-ac70-6a843e501325/download/cee6dbd2-7225-4d5d-ac70-6a843e501325.xlsx",
+      "ruta": "entradas/C1-005/cee6dbd2-7225-4d5d-ac70-6a843e501325.xlsx",
+      "estado": "descargado",
+      "bytes": 8174,
+      "tamano_coincide_ficha": true,
+      "sha256": "6ab29df146b810598e2e1d7a84995e7c7096cf6dcba35d42b793804f433fa5fb",
+      "md5": "34335208b0150bae722512a0eeca4775",
+      "fecha_recepcion_utc": "2026-11-19T00:27:21.023598+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400060008000000"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "ENTIDAD": "entidad",
+    "CDT": "cdt",
+    "DEMARCACIO": "demarcacio",
+    "DISTRITOLO": "distritolo",
+    "DISTRITOL2": "distritol2",
+    "CVEUT": "cveut",
+    "UT": "ut",
+    "SECCCOMPL": "secccompl",
+    "SECCPARC": "seccparc",
+    "POBL": "pobl"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "1824 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

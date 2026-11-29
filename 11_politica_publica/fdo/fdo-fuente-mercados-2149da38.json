@@ -1,0 +1,46 @@
+{
+  "tipo": "fuente",
+  "nombre": "mercados",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "repo-comun/05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/C6_procesados.zip -> c6_019_mercados_adip.gpkg",
+        "sha256": "df303f5ae1d95fcf2fff59b86a59cc7aa46d52167e340f6a1acfa0fa4b2c6a85",
+        "bytes": 217088
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e01_extraer.py",
+      "sha256": "ffdb6b1a1db212c0430a91e7011a4228e72790d13c2fe9ed2d49b463c98d0f92"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": []
+  },
+  "simple": "Insumo real registrado: C6-019 Mercados públicos (ADIP).",
+  "experto": "1 archivo(s) con SHA-256; origen repo-comun/05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/C6_procesados.zip; creador ADIP / portal Datos Abiertos CDMX.",
+  "indicador": null,
+  "implicacion": "Cualquier resultado que use este insumo puede rastrearse hasta estos bytes.",
+  "limites": "La huella prueba identidad de bytes, no exactitud, vigencia ni completitud del registro.",
+  "padres": [],
+  "salidas": [],
+  "parametros": {
+    "clave": "mercados"
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "Libre uso MX",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:24:37-06:00",
+  "fdo_id": "fdo-fuente-mercados-2149da38",
+  "id": "cartovisor:PS:r01:fuente:mercados",
+  "pid": "urn:x-cartovisor:fdo:sha256:2149da38ee2c1570aaaa2914b3ce832557d48ee72cd30d66d262569b5e8fca01",
+  "huella": "2149da38ee2c1570aaaa2914b3ce832557d48ee72cd30d66d262569b5e8fca01"
+}

@@ -1,0 +1,63 @@
+{
+  "tipo": "prueba",
+  "nombre": "prueba_P8",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e09_envolver.py",
+      "sha256": "593f73e6852f352ce0ff4254692002c922f19d92a8e151d50aa1ab84721a5c13"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-codigo-glosario-py-03167f18"
+    ]
+  },
+  "simple": "P8 APROBADA: Después del ajuste a calles vecinas, el desplazamiento dejó de distinguirse de cero.",
+  "experto": "Enunciado preregistrado: Si RD2 se activó: en la ventana posterior al ajuste el efecto estimado en calles vecinas es menor que el que activó la regla y su IC 90% incluye 0 o es negativo. Evidencia: calles vecinas: +4.9% al activar RD2 → -2.4% IC90 [-10.1, 5.3] después del ajuste (meses +33 a +48) · Batería: con RD2 activada, el cambio medio en calles vecinas después del ajuste es +4.1%.",
+  "indicador": {
+    "estado": "aprobada"
+  },
+  "implicacion": "Una prueba fallida se reporta como fallida; no se ajustan parámetros para que pase.",
+  "limites": "Calificación sobre la corrida oficial con datos simulados (semilla preregistrada).",
+  "padres": [
+    "fdo-resultado-efecto-programa-final-cc48bf16",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-prueba-bateria-calibracion-did-4757608f",
+    "fdo-codigo-e09-envolver-py-e2933b6a",
+    "fdo-codigo-glosario-py-03167f18"
+  ],
+  "padres_json": [
+    "fdo-resultado-efecto-programa-final-cc48bf16.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-prueba-bateria-calibracion-did-4757608f.json",
+    "fdo-codigo-e09-envolver-py-e2933b6a.json",
+    "fdo-codigo-glosario-py-03167f18.json"
+  ],
+  "salidas": [],
+  "parametros": {},
+  "prueba_falsable": {
+    "enunciado": "Si RD2 se activó: en la ventana posterior al ajuste el efecto estimado en calles vecinas es menor que el que activó la regla y su IC 90% incluye 0 o es negativo",
+    "estado": "aprobada",
+    "evidencia": "calles vecinas: +4.9% al activar RD2 → -2.4% IC90 [-10.1, 5.3] después del ajuste (meses +33 a +48)"
+  },
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:46:31-06:00",
+  "fdo_id": "fdo-prueba-prueba-p8-6287ce2a",
+  "id": "cartovisor:PS:r03:prueba:prueba-p8",
+  "pid": "urn:x-cartovisor:fdo:sha256:6287ce2a03ee77969250f9d5da1688fdabc0872804b718a53576363fa6869420",
+  "huella": "6287ce2a03ee77969250f9d5da1688fdabc0872804b718a53576363fa6869420"
+}

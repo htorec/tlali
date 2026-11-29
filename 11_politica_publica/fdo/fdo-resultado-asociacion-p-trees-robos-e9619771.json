@@ -1,0 +1,94 @@
+{
+  "tipo": "resultado",
+  "nombre": "asociacion_p_trees_robos",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e04_analizar_real.py",
+      "sha256": "1fcd966b41e18101fc884d03c7fa88f31f3f0757be8de61fbad1a53dfc4fb96d"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-armonizacion-celdas-covariables-300m-234fada3",
+      "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-metodo-nb-asociacion-ecologica-58d05b4e",
+      "fdo-codigo-e04-analizar-real-py-b8f9e8fb"
+    ]
+  },
+  "simple": "En los datos reales 2022-2023, un cuadro con más probabilidad de árboles (1 desviación estándar, DE, por encima del promedio) registra en promedio +6.7% carpetas de robo a transeúnte que otro de la misma alcaldía con igual entorno construido, acceso a Metro y mercados y elevación; el intervalo de confianza al 90% (IC90) va de -11.4% a +28.4% e incluye el 0: no hay evidencia de asociación una vez que se comparan zonas parecidas.",
+  "experto": "bivariado (sin controles)=-99.57600992978861%/DE; ajustado coef=0.0646 IC90 [-0.12075491058010271, 0.2500462812807682] p=0.5662863078537952; Moran residuos=0.17049389092144032; VIF={'p_trees': 2.5516635492245077, 'p_built': 3.5132794597478134, 'log_dist_metro': 3.049049573893497, 'log_dist_mercado': 4.248237200148395, 'elevation_mean': 5.185433824869146}; Gini=0.828; top 5%=0.455; MAUP=[{'escala': '300 m', 'unidades': 16474, 'coef': 0.06464568535033277, 'ic90_inf': -0.12075491058010271, 'ic90_sup': 0.2500462812807682, 'p': 0.5662863078537952}, {'escala': '600 m', 'unidades': 4227, 'coef': np.float64(-0.05653536020680041), 'ic90_inf': np.float64(-0.2559314152698805), 'ic90_sup': np.float64(0.14286069485627967), 'p': np.float64(0.6409504872008485)}, {'escala': '900 m', 'unidades': 1928, 'coef': np.float64(-0.01742617076198076), 'ic90_inf': np.float64(-0.22733955339390866), 'ic90_sup': np.float64(0.1924872118699471), 'p': np.float64(0.8913871489153236)}, {'escala': 'alcaldía (16)', 'unidades': 16, 'spearman_densidad_vs_p_trees': -0.8588235294117647, 'nota': '16 unidades no permiten un modelo multivariable; sólo correlación descriptiva'}]",
+  "indicador": {
+    "coef_p_trees": 0.06464568535033277,
+    "cambio_pct_1de": 6.6780981285387675,
+    "gini": 0.8282461347147777,
+    "top5": 0.45511693569868417,
+    "moran": 0.17049389092144032
+  },
+  "implicacion": "Motiva (no prueba) la hipótesis de la teoría de cambio: entornos con más verde se asocian con distinto nivel de registros. Se usa para calibrar el generador sintético.",
+  "limites": "REAL pero ecológico y no causal. Cohortes de apertura. La relación puede reflejar actividad, flujo peatonal o denuncia, no vegetación. ",
+  "padres": [
+    "fdo-armonizacion-celdas-covariables-300m-234fada3",
+    "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+    "fdo-metodo-nb-asociacion-ecologica-58d05b4e",
+    "fdo-codigo-e04-analizar-real-py-b8f9e8fb"
+  ],
+  "padres_json": [
+    "fdo-armonizacion-celdas-covariables-300m-234fada3.json",
+    "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61.json",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81.json",
+    "fdo-metodo-nb-asociacion-ecologica-58d05b4e.json",
+    "fdo-codigo-e04-analizar-real-py-b8f9e8fb.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "analisis_real/coeficientes_nb_principal.csv",
+      "sha256": "8093da044196c9442d0077b29cdd1eb338ae818437db4f594eccf9df798fd61d",
+      "bytes": 827
+    },
+    {
+      "ruta": "analisis_real/maup_p_trees.csv",
+      "sha256": "b81b142c1e58b171af2a9fee4d3099e1192c6f2a89556e625a8dd1dce8790d4c",
+      "bytes": 476
+    },
+    {
+      "ruta": "analisis_real/lorenz.csv",
+      "sha256": "f78a7ac5d651022a9560a277e6f3af80251915acd66d8f97147562eca1082b72",
+      "bytes": 11388
+    },
+    {
+      "ruta": "analisis_real/resultados_real.json",
+      "sha256": "cd93c3ac4697ee55f4835708ddeeb74f5ffcab78440a3edcc377edc9363ff244",
+      "bytes": 3711
+    },
+    {
+      "ruta": "analisis_real/maup_p_trees.png",
+      "sha256": "bd66a1593c05b662b556e1b2a0ae5ba1f1dc61eb6ad0187731d4b6248a762440",
+      "bytes": 27033
+    },
+    {
+      "ruta": "analisis_real/capa_real_cuadros.csv",
+      "sha256": "d172f0c09f72ffc2757aa3f1ad70ed50ad765d7b0dcd5a07c01e0f4b796dd8d9",
+      "bytes": 2696398
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:23-06:00",
+  "fdo_id": "fdo-resultado-asociacion-p-trees-robos-e9619771",
+  "id": "cartovisor:PS:r03:resultado:asociacion-p-trees-robos",
+  "pid": "urn:x-cartovisor:fdo:sha256:e9619771f27e5e9cb01184367ce1efd4193c07784414b8771ae283ac7226a9bb",
+  "huella": "e9619771f27e5e9cb01184367ce1efd4193c07784414b8771ae283ac7226a9bb"
+}

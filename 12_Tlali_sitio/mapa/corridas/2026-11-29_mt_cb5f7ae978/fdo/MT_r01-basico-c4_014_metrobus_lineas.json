@@ -1,0 +1,91 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c4_014_metrobus_lineas",
+ "titulo": "Ubicación de líneas y estaciones del Metrobús — Metrobus_lineas",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C4-014",
+  "paquete": "C4_procesados.zip",
+  "paquete_sha256": "718b599be50df9bf5166e768a3204195098e19257a0d5f48b781391e55796754",
+  "gpkg": "capas/c4_014_metrobus_lineas/c4_014_metrobus_lineas.gpkg",
+  "gpkg_sha256": "4fc05c6f753ddc6e7cbab3c9a720b3b933056187361b9625ae9e971596f7fde4",
+  "geojson": "capas/c4_014_metrobus_lineas/c4_014_metrobus_lineas.geojson",
+  "geojson_sha256": "7323dd73cb9b5f502c1520e2d7c2c054a298648c9aa838667fc2a05b4b885114",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/geolocalizacion-metrobus",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 0.076,
+   "desviacion_maxima_declarada_m": 0.0
+  }
+ ],
+ "simple": "Ubicación de líneas y estaciones del Metrobús — Metrobus_lineas: 64 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C4-014 v1.0.0 (capas/c4_014_metrobus_lineas/c4_014_metrobus_lineas.gpkg); dibujo completo; atributos originales por registro_id.",
+ "limites": "63 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente. Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición. Hay geometrías no simples. Los recorridos pueden cruzarse a sí mismos; no se enderezaron. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c4_014_metrobus_lineas/ficha.html",
+   "sha256": "d4a95e19ee5cae3a9c28b6507d31a6fbe1291fa733ed5d9a588f9a22400a21aa",
+   "bytes": 4289
+  },
+  {
+   "ruta": "basico/fichas/c4_014_metrobus_lineas/metadata.json",
+   "sha256": "394df595bb0b4708b66b2af5b35230017472ffac835eafc53971fe35b445c286",
+   "bytes": 5341
+  },
+  {
+   "ruta": "basico/fichas/c4_014_metrobus_lineas/diccionario.json",
+   "sha256": "f2249f3f8dfa972a8f906231e7f8c72262ddaccbf8b5674adab7d8a07a8fc985",
+   "bytes": 8978
+  },
+  {
+   "ruta": "basico/geometrias/c4_014_metrobus_lineas.js",
+   "sha256": "02bbe3d342c2855790ee91383e897d3da32225a7496028e6dba46c72653efa9a",
+   "bytes": 108006
+  },
+  {
+   "ruta": "basico/atributos/c4_014_metrobus_lineas.js",
+   "sha256": "8542160c6798b8e711194f03040a18f06d86343db7b01987614dfbc40997eb8a",
+   "bytes": 10379
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c4_014_metrobus_lineas",
+ "pid": "urn:x-cartovisor:fdo:sha256:a22f35d6f6b97543e663208c70fdb0881d161fca020987f56f5ea841244ee5dc",
+ "huella": "a22f35d6f6b97543e663208c70fdb0881d161fca020987f56f5ea841244ee5dc",
+ "creado": "2026-11-29T05:03:55-06:00"
+}

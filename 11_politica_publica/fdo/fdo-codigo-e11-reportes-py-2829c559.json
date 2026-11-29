@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "e11_reportes.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/e11_reportes.py»: e11_reportes.py · fichas ejecutivas por corte, página de nanopublicaciones y anexo técnico · PS_r02.",
+  "experto": "555 líneas; SHA-256 4c55bdd10eca472bcf9bbfa2568189fcbf84e027d086287353db2ae2e5737389; copia en codigo_usado/codigo/pipeline/e11_reportes.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/e11_reportes.py",
+      "sha256": "4c55bdd10eca472bcf9bbfa2568189fcbf84e027d086287353db2ae2e5737389",
+      "bytes": 67569
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/e11_reportes.py",
+    "lineas": 555
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-e11-reportes-py-2829c559",
+  "id": "cartovisor:PS:r03:codigo:e11-reportes-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:2829c559dde1533b3ee0025c59adbabecd4fed3d5e484b6c4c6cf1ca863fd975",
+  "huella": "2829c559dde1533b3ee0025c59adbabecd4fed3d5e484b6c4c6cf1ca863fd975"
+}

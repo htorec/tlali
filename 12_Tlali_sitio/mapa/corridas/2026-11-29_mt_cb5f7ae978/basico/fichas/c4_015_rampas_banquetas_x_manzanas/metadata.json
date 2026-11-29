@@ -1,0 +1,109 @@
+{
+  "id": "c4_015_rampas_banquetas_x_manzanas",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c4_015_rampas_banquetas_x_manzanas",
+  "version": "1.0.0",
+  "clave_inventario": "C4-015",
+  "fila_excel": 83,
+  "titulo_inventario": "Banquetas y Rampas por manzana",
+  "titulo_portal": "Banquetas y Rampas por manzana",
+  "tema": "4. Movilidad",
+  "subtema": "Movilidad peatonal",
+  "descripcion_oficial": "Capa de información geoespacial de Banquetasy Rampas por manzana en Ciudad de México",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/banquetas-y-rampas-por-manzana",
+  "productor": "INEGI",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:25.845986+00:00",
+      "2026-11-19T00:27:28.466555+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:41:35.207192",
+    "metadata_modified": "2026-09-01T23:06:10.064907",
+    "version_declarada": "2016",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C4-015",
+    "modo": "archivo",
+    "ruta": "extraidos/C4-015/22137535-b9b1-46dd-ad9d-d237567ceac5/Banquetas y Rampas por manzana/rampas_banquetas_x_manzanas.shp",
+    "recurso": "22137535-b9b1-46dd-ad9d-d237567ceac5",
+    "id": "c4_015_rampas_banquetas_x_manzanas"
+  },
+  "entrada_sha256": "be56a6984ede6a318c0fa75f7f1a988dfe4a1a1ee1da9c7a5ca3e86145715c9b",
+  "recursos_originales": [
+    {
+      "clave": "C4-015",
+      "fila_excel": 83,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "Banquetas y Rampas por manzana",
+      "id_conjunto": "adc5f200-5bf8-46b8-aacf-43fab6c523ad",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/banquetas-y-rampas-por-manzana",
+      "id_recurso": "70a1260b-f287-4930-91c4-6f55e54eb9c3",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 2133,
+      "url": "https://datos.cdmx.gob.mx/dataset/adc5f200-5bf8-46b8-aacf-43fab6c523ad/resource/70a1260b-f287-4930-91c4-6f55e54eb9c3/download/70a1260b-f287-4930-91c4-6f55e54eb9c3.csv",
+      "ruta": "entradas/C4-015/70a1260b-f287-4930-91c4-6f55e54eb9c3.csv",
+      "estado": "descargado",
+      "bytes": 2133,
+      "tamano_coincide_ficha": true,
+      "sha256": "c94e534923b13bcc563039fdbd6ec4463228217bf8e1203aa04949fabd5a1afa",
+      "md5": "964deaeeff3e4c2c2341ffb0f30a7fc2",
+      "fecha_recepcion_utc": "2026-11-19T00:27:25.845986+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "43617465676f72ed612c2220"
+    },
+    {
+      "clave": "C4-015",
+      "fila_excel": 83,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "Banquetas y Rampas por manzana",
+      "id_conjunto": "adc5f200-5bf8-46b8-aacf-43fab6c523ad",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/banquetas-y-rampas-por-manzana",
+      "id_recurso": "22137535-b9b1-46dd-ad9d-d237567ceac5",
+      "nombre_recurso": "Banquetas y Rampas por manzana",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 18049853,
+      "url": "https://datos.cdmx.gob.mx/dataset/adc5f200-5bf8-46b8-aacf-43fab6c523ad/resource/22137535-b9b1-46dd-ad9d-d237567ceac5/download/22137535-b9b1-46dd-ad9d-d237567ceac5.zip",
+      "ruta": "entradas/C4-015/22137535-b9b1-46dd-ad9d-d237567ceac5.zip",
+      "estado": "descargado",
+      "bytes": 18049853,
+      "tamano_coincide_ficha": true,
+      "sha256": "8a1ea94480019552707f5e900424027022887672178c24cd5cce890dd7a6be72",
+      "md5": "72d1ebc78f1a2d639afc98ff11e74097",
+      "fecha_recepcion_utc": "2026-11-19T00:27:28.466555+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000005055"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "CVEGEO": "cvegeo",
+    "BANQUETA_": "banqueta",
+    "RAMPAS_": "rampas",
+    "ID": "id"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "64221 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente.",
+    "Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

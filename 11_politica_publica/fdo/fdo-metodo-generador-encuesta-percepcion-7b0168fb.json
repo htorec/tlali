@@ -1,0 +1,77 @@
+{
+  "tipo": "metodo",
+  "nombre": "generador_encuesta_percepcion",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e06b_encuesta.py",
+      "sha256": "a09e495309c401b00bdc54255eb17e950f40d01a99dc4eb9f83b3174ebc09185"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-codigo-e06b-encuesta-py-5203de90",
+      "fdo-codigo-e06-simular-py-31d5e50e"
+    ]
+  },
+  "simple": "Cómo se simula la encuesta de percepción: la gente se siente más segura cuando ve la obra (más de noche, por la luz) y, con meses de rezago, cuando bajan los robos en su calle.",
+  "experto": "e06b_encuesta.py · GENERADOR SINTÉTICO de la encuesta de percepción de seguridad (PS_r03).\n\nSeis olas, en los mismos meses que los cortes de las fichas (-1, +6, +12, +24, +36, +48), a personas\nque caminan por cada corredor del programa y por cada corredor de comparación (n fijo por corredor y\nola). Dos preguntas:\n    PE1 «¿Qué tan seguro(a) te sientes caminando por esta calle?» (de día y de noche) -> % seguro o muy seguro\n    PE2 «En el último mes, ¿evitaste pasar por esta calle de noche?»                    -> % que la evitó\n\nModelo latente (escala logit) por corredor c, ola t y momento del día h (día / noche):\n    eta_cth = a_c + a_h + tendencia(t) + obra_c(t)·k_h + exp_c(t) + u_ct\n    a_c      : nivel del corredor a partir de covariables REALES (robos reales por mes, p_trees, banqueta) y ruido\n    a_h      : 0 de día; -1.1 de noche\n    obra_c(t): componente visible del programa (luz, árboles, banqueta) = 0.30 · rampa de 6 meses desde el\n               inicio EFECTIVO de la obra (registro de obra simulado); k_h = 1 de día y 1.6 de noche\n    exp_c(t) : experiencia del delito = -0.8 · log(cambio de robos OBSERVADOS en la huella del corredor en la\n               ventana [t-18, t-6] frente a sus 12 meses previos a la entrada), relativo al cambio de los\n               corredores de comparación: la percepción reacciona al delito con REZAGO (brecha percepción-delito)\n    u_ct     : choque de corredor-ola ~ N(0, 0.15)\n    PE2: logit(evitar) = 0.15 - 1.0·(eta_noche - media de eta_noche en la línea base)\nLas respuestas se sortean con binomial(n, p). La «verdad» (probabilidades con y sin programa) se guarda en\nverdad/ y no la leen los estimadores. Sólo escenario principal (interferencia) y asignación por necesidad.",
+  "indicador": null,
+  "implicacion": "Permite evaluar un resultado de calidad de vida (sentirse seguro, dejar de evitar la calle) además de los robos registrados.",
+  "limites": "Datos simulados. Los parámetros (0.30 de obra, x1.6 de noche, -0.8 por experiencia, rezago 6-18 meses) son supuestos declarados, no estimaciones de la CDMX. Agregado en PS_r03 después de conocer PS_r02 (AD-15).",
+  "padres": [
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+    "fdo-resultado-panel-sintetico-observado-12d7711f",
+    "fdo-poligonos-asignacion-corredores-1e62076c",
+    "fdo-codigo-e06b-encuesta-py-5203de90",
+    "fdo-codigo-e06-simular-py-31d5e50e"
+  ],
+  "padres_json": [
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81.json",
+    "fdo-resultado-panel-sintetico-observado-12d7711f.json",
+    "fdo-poligonos-asignacion-corredores-1e62076c.json",
+    "fdo-codigo-e06b-encuesta-py-5203de90.json",
+    "fdo-codigo-e06-simular-py-31d5e50e.json"
+  ],
+  "salidas": [],
+  "parametros": {
+    "n_por_corredor_ola": 50,
+    "olas": {
+      "linea_base": -1,
+      "seguimiento_1": 6,
+      "seguimiento_2": 12,
+      "seguimiento_3": 24,
+      "seguimiento_4": 36,
+      "final": 48
+    },
+    "obra": 0.3,
+    "noche_k": 1.6,
+    "experiencia": -0.8,
+    "rezago_meses": [
+      6,
+      18
+    ]
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:28-06:00",
+  "fdo_id": "fdo-metodo-generador-encuesta-percepcion-7b0168fb",
+  "id": "cartovisor:PS:r03:metodo:generador-encuesta-percepcion",
+  "pid": "urn:x-cartovisor:fdo:sha256:7b0168fb121c4e4cd8b6bd277caff65e40633ce8596b6300a77fad67fdda742b",
+  "huella": "7b0168fb121c4e4cd8b6bd277caff65e40633ce8596b6300a77fad67fdda742b"
+}

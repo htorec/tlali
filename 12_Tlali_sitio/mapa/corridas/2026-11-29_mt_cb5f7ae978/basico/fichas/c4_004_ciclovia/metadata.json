@@ -1,0 +1,143 @@
+{
+  "id": "c4_004_ciclovia",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c4_004_ciclovia",
+  "version": "1.0.0",
+  "clave_inventario": "C4-004",
+  "fila_excel": 72,
+  "titulo_inventario": "Infraestructura vial ciclista",
+  "titulo_portal": "Infraestructura vial ciclista",
+  "tema": "4. Movilidad",
+  "subtema": "Ciclovías y micromovilidad",
+  "descripcion_oficial": "La décimo primera versión de la capa de infraestructura vial ciclista de la Ciudad de México cuenta con la información referente a 651 tramos detectados a marzo de 2025. Estos tramos suman una extensión de 580.69 kilómetros, de los cuales, 481.27 se encuentran activos, 45.62 requieren mantenimiento mayor y 16.12 se encuentran fuera de servicio, así como 37.68 km que corresponden a tramos de infraestructura ciclista emergente.",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/infraestructura-vial-ciclista",
+  "productor": "Secretaría de Movilidad (SEMOVI)",
+  "organizacion": "Secretaría de Movilidad (SEMOVI)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:24.946346+00:00",
+      "2026-11-19T00:27:25.039964+00:00",
+      "2026-11-19T00:27:25.132758+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:37:40.676521",
+    "metadata_modified": "2026-09-01T22:59:36.014896",
+    "version_declarada": "",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [
+      "2025"
+    ],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C4-004",
+    "modo": "archivo",
+    "ruta": "extraidos/C4-004/6e541083-1399-4c14-a210-0493167c7b16/infraestructura_vial_ciclista/Ciclovia.shp",
+    "recurso": "6e541083-1399-4c14-a210-0493167c7b16",
+    "id": "c4_004_ciclovia"
+  },
+  "entrada_sha256": "50cdba5140feb3ab243de217b2ccfd071ef0d0f96321a478b531f5bbf32c422c",
+  "recursos_originales": [
+    {
+      "clave": "C4-004",
+      "fila_excel": 72,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "Infraestructura vial ciclista",
+      "id_conjunto": "7a017dd2-0dec-44f2-b550-10af1a6ee120",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/infraestructura-vial-ciclista",
+      "id_recurso": "83777d99-7252-4e2b-b1e5-655684ee429d",
+      "nombre_recurso": "Nota informativa de la infraestructura vial ciclista",
+      "formato_declarado": "PDF",
+      "bytes_declarados": 240508,
+      "url": "https://datos.cdmx.gob.mx/dataset/7a017dd2-0dec-44f2-b550-10af1a6ee120/resource/83777d99-7252-4e2b-b1e5-655684ee429d/download/83777d99-7252-4e2b-b1e5-655684ee429d.pdf",
+      "ruta": "entradas/C4-004/83777d99-7252-4e2b-b1e5-655684ee429d.pdf",
+      "estado": "descargado",
+      "bytes": 240508,
+      "tamano_coincide_ficha": true,
+      "sha256": "60ad1d2092e4a41337f07d7682d343fe7d8aa7b993a6d686f2dbe72f94920b9f",
+      "md5": "6ffc8ac0af9e06260895c465a7d47640",
+      "fecha_recepcion_utc": "2026-11-19T00:27:24.946346+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "255044462d312e340a25d3eb"
+    },
+    {
+      "clave": "C4-004",
+      "fila_excel": 72,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "Infraestructura vial ciclista",
+      "id_conjunto": "7a017dd2-0dec-44f2-b550-10af1a6ee120",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/infraestructura-vial-ciclista",
+      "id_recurso": "6e541083-1399-4c14-a210-0493167c7b16",
+      "nombre_recurso": "Infraestructura vial ciclista",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 303068,
+      "url": "https://datos.cdmx.gob.mx/dataset/7a017dd2-0dec-44f2-b550-10af1a6ee120/resource/6e541083-1399-4c14-a210-0493167c7b16/download/6e541083-1399-4c14-a210-0493167c7b16.zip",
+      "ruta": "entradas/C4-004/6e541083-1399-4c14-a210-0493167c7b16.zip",
+      "estado": "descargado",
+      "bytes": 303068,
+      "tamano_coincide_ficha": true,
+      "sha256": "afe606d143a0d3db729030a60e4527c2df2dd8d449bb3515f8639c5e8be01df3",
+      "md5": "3876ea00e565559b61679c55290cfe40",
+      "fecha_recepcion_utc": "2026-11-19T00:27:25.039964+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000008e58"
+    },
+    {
+      "clave": "C4-004",
+      "fila_excel": 72,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "Infraestructura vial ciclista",
+      "id_conjunto": "7a017dd2-0dec-44f2-b550-10af1a6ee120",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/infraestructura-vial-ciclista",
+      "id_recurso": "d70d3ddd-25c8-42ba-8bf9-fe2a855ded25",
+      "nombre_recurso": "Diccionario de datos",
+      "formato_declarado": "XLSX",
+      "bytes_declarados": 9008,
+      "url": "https://datos.cdmx.gob.mx/dataset/7a017dd2-0dec-44f2-b550-10af1a6ee120/resource/d70d3ddd-25c8-42ba-8bf9-fe2a855ded25/download/d70d3ddd-25c8-42ba-8bf9-fe2a855ded25.xlsx",
+      "ruta": "entradas/C4-004/d70d3ddd-25c8-42ba-8bf9-fe2a855ded25.xlsx",
+      "estado": "descargado",
+      "bytes": 9008,
+      "tamano_coincide_ficha": true,
+      "sha256": "746d464d4837f09453f649e7196a511ab858a241811f71b774d789aba3d3cf26",
+      "md5": "c124cf1043322268be655fee8a0df6e9",
+      "fecha_recepcion_utc": "2026-11-19T00:27:25.132758+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400060008000000"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "ID_TRAMO": "id_tramo",
+    "ID_PROY": "id_proy",
+    "NOMBRE": "nombre",
+    "TIPO_IC": "tipo_ic",
+    "ALCALDIA": "alcaldia",
+    "VIALIDAD": "vialidad",
+    "TIPO_VIA": "tipo_via",
+    "TIPO_CONEC": "tipo_conec",
+    "ESTADO": "estado",
+    "EJECUTOR": "ejecutor",
+    "A_INICIO": "a_inicio",
+    "A_TERMINO": "a_termino",
+    "LONG_KM": "long_km"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Hay geometrías no simples. Los recorridos pueden cruzarse a sí mismos; no se enderezaron.",
+    "El archivo total contiene los tipos de infraestructura también presentes en subcapas. Elegir total O subcapas; no concatenarlos para sumar longitudes.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

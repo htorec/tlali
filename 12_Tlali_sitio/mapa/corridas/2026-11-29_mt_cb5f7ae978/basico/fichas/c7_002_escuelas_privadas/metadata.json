@@ -1,0 +1,109 @@
+{
+  "id": "c7_002_escuelas_privadas",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c7_002_escuelas_privadas",
+  "version": "1.0.0",
+  "clave_inventario": "C7-002",
+  "fila_excel": 197,
+  "titulo_inventario": "Escuelas públicas",
+  "titulo_portal": "Escuelas públicas",
+  "tema": "7. Educación y salud",
+  "subtema": "Educación",
+  "descripcion_oficial": "Ubicación de escuelas públicas en la Ciudad de México.\n\n",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/escuelas-publicas",
+  "productor": "Secretaría de Educación, Ciencia, Tecnología e Innovación (SECTEI)",
+  "organizacion": "Secretaría de Educación Ciencia y Tecnología e Innovación (SECTEI)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:31.592302+00:00",
+      "2026-11-19T00:27:31.902059+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:39:10.482710",
+    "metadata_modified": "2026-09-01T22:39:46.254372",
+    "version_declarada": null,
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C7-002",
+    "modo": "archivo",
+    "ruta": "extraidos/C7-002/36f5678b-1b48-43c3-bd09-8ec7751aad12/escuelas_publicas/escuelas_privadas.shp",
+    "recurso": "36f5678b-1b48-43c3-bd09-8ec7751aad12",
+    "id": "c7_002_escuelas_privadas"
+  },
+  "entrada_sha256": "a3e65652e16606ec86e92cbc31813846c1d28a6e540c7c387b7adaead833967c",
+  "recursos_originales": [
+    {
+      "clave": "C7-002",
+      "fila_excel": 197,
+      "tema": "7. Educación y salud",
+      "titulo_conjunto": "Escuelas públicas",
+      "id_conjunto": "f4be0114-49fd-4a4a-84ab-3d12b54d9435",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/escuelas-publicas",
+      "id_recurso": "36f5678b-1b48-43c3-bd09-8ec7751aad12",
+      "nombre_recurso": "Escuelas Públicas ",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 148046,
+      "url": "https://datos.cdmx.gob.mx/dataset/f4be0114-49fd-4a4a-84ab-3d12b54d9435/resource/36f5678b-1b48-43c3-bd09-8ec7751aad12/download/36f5678b-1b48-43c3-bd09-8ec7751aad12.zip",
+      "ruta": "entradas/C7-002/36f5678b-1b48-43c3-bd09-8ec7751aad12.zip",
+      "estado": "descargado",
+      "bytes": 148046,
+      "tamano_coincide_ficha": true,
+      "sha256": "8d598078f7dfc4023622b75122fd607d1c426ab5c707370c7a9fb000d7182bf1",
+      "md5": "46dc8c3a579a423323eb229f472943f8",
+      "fecha_recepcion_utc": "2026-11-19T00:27:31.592302+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000008006b9f"
+    },
+    {
+      "clave": "C7-002",
+      "fila_excel": 197,
+      "tema": "7. Educación y salud",
+      "titulo_conjunto": "Escuelas públicas",
+      "id_conjunto": "f4be0114-49fd-4a4a-84ab-3d12b54d9435",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/escuelas-publicas",
+      "id_recurso": "2aace691-0dc3-4e80-9564-92d56a9e9022",
+      "nombre_recurso": "Escuelas Publicas",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 444692,
+      "url": "https://datos.cdmx.gob.mx/dataset/f4be0114-49fd-4a4a-84ab-3d12b54d9435/resource/2aace691-0dc3-4e80-9564-92d56a9e9022/download/2aace691-0dc3-4e80-9564-92d56a9e9022.csv",
+      "ruta": "entradas/C7-002/2aace691-0dc3-4e80-9564-92d56a9e9022.csv",
+      "estado": "descargado",
+      "bytes": 444692,
+      "tamano_coincide_ficha": true,
+      "sha256": "bb6c7fd7bd50afcfc2fa4a5c4ec2335ae9da401ecdf0dc45a68e5e825bcd3672",
+      "md5": "fa7b256f12d6411720e2577c93c4283a",
+      "fecha_recepcion_utc": "2026-11-19T00:27:31.902059+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "6e6f6d6272652c646f6d6963"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "nombre": "nombre",
+    "domicilio": "domicilio",
+    "colonia": "colonia",
+    "alcaldia": "alcaldia"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición.",
+    "Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

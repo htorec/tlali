@@ -1,0 +1,230 @@
+{
+  "campos": [
+    {
+      "campo_origen": "CVEGEO",
+      "campo_entrega": "cvegeo",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "CVEGEO",
+          "definicion": "Clave de Área Geoestadística Básica (AGEB) de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+          "documento": "entradas/C2-014/6c810cb5-547f-4005-a765-810e10085d0d.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+            "Nombre de la base y/o conjunto de datos": "ageb_pobreza",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Índice de pobreza",
+            "Descripción del conjunto de datos": "Índice de pobreza por AGEB",
+            "Clave de campo": "CVEGEO",
+            "Descripción de Campo": "Clave de Área Geoestadística Básica (AGEB) de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "Marco Geoestadístico Nacional",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener trece dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos": "Sin datos vacíos",
+            "Tipo de archivo": "Shape (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "POBREZA",
+      "campo_entrega": "pobreza",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 1,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "POBREZA",
+          "definicion": "Porcentaje de población en condición de pobreza (rangos)",
+          "documento": "entradas/C2-014/6c810cb5-547f-4005-a765-810e10085d0d.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+            "Nombre de la base y/o conjunto de datos": "ageb_pobreza",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Índice de pobreza",
+            "Descripción del conjunto de datos": "Índice de pobreza por AGEB",
+            "Clave de campo": "POBREZA",
+            "Descripción de Campo": "Porcentaje de población en condición de pobreza (rangos)",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "0 a 18\n18 a 34\n34 a 50\n50 a 70\nSin viviendas particulares habitadas\nUna vivienda particular habitada",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "Corresponde a los rangos de pobreza urbana definidos por CONEVAL",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos": "Con datos vacíos",
+            "Tipo de archivo": "Shape (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "POBREZAEX",
+      "campo_entrega": "pobrezaex",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 1,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "POBREZAEX",
+          "definicion": "Porcentaje de población en condición de pobreza extrema (rangos)",
+          "documento": "entradas/C2-014/6c810cb5-547f-4005-a765-810e10085d0d.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+            "Nombre de la base y/o conjunto de datos": "ageb_pobreza",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Índice de pobreza",
+            "Descripción del conjunto de datos": "Índice de pobreza por AGEB",
+            "Clave de campo": "POBREZAEX",
+            "Descripción de Campo": "Porcentaje de población en condición de pobreza extrema (rangos)",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "0 a 20\nUna vivienda particular habitada\nSin viviendas particulares habitadas",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "Corresponde a los rangos de pobreza urbana definidos por CONEVAL",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos": "Con datos vacíos",
+            "Tipo de archivo": "Shape (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ID",
+      "campo_entrega": "id",
+      "tipo_origen": "int32",
+      "tipo_entrega": "int32",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ID",
+          "definicion": "Identificador",
+          "documento": "entradas/C2-014/6c810cb5-547f-4005-a765-810e10085d0d.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "1",
+            "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+            "Nombre de la base y/o conjunto de datos": "ageb_pobreza",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Índice de pobreza",
+            "Descripción del conjunto de datos": "Índice de pobreza por AGEB",
+            "Clave de campo": "ID",
+            "Descripción de Campo": "Identificador",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos": "Sin datos vacíos",
+            "Tipo de archivo": "Shape (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "CVEGEO",
+      "definicion": "Clave de Área Geoestadística Básica (AGEB) de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+      "documento": "entradas/C2-014/6c810cb5-547f-4005-a765-810e10085d0d.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+        "Nombre de la base y/o conjunto de datos": "ageb_pobreza",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Índice de pobreza",
+        "Descripción del conjunto de datos": "Índice de pobreza por AGEB",
+        "Clave de campo": "CVEGEO",
+        "Descripción de Campo": "Clave de Área Geoestadística Básica (AGEB) de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "Marco Geoestadístico Nacional",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener trece dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos": "Sin datos vacíos",
+        "Tipo de archivo": "Shape (.shp)"
+      }
+    },
+    {
+      "campo": "POBREZA",
+      "definicion": "Porcentaje de población en condición de pobreza (rangos)",
+      "documento": "entradas/C2-014/6c810cb5-547f-4005-a765-810e10085d0d.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+        "Nombre de la base y/o conjunto de datos": "ageb_pobreza",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Índice de pobreza",
+        "Descripción del conjunto de datos": "Índice de pobreza por AGEB",
+        "Clave de campo": "POBREZA",
+        "Descripción de Campo": "Porcentaje de población en condición de pobreza (rangos)",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "0 a 18\n18 a 34\n34 a 50\n50 a 70\nSin viviendas particulares habitadas\nUna vivienda particular habitada",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "Corresponde a los rangos de pobreza urbana definidos por CONEVAL",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos": "Con datos vacíos",
+        "Tipo de archivo": "Shape (.shp)"
+      }
+    },
+    {
+      "campo": "POBREZAEX",
+      "definicion": "Porcentaje de población en condición de pobreza extrema (rangos)",
+      "documento": "entradas/C2-014/6c810cb5-547f-4005-a765-810e10085d0d.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+        "Nombre de la base y/o conjunto de datos": "ageb_pobreza",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Índice de pobreza",
+        "Descripción del conjunto de datos": "Índice de pobreza por AGEB",
+        "Clave de campo": "POBREZAEX",
+        "Descripción de Campo": "Porcentaje de población en condición de pobreza extrema (rangos)",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "0 a 20\nUna vivienda particular habitada\nSin viviendas particulares habitadas",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "Corresponde a los rangos de pobreza urbana definidos por CONEVAL",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos": "Con datos vacíos",
+        "Tipo de archivo": "Shape (.shp)"
+      }
+    },
+    {
+      "campo": "ID",
+      "definicion": "Identificador",
+      "documento": "entradas/C2-014/6c810cb5-547f-4005-a765-810e10085d0d.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "1",
+        "Subsistemas Nacionales de Información": "Distribución del ingreso y probreza",
+        "Nombre de la base y/o conjunto de datos": "ageb_pobreza",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Índice de pobreza",
+        "Descripción del conjunto de datos": "Índice de pobreza por AGEB",
+        "Clave de campo": "ID",
+        "Descripción de Campo": "Identificador",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos": "Sin datos vacíos",
+        "Tipo de archivo": "Shape (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

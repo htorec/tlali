@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "estimadores.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/estimadores.py»: estimadores.py · estimadores de evaluación usados por e07 (corrida demostrativa) y e08 (batería).",
+  "experto": "183 líneas; SHA-256 6ef65bbe735446acf84e56731ede4adf91673bf2d535b38dbdce421c84d797c9; copia en codigo_usado/codigo/pipeline/estimadores.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/estimadores.py",
+      "sha256": "6ef65bbe735446acf84e56731ede4adf91673bf2d535b38dbdce421c84d797c9",
+      "bytes": 8758
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/estimadores.py",
+    "lineas": 183
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-estimadores-py-0f10f239",
+  "id": "cartovisor:PS:r03:codigo:estimadores-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2",
+  "huella": "0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2"
+}

@@ -1,0 +1,115 @@
+{
+  "id": "c2_001_hogares_colonia",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c2_001_hogares_colonia",
+  "version": "1.0.0",
+  "clave_inventario": "C2-001",
+  "fila_excel": 15,
+  "titulo_inventario": "Total de hogares por colonia",
+  "titulo_portal": "Total de hogares por colonia",
+  "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+  "subtema": "Hogares",
+  "descripcion_oficial": "Total de Hogares por colonia de la Ciudad de México",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/total-de-hogares-por-colonia",
+  "productor": "Censo de Poblacion y Vivienda INEGI",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:21.094729+00:00",
+      "2026-11-19T00:27:22.286331+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:41:42.001086",
+    "metadata_modified": "2026-09-01T23:03:07.669394",
+    "version_declarada": "2010 /2020",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C2-001",
+    "modo": "archivo",
+    "ruta": "extraidos/C2-001/54d58d4b-d847-443c-8f64-5079a8feffd1/Hogares por colonia/hogares_colonia.shp",
+    "recurso": "54d58d4b-d847-443c-8f64-5079a8feffd1",
+    "id": "c2_001_hogares_colonia"
+  },
+  "entrada_sha256": "2db1a36b67d5aefc75a10250010a77d028a26a285f3bb5cff615f0f007342407",
+  "recursos_originales": [
+    {
+      "clave": "C2-001",
+      "fila_excel": 15,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Total de hogares por colonia",
+      "id_conjunto": "1a285c1d-68e0-44f2-b30e-815b7b44995d",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/total-de-hogares-por-colonia",
+      "id_recurso": "c6fc3c68-106d-43a5-afb3-dedf5c17c801",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 4436,
+      "url": "https://datos.cdmx.gob.mx/dataset/1a285c1d-68e0-44f2-b30e-815b7b44995d/resource/c6fc3c68-106d-43a5-afb3-dedf5c17c801/download/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "ruta": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "estado": "descargado",
+      "bytes": 4436,
+      "tamano_coincide_ficha": true,
+      "sha256": "2597ec68b847b503ef65908e91f92105902534e39795f0f1ceebad2e01bad143",
+      "md5": "3a0ac10df5e81a1c214a0c03c2b148b7",
+      "fecha_recepcion_utc": "2026-11-19T00:27:21.094729+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "43617465676f72ed612c4e6f"
+    },
+    {
+      "clave": "C2-001",
+      "fila_excel": 15,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Total de hogares por colonia",
+      "id_conjunto": "1a285c1d-68e0-44f2-b30e-815b7b44995d",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/total-de-hogares-por-colonia",
+      "id_recurso": "54d58d4b-d847-443c-8f64-5079a8feffd1",
+      "nombre_recurso": "Hogares por colonia",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1292718,
+      "url": "https://datos.cdmx.gob.mx/dataset/1a285c1d-68e0-44f2-b30e-815b7b44995d/resource/54d58d4b-d847-443c-8f64-5079a8feffd1/download/54d58d4b-d847-443c-8f64-5079a8feffd1.zip",
+      "ruta": "entradas/C2-001/54d58d4b-d847-443c-8f64-5079a8feffd1.zip",
+      "estado": "descargado",
+      "bytes": 1292718,
+      "tamano_coincide_ficha": true,
+      "sha256": "48b774353c5377b194b559afe0258fa3b071c27fb2c6b9d5372bb39dbf0197cc",
+      "md5": "5d216b5dddfabfd9097a3f7a0c4d714f",
+      "fecha_recepcion_utc": "2026-11-19T00:27:22.286331+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b0304140000000000d368"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "FID_1": "fid_1",
+    "cve_ent": "cve_ent",
+    "alcaldia": "alcaldia",
+    "cve_col": "cve_col",
+    "colonia": "colonia",
+    "VivHab2010": "vivhab2010",
+    "VivHab2020": "vivhab2020",
+    "Area_ha": "area_ha",
+    "DenViv10": "denviv10",
+    "DenViv20": "denviv20",
+    "Sum_TotHog": "sum_tothog"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "1810 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

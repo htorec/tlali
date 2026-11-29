@@ -1,0 +1,62 @@
+{
+  "tipo": "metodo",
+  "nombre": "nb_asociacion_ecologica",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e04_analizar_real.py",
+      "sha256": "1fcd966b41e18101fc884d03c7fa88f31f3f0757be8de61fbad1a53dfc4fb96d"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-armonizacion-celdas-covariables-300m-234fada3",
+      "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-codigo-e04-analizar-real-py-b8f9e8fb"
+    ]
+  },
+  "simple": "Modelo de conteo (binomial negativa, NB) que relaciona robos registrados con el entorno urbano de cada cuadro de 300 m, comparando cuadros de la misma alcaldía.",
+  "experto": "NB2 (binomial negativa con varianza cuadrática, para conteos con sobredispersión), cuadro-año 2022/2023, variables estandarizadas (z: 1 DE = 1 desviación estándar), año y efectos fijos de alcaldía, EE (errores estándar) agrupados por cuadro; diagnósticos VIF (factor de inflación de varianza), I de Moran de residuos (autocorrelación espacial), MAUP (problema de la unidad de área modificable: 300/600/900 m y alcaldía), sensibilidad con NDVI (índice de vegetación de diferencia normalizada, Sentinel-2) en lugar de p_trees (probabilidad de árboles de Dynamic World), curva de Lorenz y Gini (concentración).",
+  "indicador": null,
+  "implicacion": "Define cómo se obtiene 'lo observado' que motiva la intervención ficticia.",
+  "limites": "Asociación ecológica de registros administrativos; no identifica efecto causal. Sin DENUE ni población expuesta. Dependencia espacial residual hace los IC demasiado estrechos.",
+  "padres": [
+    "fdo-armonizacion-celdas-covariables-300m-234fada3",
+    "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+    "fdo-codigo-e04-analizar-real-py-b8f9e8fb"
+  ],
+  "padres_json": [
+    "fdo-armonizacion-celdas-covariables-300m-234fada3.json",
+    "fdo-calidad-fgj-robo-transeunte-localizacion-d321ee61.json",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81.json",
+    "fdo-codigo-e04-analizar-real-py-b8f9e8fb.json"
+  ],
+  "salidas": [],
+  "parametros": {
+    "x": [
+      "p_trees",
+      "p_built",
+      "log_dist_metro",
+      "log_dist_mercado",
+      "elevation_mean"
+    ]
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:23-06:00",
+  "fdo_id": "fdo-metodo-nb-asociacion-ecologica-58d05b4e",
+  "id": "cartovisor:PS:r03:metodo:nb-asociacion-ecologica",
+  "pid": "urn:x-cartovisor:fdo:sha256:58d05b4e9d2b1651ab1cdfc52f54e4b528c7ee1f7ed70dd31f685decb558f355",
+  "huella": "58d05b4e9d2b1651ab1cdfc52f54e4b528c7ee1f7ed70dd31f685decb558f355"
+}

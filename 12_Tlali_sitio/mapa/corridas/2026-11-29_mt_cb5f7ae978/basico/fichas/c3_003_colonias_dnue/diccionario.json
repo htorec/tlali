@@ -1,0 +1,615 @@
+{
+  "campos": [
+    {
+      "campo_origen": "FID_1",
+      "campo_entrega": "fid_1",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "FID_1",
+          "definicion": "Identificador",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "FID_1",
+            "Descripció de Campo": "Identificador",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "nombre",
+      "campo_entrega": "nombre",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "nombre",
+          "definicion": "Nombre colonia",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "nombre",
+            "Descripció de Campo": "Nombre colonia",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Instituto Electoral de la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Catalogo de Unidades Territoriales apartir del Instituto Electoral de la Ciudad de México",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "entidad",
+      "campo_entrega": "entidad",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "entidad",
+          "definicion": "Clave entidad",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "entidad",
+            "Descripció de Campo": "Clave entidad",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener dos dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "cve_alc",
+      "campo_entrega": "cve_alc",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "cve_alc",
+          "definicion": "Clave alcaldía",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "cve_alc",
+            "Descripció de Campo": "Clave alcaldía",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener tres dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "alcaldia",
+      "campo_entrega": "alcaldia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "alcaldia",
+          "definicion": "Alcaldía",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "alcaldia",
+            "Descripció de Campo": "Alcaldía",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Municipal, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo ENTIDAD, de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI.",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "cve_col",
+      "campo_entrega": "cve_col",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "cve_col",
+          "definicion": "Clava colonia",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "cve_col",
+            "Descripció de Campo": "Clava colonia",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "Claves de las Unidades Territoriales apartir del Instituto Electoral de la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener cinco dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ue",
+      "campo_entrega": "ue",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ue",
+          "definicion": "Número de unidades económicas",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "ue",
+            "Descripció de Campo": "Número de unidades económicas",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Número de unidades económicas",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "A partir del Directorio Estadístico Nacional de Unidades Económicas, INEGI",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ind",
+      "campo_entrega": "ind",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ind",
+          "definicion": "Número de unidades económicas industriales",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "ind",
+            "Descripció de Campo": "Número de unidades económicas industriales",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Número de unidades económicas industriales",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "A partir del Directorio Estadístico Nacional de Unidades Económicas, INEGI",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "com",
+      "campo_entrega": "com",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "com",
+          "definicion": "Número de unidades económicas comerciales",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "com",
+            "Descripció de Campo": "Número de unidades económicas comerciales",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Número de unidades económicas comerciales",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "A partir del Directorio Estadístico Nacional de Unidades Económicas, INEGI",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "serv",
+      "campo_entrega": "serv",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "serv",
+          "definicion": "Número de unidades económicas orientadas a servicios",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "serv",
+            "Descripció de Campo": "Número de unidades económicas orientadas a servicios",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Número de unidades económicas orientadas a servicios",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "A partir del Directorio Estadístico Nacional de Unidades Económicas, INEGI",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "sup_ha",
+      "campo_entrega": "sup_ha",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "sup_ha",
+          "definicion": "Superficie por hectarea",
+          "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "2",
+            "Subsistemas Nacionales de Información": "Trabajo",
+            "Nombre de la base y/o conjunto de datos": "colonias_denue",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+            "Descripción de capa": "DENUE por colonia",
+            "Etiqueta del campo o variable": "sup_ha",
+            "Descripció de Campo": "Superficie por hectarea",
+            "Tipo de dato": "Número con decimales",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "FID_1",
+      "definicion": "Identificador",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "FID_1",
+        "Descripció de Campo": "Identificador",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "nombre",
+      "definicion": "Nombre colonia",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "nombre",
+        "Descripció de Campo": "Nombre colonia",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Instituto Electoral de la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Catalogo de Unidades Territoriales apartir del Instituto Electoral de la Ciudad de México",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "entidad",
+      "definicion": "Clave entidad",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "entidad",
+        "Descripció de Campo": "Clave entidad",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener dos dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "cve_alc",
+      "definicion": "Clave alcaldía",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "cve_alc",
+        "Descripció de Campo": "Clave alcaldía",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener tres dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "alcaldia",
+      "definicion": "Alcaldía",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "alcaldia",
+        "Descripció de Campo": "Alcaldía",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Municipal, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo ENTIDAD, de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI.",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "cve_col",
+      "definicion": "Clava colonia",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "cve_col",
+        "Descripció de Campo": "Clava colonia",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de las Unidades Territoriales apartir del Instituto Electoral de la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener cinco dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "ue",
+      "definicion": "Número de unidades económicas",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "ue",
+        "Descripció de Campo": "Número de unidades económicas",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Número de unidades económicas",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "A partir del Directorio Estadístico Nacional de Unidades Económicas, INEGI",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "ind",
+      "definicion": "Número de unidades económicas industriales",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "ind",
+        "Descripció de Campo": "Número de unidades económicas industriales",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Número de unidades económicas industriales",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "A partir del Directorio Estadístico Nacional de Unidades Económicas, INEGI",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "com",
+      "definicion": "Número de unidades económicas comerciales",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "com",
+        "Descripció de Campo": "Número de unidades económicas comerciales",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Número de unidades económicas comerciales",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "A partir del Directorio Estadístico Nacional de Unidades Económicas, INEGI",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "serv",
+      "definicion": "Número de unidades económicas orientadas a servicios",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "serv",
+        "Descripció de Campo": "Número de unidades económicas orientadas a servicios",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Número de unidades económicas orientadas a servicios",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "A partir del Directorio Estadístico Nacional de Unidades Económicas, INEGI",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "sup_ha",
+      "definicion": "Superficie por hectarea",
+      "documento": "entradas/C3-003/58213fce-a420-447a-b2aa-c6362a0449ec.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "2",
+        "Subsistemas Nacionales de Información": "Trabajo",
+        "Nombre de la base y/o conjunto de datos": "colonias_denue",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos ": "DENUE por colonia",
+        "Descripción de capa": "DENUE por colonia",
+        "Etiqueta del campo o variable": "sup_ha",
+        "Descripció de Campo": "Superficie por hectarea",
+        "Tipo de dato": "Número con decimales",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

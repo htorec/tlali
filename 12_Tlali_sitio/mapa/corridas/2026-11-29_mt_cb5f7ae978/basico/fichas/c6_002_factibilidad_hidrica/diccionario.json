@@ -1,0 +1,281 @@
+{
+  "campos": [
+    {
+      "campo_origen": "ID",
+      "campo_entrega": "id",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ID",
+          "definicion": "Identificador asignado de forma aleatoria ",
+          "documento": "entradas/C6-002/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "03",
+            "Subsistemas Nacionales de Información": "Agua",
+            "Nombre de la base y/o conjunto de datos": "factibilidad_hidrica_XCRoSWa",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Factibilidad hídrica",
+            "Descripción de capa": "Contiene la distribución del grado de factibilidad hídrica que permite mitigar el riesgo de escasez de agua en la Ciudad de México",
+            "Etiqueta del campo o variable": "ID",
+            "Descripció de Campo": "Identificador asignado de forma aleatoria ",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ENTIDAD",
+      "campo_entrega": "entidad",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ENTIDAD",
+          "definicion": "Entidad",
+          "documento": "entradas/C6-002/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "03",
+            "Subsistemas Nacionales de Información": "Agua",
+            "Nombre de la base y/o conjunto de datos": "factibilidad_hidrica_XCRoSWa",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Factibilidad hídrica",
+            "Descripción de capa": "Contiene la distribución del grado de factibilidad hídrica que permite mitigar el riesgo de escasez de agua en la Ciudad de México",
+            "Etiqueta del campo o variable": "ENTIDAD",
+            "Descripció de Campo": "Entidad",
+            "Tipo de dato\n": "Número entero ",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener 2 dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "MUNICIP",
+      "campo_entrega": "municip",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "NOMBRE",
+      "campo_entrega": "nombre",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NOMBRE",
+          "definicion": "Nombre",
+          "documento": "entradas/C6-002/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Clave Subsistemas Nacionales de Información": "03",
+            "Subsistemas Nacionales de Información": "Agua",
+            "Nombre de la base y/o conjunto de datos": "factibilidad_hidrica_XCRoSWa",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Factibilidad hídrica",
+            "Descripción de capa": "Contiene la distribución del grado de factibilidad hídrica que permite mitigar el riesgo de escasez de agua en la Ciudad de México",
+            "Etiqueta del campo o variable": "NOMBRE",
+            "Descripció de Campo": "Nombre",
+            "Tipo de dato\n": "Alfanumérico",
+            "Rango o valores que permite el campo": "Texto",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Con datos vacíos",
+            "Tipo de archivo:": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "DELEGAC",
+      "campo_entrega": "delegac",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "fct_hdr",
+      "campo_entrega": "fct_hdr",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "cv_fctb",
+      "campo_entrega": "cv_fctb",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "ID",
+      "definicion": "Identificador asignado de forma aleatoria ",
+      "documento": "entradas/C6-002/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "Nombre de la base y/o conjunto de datos": "factibilidad_hidrica_XCRoSWa",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Factibilidad hídrica",
+        "Descripción de capa": "Contiene la distribución del grado de factibilidad hídrica que permite mitigar el riesgo de escasez de agua en la Ciudad de México",
+        "Etiqueta del campo o variable": "ID",
+        "Descripció de Campo": "Identificador asignado de forma aleatoria ",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "ENTIDAD",
+      "definicion": "Entidad",
+      "documento": "entradas/C6-002/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "Nombre de la base y/o conjunto de datos": "factibilidad_hidrica_XCRoSWa",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Factibilidad hídrica",
+        "Descripción de capa": "Contiene la distribución del grado de factibilidad hídrica que permite mitigar el riesgo de escasez de agua en la Ciudad de México",
+        "Etiqueta del campo o variable": "ENTIDAD",
+        "Descripció de Campo": "Entidad",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener 2 dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "MUNICIPIO",
+      "definicion": "Municipio",
+      "documento": "entradas/C6-002/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "Nombre de la base y/o conjunto de datos": "factibilidad_hidrica_XCRoSWa",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Factibilidad hídrica",
+        "Descripción de capa": "Contiene la distribución del grado de factibilidad hídrica que permite mitigar el riesgo de escasez de agua en la Ciudad de México",
+        "Etiqueta del campo o variable": "MUNICIPIO",
+        "Descripció de Campo": "Municipio",
+        "Tipo de dato\n": "Número entero ",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas municipales, INEGI",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener 3 dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "NOMBRE",
+      "definicion": "Nombre",
+      "documento": "entradas/C6-002/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "Nombre de la base y/o conjunto de datos": "factibilidad_hidrica_XCRoSWa",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Factibilidad hídrica",
+        "Descripción de capa": "Contiene la distribución del grado de factibilidad hídrica que permite mitigar el riesgo de escasez de agua en la Ciudad de México",
+        "Etiqueta del campo o variable": "NOMBRE",
+        "Descripció de Campo": "Nombre",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Con datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "DELEGACIO",
+      "definicion": "Delegación",
+      "documento": "entradas/C6-002/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "Nombre de la base y/o conjunto de datos": "factibilidad_hidrica_XCRoSWa",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Factibilidad hídrica",
+        "Descripción de capa": "Contiene la distribución del grado de factibilidad hídrica que permite mitigar el riesgo de escasez de agua en la Ciudad de México",
+        "Etiqueta del campo o variable": "DELEGACIO",
+        "Descripció de Campo": "Delegación",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas municipales, INEGI",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo MUN, de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "fact_hidr",
+      "definicion": "Factibilidad hídrica (amarillo, naranja, rojo, verde)",
+      "documento": "entradas/C6-002/553d404e-c3f7-4b29-a033-fbc3299fd546.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Clave Subsistemas Nacionales de Información": "03",
+        "Subsistemas Nacionales de Información": "Agua",
+        "Nombre de la base y/o conjunto de datos": "factibilidad_hidrica_XCRoSWa",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Factibilidad hídrica",
+        "Descripción de capa": "Contiene la distribución del grado de factibilidad hídrica que permite mitigar el riesgo de escasez de agua en la Ciudad de México",
+        "Etiqueta del campo o variable": "fact_hidr",
+        "Descripció de Campo": "Factibilidad hídrica (amarillo, naranja, rojo, verde)",
+        "Tipo de dato\n": "Alfanumérico",
+        "Rango o valores que permite el campo": "Texto",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacíos",
+        "Tipo de archivo:": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

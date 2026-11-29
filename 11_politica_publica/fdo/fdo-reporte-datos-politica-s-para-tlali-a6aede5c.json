@@ -1,0 +1,70 @@
+{
+  "tipo": "reporte",
+  "nombre": "datos_politica_s_para_tlali",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "mixed",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e12_tlali.py",
+      "sha256": "daa62a6fb0901c4b629db3dbbb9c457ecf63df3a027c2ab2454fac5b32184e99"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-reporte-paquete-consumo-visor-033d58b5",
+      "fdo-reporte-fichas-ejecutivas-y-anexo-4faa2385",
+      "fdo-codigo-e12-tlali-py-42a5cde0",
+      "fdo-codigo-exportar-a-tlali-py-9ab5391f"
+    ]
+  },
+  "simple": "Datos de la evaluación de Corredores Seguros y Verdes listos para el sitio Tlali (pestaña Resultados): indicadores, percepción, aprendizajes, voz ciudadana, teoría de cambio, mapa y FDO.",
+  "experto": "Generado desde el paquete de consumo verificado (manifiesto) por exportar_a_tlali.py; incluye el JSON de cada FDO para el visor incrustado.",
+  "indicador": null,
+  "implicacion": "Insumo único de la pestaña 4 de Tlali_r03: lo que se ve en el sitio coincide con el paquete sellado.",
+  "limites": "ui_verified=false. Datos simulados.",
+  "padres": [
+    "fdo-reporte-paquete-consumo-visor-033d58b5",
+    "fdo-reporte-fichas-ejecutivas-y-anexo-4faa2385",
+    "fdo-codigo-e12-tlali-py-42a5cde0",
+    "fdo-codigo-exportar-a-tlali-py-9ab5391f"
+  ],
+  "padres_json": [
+    "fdo-reporte-paquete-consumo-visor-033d58b5.json",
+    "fdo-reporte-fichas-ejecutivas-y-anexo-4faa2385.json",
+    "fdo-codigo-e12-tlali-py-42a5cde0.json",
+    "fdo-codigo-exportar-a-tlali-py-9ab5391f.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "tlali/data_politica_s.js",
+      "sha256": "2bf54f35de49de5962c441798ada73ee81e7a387c15b70c013e421efe1d851ef",
+      "bytes": 1330809
+    },
+    {
+      "ruta": "tlali/exportar_a_tlali.py",
+      "sha256": "33a99363929f3e9509868a4ec890cd5fc41311e4ebd1661e3037d1dd40134a78",
+      "bytes": 7070
+    },
+    {
+      "ruta": "tlali/LEEME.md",
+      "sha256": "313a3f9c4b96c14d7505bc19e3385a86feefc382767b20f00921231053183736",
+      "bytes": 435
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:46:34-06:00",
+  "fdo_id": "fdo-reporte-datos-politica-s-para-tlali-a6aede5c",
+  "id": "cartovisor:PS:r03:reporte:datos-politica-s-para-tlali",
+  "pid": "urn:x-cartovisor:fdo:sha256:a6aede5c0762014453c38e2af7f1016231cf836e86ae6cd7ae8437b146829755",
+  "huella": "a6aede5c0762014453c38e2af7f1016231cf836e86ae6cd7ae8437b146829755"
+}

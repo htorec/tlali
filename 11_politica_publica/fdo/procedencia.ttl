@@ -1,0 +1,491 @@
+@prefix np: <http://www.nanopub.org/nschema#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tlali: <https://w3id.org/tlali/ps_r03/vocab#> .
+@prefix fdo: <https://w3id.org/tlali/ps_r03/np/> .
+
+<urn:x-cartovisor:fdo:sha256:234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619> a prov:Entity ; dct:identifier "cartovisor:PS:r01:armonizacion:celdas-covariables-300m" ; rdfs:label "16,474 cuadros de 300 m de la CDMX con robos reales y covariables de entorno en la misma rejilla."@es ; tlali:tipo "armonizacion" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e02_unificar_panel_real.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c82746c783811e7eefc7ab4fa33783a2b114914235775ceb0e5131249ef23705> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:50548997431d5a00ac7c943958e02bebab536429d84e9127c24eb4aa48a9a01a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:fefdaa7068ca1f7d0a8b9a6a9d24892ce2dc608259120a4354cee00d9710b617> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:a432f3e27221dfeb745dc38475bf1967e05bb2c97d6d19c56d3501bc1626687c> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:6cf0c0e715d7f565e0831a0c5c3f423891b2d1f4483f5aa762e6c7cddc91e5bd> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e258ef683e925f88f95c54028481702a0392b5deba9b0ca77da8e3f70442a78e> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:19efffbf399e4232043ce8d3764db470330d8c41d4ebb94e5e642c61d44a209e> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:2149da38ee2c1570aaaa2914b3ce832557d48ee72cd30d66d262569b5e8fca01> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:5ec5c870353c12a3faac9ddcbc63c10eb61655f8cc64cecec9361b70b07c1e04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:a43470e3bc3ae2a2a835bd00ff8aa1914a7d6425e466ac12bb104ba6e186b6fc> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:990722bc020a812b8e8e7a4c8085f9dc696d0083908ab859bd3da3b8b43d0c04> .
+
+<urn:x-cartovisor:fdo:sha256:d321ee61f6ecb67f3ee80a8305d6c71fb8ecdaddc42c30f4bb775b51bc021b83> a prov:Entity ; dct:identifier "cartovisor:PS:r01:calidad:fgj-robo-transeunte-localizacion" ; rdfs:label "18,873 de 19,361 carpetas de robo a transeúnte (aperturas 2022-2023) quedaron ubicadas en la rejilla de la CDMX."@es ; tlali:tipo "calidad" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e02_unificar_panel_real.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c82746c783811e7eefc7ab4fa33783a2b114914235775ceb0e5131249ef23705> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:50548997431d5a00ac7c943958e02bebab536429d84e9127c24eb4aa48a9a01a> .
+
+<urn:x-cartovisor:fdo:sha256:9c29257cccc906cc69f84413bd9542a894397e069326026e1b4a69901b094d70> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:config-yaml" ; rdfs:label "Código «codigo/config.yaml»: configuración de la corrida (insumos, parámetros, preregistro)"@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:938de03d50cd8d78ab9240b3657bbdd58ced0ca10a73a6b18c2785af3e48cc2c> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:correr-py" ; rdfs:label "Código «codigo/correr.py»: orquestador: lee el plan CSV y ejecuta cada etapa"@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:87597ff7b884e9726d49136063b7b7a4df9ffabb8888d9c6ad24559da0be4bbe> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e00-codigo-py" ; rdfs:label "Código «codigo/pipeline/e00_codigo.py»: e00_codigo.py · registra el CÓDIGO como objetos digitales FAIR (FDO tipo `codigo`)."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:27f872f9e72197e1dc8a0009fcb258e339b6c29697ad2a0ff62489b9e27cd372> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e00-heredar-py" ; rdfs:label "Código «codigo/pipeline/e00_heredar.py»: e00_heredar.py · hereda etapas ya corridas de una corrida anterior, verificando sus huellas."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:cc27e267443e778a39f56ef0f17f58d5b5f1beebe8c4182b2f28feca12b0c57a> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e01-extraer-py" ; rdfs:label "Código «codigo/pipeline/e01_extraer.py»: e01_extraer.py · registra cada insumo (huella SHA-256 + metadatos DCAT) y el preregistro."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:8fab6067e7d4ef8dfa9d1bbfc44e65effb41345ccc4af990c17dd74360ff0f44> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e01b-preregistro-py" ; rdfs:label "Código «codigo/pipeline/e01b_preregistro.py»: e01b_preregistro.py · sella el preregistro (teoría de cambio y estrategia de evaluación)."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:c061cd5e2a3c752016ad4f8682e45a645669e7e3df34195d89eae2c1725a18c0> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e02-unificar-panel-real-py" ; rdfs:label "Código «codigo/pipeline/e02_unificar_panel_real.py»: e02_unificar_panel_real.py · panel real 2022-2023 y covariables por cuadro de 300 m."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:92aab45a2106db8b498f3fca85bffb2d1d15e218a0ab5aefbefa64b84b90a78a> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e03-corredores-py" ; rdfs:label "Código «codigo/pipeline/e03_corredores.py»: e03_corredores.py · traza corredores peatonales candidatos sobre la red vial REAL."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:b8f9e8fbc3e53499aad22d8dd7c6f5339464a50dbed5316da3cf2260c3f24a96> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e04-analizar-real-py" ; rdfs:label "Código «codigo/pipeline/e04_analizar_real.py»: e04_analizar_real.py · RAMA REAL: asociación ecológica entre entorno urbano y robos registrados."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:30aaaa84e3b365e3a5528e4df87a8565e84b16018076b7c93956bc08cb0d950d> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e05-seleccion-py" ; rdfs:label "Código «codigo/pipeline/e05_seleccion.py»: e05_seleccion.py · selección de corredores tratados (programa ficticio) y controles."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e06-simular-py" ; rdfs:label "Código «codigo/pipeline/e06_simular.py»: e06_simular.py · GENERADOR SINTÉTICO de la política (verdad conocida) · PS_r02."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:5203de9000acde3ce44eb058dbac739ce732d542041173acaede94bfd6059c99> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e06b-encuesta-py" ; rdfs:label "Código «codigo/pipeline/e06b_encuesta.py»: e06b_encuesta.py · GENERADOR SINTÉTICO de la encuesta de percepción de seguridad (PS_r03)."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e07-evaluar-py" ; rdfs:label "Código «codigo/pipeline/e07_evaluar.py»: e07_evaluar.py · EVALUACIÓN de la política en seis cortes, decisiones y aprendizajes (PS_r02; en PS_r03 los aprendizajes son candidatos y e07c elige cuatro)."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:1b139d3eddf7373bb3194474ed6d215d1c9afe07d829bdb143f5c1feeb5146dc> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e07b-percepcion-py" ; rdfs:label "Código «codigo/pipeline/e07b_percepcion.py»: e07b_percepcion.py · EVALUACIÓN de la percepción de seguridad (PE1, PE2) en cada corte (PS_r03)."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:04d2bd1c24500a3859babfce7d6dc584b8b13d622de9b78cbdcf1201528d8979> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e07c-aprendizajes-y-voz-py" ; rdfs:label "Código «codigo/pipeline/e07c_aprendizajes_y_voz.py»: e07c_aprendizajes_y_voz.py · cuatro aprendizajes contundentes y voz ciudadana simulada (PS_r03)."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:81c7af73436837a657676b02e4492849e17747cb000e5b38d6a00310cd4b1120> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e08-bateria-py" ; rdfs:label "Código «codigo/pipeline/e08_bateria.py»: e08_bateria.py · batería de simulaciones con verdad conocida (calibración del método) · PS_r02."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e09-envolver-py" ; rdfs:label "Código «codigo/pipeline/e09_envolver.py»: e09_envolver.py · califica las pruebas falsables, publica nanopublicaciones y verifica la cadena de FDO."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:0cb3f3035ab83500f7c458ba0aa563e67adeee7ab8cfa592a8c065cf7214a42e> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e10-paquete-visor-py" ; rdfs:label "Código «codigo/pipeline/e10_paquete_visor.py»: e10_paquete_visor.py · paquete de consumo para el visor (formato de consumo de la serie I)."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:2829c559dde1533b3ee0025c59adbabecd4fed3d5e484b6c4c6cf1ca863fd975> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e11-reportes-py" ; rdfs:label "Código «codigo/pipeline/e11_reportes.py»: e11_reportes.py · fichas ejecutivas por corte, página de nanopublicaciones y anexo técnico · PS_r02."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:42a5cde060cde446cc2f60575026cd0c5af4108cde66f45649a183369d32985e> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e12-tlali-py" ; rdfs:label "Código «codigo/pipeline/e12_tlali.py»: e12_tlali.py · datos de la Política S para el sitio Tlali_r03 (PS_r03)."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:8356f8d8cb4f914402029def077c39c2ca21e046e55a2ae6a33124ae9e298ad4> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:e13-publicar-py" ; rdfs:label "Código «codigo/pipeline/e13_publicar.py»: e13_publicar.py · publica la corrida en la raíz del repositorio y arma el navegador de FDO."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:estimadores-py" ; rdfs:label "Código «codigo/pipeline/estimadores.py»: estimadores.py · estimadores de evaluación usados por e07 (corrida demostrativa) y e08 (batería)."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:9ab5391faa14415f301aad620bb70c4f6b0636a65fe57e84367ef6857ab9ea5b> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:exportar-a-tlali-py" ; rdfs:label "Código «codigo/tlali_fuente/exportar_a_tlali.py»: exportar_a_tlali.py · genera data_politica_s.js para el sitio Tlali A PARTIR DEL PAQUETE DE CONSUMO."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:glosario-py" ; rdfs:label "Código «codigo/pipeline/glosario.py»: glosario.py · términos y siglas que usan los reportes, las nanopublicaciones y el sitio Tlali."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:514ee17b027233b9fa431c9ba2e79a5357988a799bfd8503c585fdec3585e691> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:graficas-py" ; rdfs:label "Código «codigo/pipeline/graficas.py»: graficas.py · gráficas SVG autocontenidas (sin dependencias) para fichas y anexo · PS_r02."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:b68b3cb7c305f8f104fff6f2ada7f50c62b30e4755bcb9fe89a7947dbfb38d30> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:nucleo-py" ; rdfs:label "Código «codigo/pipeline/nucleo.py»: nucleo.py · piezas compartidas del pipeline de la Política S (PS_r02)."@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:d07d4c3ca682ca866b0a1f327ec4b9bd6f57186db86370a227d87f59cc6d1b3a> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:plan-politica-s-csv" ; rdfs:label "Código «codigo/plan_politica_s.csv»: plan de ejecución (estilo Pipeline_FDO): qué etapa, en qué orden"@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:e40c62ab1ae0b12d3f4e6c8006092baee8ba14c1a0be8a936aadd26fc7e33e91> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:politica-s-css" ; rdfs:label "Código «codigo/tlali_fuente/politica_s.css»: estilos de la sección Evalúa del sitio Tlali"@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:504cc5eab17b9964d03c6a76fa7e219564873e258bdb53813b2bd1d93e654e1f> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:politica-s-js" ; rdfs:label "Código «codigo/tlali_fuente/politica_s.js»: comportamiento, tablero, gráficas, mapa y anclas a FDO de la sección Evalúa del sitio Tlali"@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:c6406b696b1cf9413db3d7c45a3262761ca888384625c3ffe28fe2a28f63c574> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:requirements-txt" ; rdfs:label "Código «codigo/requirements.txt»: dependencias de Python"@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:1e116f5cfbe243b04eacd7d36ca22ece3e59c78012d6c2c92d2f50b2bd770006> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:reunir-insumos-py" ; rdfs:label "Código «codigo/reunir_insumos.py»: reúne y verifica los insumos originales"@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:18ee528336d69b4a7ed849873289523db41512b4f3ed34a49a1c4dc752979634> a prov:Entity ; dct:identifier "cartovisor:PS:r03:codigo:seccion-evalua-html" ; rdfs:label "Código «codigo/tlali_fuente/seccion_evalua.html»: estructura HTML de la sección Evalúa del sitio Tlali"@es ; tlali:tipo "codigo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_codigo.py> ; dct:license "MIT (código del equipo Tlali)" .
+
+<urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> a prov:Entity ; dct:identifier "cartovisor:PS:r03:documento_politica:estrategia-experimental" ; rdfs:label "Estrategia preregistrada: 30 corredores en 3 oleadas (meses [0, 6, 12]), seguimiento hasta el mes +48, cortes [-1, 6, 12, 24, 36, 48], reglas de decisión ['RD1_implementacion', 'RD2_desplazamiento', 'RD3_escalamiento']."@es ; tlali:tipo "documento_politica" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01b_preregistro.py> ; dct:license "CC-BY 4.0 (equipo Tlali)" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:8fab6067e7d4ef8dfa9d1bbfc44e65effb41345ccc4af990c17dd74360ff0f44> .
+
+<urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> a prov:Entity ; dct:identifier "cartovisor:PS:r03:documento_politica:teoria-de-cambio" ; rdfs:label "Teoría de cambio de «Corredores Seguros y Verdes»: Menos carpetas por robo a transeúnte en los corredores intervenidos, sin trasladar el problema a la vecindad."@es ; tlali:tipo "documento_politica" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01b_preregistro.py> ; dct:license "CC-BY 4.0 (equipo Tlali)" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:8fab6067e7d4ef8dfa9d1bbfc44e65effb41345ccc4af990c17dd74360ff0f44> .
+
+<urn:x-cartovisor:fdo:sha256:50548997431d5a00ac7c943958e02bebab536429d84e9127c24eb4aa48a9a01a> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:alcaldias" ; rdfs:label "Insumo real registrado: Áreas geoestadísticas municipales CDMX, INEGI diciembre 2025."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Términos de libre uso de la información del INEGI" .
+
+<urn:x-cartovisor:fdo:sha256:5ec5c870353c12a3faac9ddcbc63c10eb61655f8cc64cecec9361b70b07c1e04> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:areas-verdes" ; rdfs:label "Insumo real registrado: C5-052 Inventario de áreas verdes (SEDEMA)."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Libre uso MX" .
+
+<urn:x-cartovisor:fdo:sha256:a43470e3bc3ae2a2a835bd00ff8aa1914a7d6425e466ac12bb104ba6e186b6fc> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:banquetas" ; rdfs:label "Insumo real registrado: C4-015 Banquetas y rampas por manzana."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Libre uso MX" .
+
+<urn:x-cartovisor:fdo:sha256:6cf0c0e715d7f565e0831a0c5c3f423891b2d1f4483f5aa762e6c7cddc91e5bd> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:dsm-csv" ; rdfs:label "Insumo real registrado: Covariables topográficas 300 m del DSM Copernicus GLO-30 (I43 r01)."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Copernicus DEM (ver licencia/AVISOS.md de I43)" .
+
+<urn:x-cartovisor:fdo:sha256:fefdaa7068ca1f7d0a8b9a6a9d24892ce2dc608259120a4354cee00d9710b617> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:dw-dir" ; rdfs:label "Insumo real registrado: Dynamic World V1, probabilidades medias mensuales marzo-mayo 2022/2023 (I40 r02)."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "CC-BY 4.0 (Dynamic World)" .
+
+<urn:x-cartovisor:fdo:sha256:77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:fgj-2022" ; rdfs:label "Insumo real registrado: Carpetas de investigación FGJ de la Ciudad de México (cohorte de apertura 2022)."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Libre uso MX (portal Datos Abiertos CDMX)" .
+
+<urn:x-cartovisor:fdo:sha256:c82746c783811e7eefc7ab4fa33783a2b114914235775ceb0e5131249ef23705> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:fgj-2023" ; rdfs:label "Insumo real registrado: Carpetas de investigación FGJ de la Ciudad de México (cohorte de apertura 2023)."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Libre uso MX (portal Datos Abiertos CDMX)" .
+
+<urn:x-cartovisor:fdo:sha256:990722bc020a812b8e8e7a4c8085f9dc696d0083908ab859bd3da3b8b43d0c04> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:marginalidad" ; rdfs:label "Insumo real registrado: Grado de marginalidad y violencia urbana por colonia (c_us)."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Libre uso MX" .
+
+<urn:x-cartovisor:fdo:sha256:2149da38ee2c1570aaaa2914b3ce832557d48ee72cd30d66d262569b5e8fca01> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:mercados" ; rdfs:label "Insumo real registrado: C6-019 Mercados públicos (ADIP)."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Libre uso MX" .
+
+<urn:x-cartovisor:fdo:sha256:e258ef683e925f88f95c54028481702a0392b5deba9b0ca77da8e3f70442a78e> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:metro" ; rdfs:label "Insumo real registrado: C4-012 Estaciones del STC Metro."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Libre uso MX" .
+
+<urn:x-cartovisor:fdo:sha256:19efffbf399e4232043ce8d3764db470330d8c41d4ebb94e5e642c61d44a209e> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:metrobus" ; rdfs:label "Insumo real registrado: C4-014 Estaciones de Metrobús."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Libre uso MX" .
+
+<urn:x-cartovisor:fdo:sha256:a432f3e27221dfeb745dc38475bf1967e05bb2c97d6d19c56d3501bc1626687c> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:ndvi-dir" ; rdfs:label "Insumo real registrado: NDVI Sentinel-2 SR + Cloud Score+ marzo-mayo 2022/2023 (I37 r06)."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Copernicus (libre y abierto)" .
+
+<urn:x-cartovisor:fdo:sha256:ca9ec95952a82638ce44749985236b7e7665ae99fe6949ed95198a3e889384ae> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:red-primaria" ; rdfs:label "Insumo real registrado: C4-018 Red vial primaria y de acceso controlado CDMX (09/23)."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Libre uso MX" .
+
+<urn:x-cartovisor:fdo:sha256:5722f44516f8460b0130aa0f2eebc2be630d22b7d512243c8084269bff1cb1d6> a prov:Entity ; dct:identifier "cartovisor:PS:r01:fuente:vialidades" ; rdfs:label "Insumo real registrado: C4-017 Vialidades de la Ciudad de México (ejes de vialidad)."@es ; tlali:tipo "fuente" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e01_extraer.py> ; dct:license "Libre uso MX" .
+
+<urn:x-cartovisor:fdo:sha256:4fde9ab91ffeefea51bfac280c6e0867eb4b9268456c1a34210c3e30677e3d3d> a prov:Entity ; dct:identifier "cartovisor:PS:r03:indicador:mir-corte-final" ; rdfs:label "Evaluación final (mes +48): 30 corredores en operación; efecto en robos -26.3% (IC90 -31.3 a -21.2); robos evitados netos 598; decisión: ESCALAR CON CONDICIONES."@es ; tlali:tipo "indicador" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07_evaluar.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:ca179c97caeb7a6689f837300b03af81e6cf27f3724e685649345362a2cc007a> a prov:Entity ; dct:identifier "cartovisor:PS:r03:indicador:mir-corte-linea-base" ; rdfs:label "Línea base (mes -1): el programa aún no inicia; se fija la comparación y las metas. Decisión: ARRANCAR."@es ; tlali:tipo "indicador" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07_evaluar.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:25d170bb5385283465865dd004d76e125a9ff5704c0223bacac07d349df9061e> a prov:Entity ; dct:identifier "cartovisor:PS:r03:indicador:mir-corte-seguimiento-1" ; rdfs:label "Seguimiento 1 (mes +6): 20 corredores en operación; efecto en robos -12.2% (IC90 -30.9 a +6.5); robos evitados netos 54; decisión: CONTINUAR CON MONITOREO Y CORREGIR OBRA."@es ; tlali:tipo "indicador" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07_evaluar.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:1b34255f2a0a100373cabebe230c18c83089e77c61faf97a56db59b0016b573d> a prov:Entity ; dct:identifier "cartovisor:PS:r03:indicador:mir-corte-seguimiento-2" ; rdfs:label "Seguimiento 2 (mes +12): 30 corredores en operación; efecto en robos -22.6% (IC90 -32.9 a -12.2); robos evitados netos 125; decisión: CONTINUAR Y CORREGIR OBRA."@es ; tlali:tipo "indicador" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07_evaluar.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0> a prov:Entity ; dct:identifier "cartovisor:PS:r03:indicador:mir-corte-seguimiento-3" ; rdfs:label "Seguimiento 3 (mes +24): 30 corredores en operación; efecto en robos -27.0% (IC90 -33.8 a -20.2); robos evitados netos 262; decisión: AJUSTAR."@es ; tlali:tipo "indicador" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07_evaluar.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:9c1ed07395eff03daa1bb623e64ab2d9fbc09569cb50063299d10fd50f9a8591> a prov:Entity ; dct:identifier "cartovisor:PS:r03:indicador:mir-corte-seguimiento-4" ; rdfs:label "Seguimiento 4 (mes +36): 30 corredores en operación; efecto en robos -27.0% (IC90 -32.6 a -21.4); robos evitados netos 439; decisión: CONTINUAR."@es ; tlali:tipo "indicador" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07_evaluar.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:96569dd04ddbdd86f6c8ff3a8a4b3d91b070adb77d0f2091f133ec73544b3da6> a prov:Entity ; dct:identifier "cartovisor:PS:r03:metodo:did-encuesta-percepcion" ; rdfs:label "Método para medir si la gente se siente más segura: compara cuánto cambió la percepción en los corredores del programa frente a corredores parecidos sin programa, desde la línea base."@es ; tlali:tipo "metodo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07b_percepcion.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b139d3eddf7373bb3194474ed6d215d1c9afe07d829bdb143f5c1feeb5146dc> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> a prov:Entity ; dct:identifier "cartovisor:PS:r03:metodo:did-escalonado-y-estudio-de-eventos" ; rdfs:label "Método para medir el efecto del programa: compara cómo cambian los corredores intervenidos frente a corredores parecidos que no lo fueron, oleada por oleada (diferencias en diferencias escalonadas)."@es ; tlali:tipo "metodo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/estimadores.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:7b0168fb121c4e4cd8b6bd277caff65e40633ce8596b6300a77fad67fdda742b> a prov:Entity ; dct:identifier "cartovisor:PS:r03:metodo:generador-encuesta-percepcion" ; rdfs:label "Cómo se simula la encuesta de percepción: la gente se siente más segura cuando ve la obra (más de noche, por la luz) y, con meses de rezago, cuando bajan los robos en su calle."@es ; tlali:tipo "metodo" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e06b_encuesta.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:5203de9000acde3ce44eb058dbac739ce732d542041173acaede94bfd6059c99> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42> .
+
+<urn:x-cartovisor:fdo:sha256:52757b5f11dfc5b9d1b4059b4de695e66d3ab5bc40dc52259a0b3a0966add45b> a prov:Entity ; dct:identifier "cartovisor:PS:r03:metodo:generador-sintetico" ; rdfs:label "Generador de datos simulados sobre la geografía real: produce, mes a mes, los robos, el aforo peatonal y el registro de obra con y sin programa, incluidas fallas de obra, reparaciones, desplazamiento y la regla de ajuste."@es ; tlali:tipo "metodo" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e06_simular.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e9619771f27e5e9cb01184367ce1efd4193c07784414b8771ae283ac7226a9bb> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:58d05b4e9d2b1651ab1cdfc52f54e4b528c7ee1f7ed70dd31f685decb558f355> a prov:Entity ; dct:identifier "cartovisor:PS:r03:metodo:nb-asociacion-ecologica" ; rdfs:label "Modelo de conteo (binomial negativa, NB) que relaciona robos registrados con el entorno urbano de cada cuadro de 300 m, comparando cuadros de la misma alcaldía."@es ; tlali:tipo "metodo" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e04_analizar_real.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:d321ee61f6ecb67f3ee80a8305d6c71fb8ecdaddc42c30f4bb775b51bc021b83> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:b8f9e8fbc3e53499aad22d8dd7c6f5339464a50dbed5316da3cf2260c3f24a96> .
+
+<urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> a prov:Entity ; dct:identifier "cartovisor:PS:r03:poligonos:asignacion-corredores" ; rdfs:label "El programa ficticio elige 30 corredores (29.7 km) donde hay más robos registrados, menos árboles y peores banquetas; entran en 3 oleadas. 199 corredores sirven de comparación."@es ; tlali:tipo "poligonos" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e05_seleccion.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e9619771f27e5e9cb01184367ce1efd4193c07784414b8771ae283ac7226a9bb> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:30aaaa84e3b365e3a5528e4df87a8565e84b16018076b7c93956bc08cb0d950d> .
+
+<urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> a prov:Entity ; dct:identifier "cartovisor:PS:r01:poligonos:corredores-candidatos" ; rdfs:label "Se trazaron 246 corredores peatonales candidatos sobre calles reales cerca de Metro, Metrobús y mercados."@es ; tlali:tipo "poligonos" ; tlali:dataKind "real" ; tlali:release "PS_r01" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e03_corredores.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:5722f44516f8460b0130aa0f2eebc2be630d22b7d512243c8084269bff1cb1d6> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:ca9ec95952a82638ce44749985236b7e7665ae99fe6949ed95198a3e889384ae> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e258ef683e925f88f95c54028481702a0392b5deba9b0ca77da8e3f70442a78e> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:19efffbf399e4232043ce8d3764db470330d8c41d4ebb94e5e642c61d44a209e> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:2149da38ee2c1570aaaa2914b3ce832557d48ee72cd30d66d262569b5e8fca01> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619> .
+
+<urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:bateria-calibracion-did" ; rdfs:label "Calibración del método: en 200 repeticiones con efecto conocido, el estimador acierta en promedio (sesgo +0.3 puntos) y su intervalo de 90% contiene el valor correcto 96% de las veces en el escenario principal."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e08_bateria.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:52757b5f11dfc5b9d1b4059b4de695e66d3ab5bc40dc52259a0b3a0966add45b> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:81c7af73436837a657676b02e4492849e17747cb000e5b38d6a00310cd4b1120> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42> .
+
+<urn:x-cartovisor:fdo:sha256:bd9684a51267c802e7e7dc75e15a09ce3759e392051744bb281da1f332e2fccb> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:herencia-etapas" ; rdfs:label "Se reutilizaron, sin cambios, las etapas extraer, unificar, aglomerar de la corrida 2026-11-27_politica-s_e289d07417e8: 17 FDO y 10 archivos, todos verificados por su huella."@es ; tlali:tipo "prueba" ; tlali:dataKind "documento" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e00_heredar.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:d321ee61f6ecb67f3ee80a8305d6c71fb8ecdaddc42c30f4bb775b51bc021b83> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:50548997431d5a00ac7c943958e02bebab536429d84e9127c24eb4aa48a9a01a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:5ec5c870353c12a3faac9ddcbc63c10eb61655f8cc64cecec9361b70b07c1e04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:a43470e3bc3ae2a2a835bd00ff8aa1914a7d6425e466ac12bb104ba6e186b6fc> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:6cf0c0e715d7f565e0831a0c5c3f423891b2d1f4483f5aa762e6c7cddc91e5bd> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:fefdaa7068ca1f7d0a8b9a6a9d24892ce2dc608259120a4354cee00d9710b617> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:77d19d7f05afa9065628cc5866518e76a5a40ab86a7363b0d4f0f26ad4e96307> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c82746c783811e7eefc7ab4fa33783a2b114914235775ceb0e5131249ef23705> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:990722bc020a812b8e8e7a4c8085f9dc696d0083908ab859bd3da3b8b43d0c04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:2149da38ee2c1570aaaa2914b3ce832557d48ee72cd30d66d262569b5e8fca01> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e258ef683e925f88f95c54028481702a0392b5deba9b0ca77da8e3f70442a78e> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:19efffbf399e4232043ce8d3764db470330d8c41d4ebb94e5e642c61d44a209e> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:a432f3e27221dfeb745dc38475bf1967e05bb2c97d6d19c56d3501bc1626687c> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:ca9ec95952a82638ce44749985236b7e7665ae99fe6949ed95198a3e889384ae> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:5722f44516f8460b0130aa0f2eebc2be630d22b7d512243c8084269bff1cb1d6> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:27f872f9e72197e1dc8a0009fcb258e339b6c29697ad2a0ff62489b9e27cd372> .
+
+<urn:x-cartovisor:fdo:sha256:aae6c3a3cdb4077b23c3cd28a64fa5436d4fe05f94ff2db828e5f8337473d5bf> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:percepcion-vs-verdad" ; rdfs:label "Comparación de PE1 y PE2 estimados con su valor verdadero en la simulación (sólo anexo técnico)."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07b_percepcion.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:96569dd04ddbdd86f6c8ff3a8a4b3d91b070adb77d0f2091f133ec73544b3da6> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cac01d6853d6c2351b790bfd90ab9066fd25dd30d398ec9f18be2e7089508c5c> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b139d3eddf7373bb3194474ed6d215d1c9afe07d829bdb143f5c1feeb5146dc> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:9f08ef88d8ffbc4d3328eae560892fdae520e57c5c2709ff29d66795917ea6f6> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:prueba-p1" ; rdfs:label "P1 APROBADA: Si el programa funciona, el método lo detecta con el tamaño esperado."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e09_envolver.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b> .
+
+<urn:x-cartovisor:fdo:sha256:fec18f29dd4528261fc9273e1b61aed343aeaf87cf4f6825f9ab85278fefc416> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:prueba-p2" ; rdfs:label "P2 APROBADA: Antes del programa, los corredores elegidos y los de comparación evolucionaban igual: la comparación es justa."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e09_envolver.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b> .
+
+<urn:x-cartovisor:fdo:sha256:1296bedc2cef2167eb72bf1835e89335ac3cb3c5744a5c937686983e7c5129a3> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:prueba-p3" ; rdfs:label "P3 APROBADA: El margen de error contiene el efecto verdadero de la simulación."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e09_envolver.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b> .
+
+<urn:x-cartovisor:fdo:sha256:a23d08f88297dff67168d42eb5d9d583f6af7a4bb3060e0864b68b335344b17e> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:prueba-p4" ; rdfs:label "P4 FALLIDA: El aumento en calles vecinas ya se distinguía claramente en el seguimiento 3."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e09_envolver.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b> .
+
+<urn:x-cartovisor:fdo:sha256:a95e950b521bc722b96e6a6e3a2c86a08954b2c0fb86538b3395cec6297cdede> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:prueba-p5" ; rdfs:label "P5 APROBADA: Si el programa no hiciera nada, el método no inventaría un efecto."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e09_envolver.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b> .
+
+<urn:x-cartovisor:fdo:sha256:f809c2c068c97ff00a170f6455e1058027606ccb883dc2596d7c8d20a28e9ee7> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:prueba-p6" ; rdfs:label "P6 APROBADA: Comparar directamente los corredores elegidos con el resto se equivoca mucho más que el método preregistrado."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e09_envolver.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b> .
+
+<urn:x-cartovisor:fdo:sha256:71cd7736483fcd088852bbeaeb6b57c2fcbcdd2174218372e841a73e880987ed> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:prueba-p7" ; rdfs:label "P7 APROBADA: El error del método fue menor a 5 puntos aunque algunos corredores no funcionaron."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e09_envolver.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b> .
+
+<urn:x-cartovisor:fdo:sha256:6287ce2a03ee77969250f9d5da1688fdabc0872804b718a53576363fa6869420> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:prueba-p8" ; rdfs:label "P8 APROBADA: Después del ajuste a calles vecinas, el desplazamiento dejó de distinguirse de cero."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e09_envolver.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b> .
+
+<urn:x-cartovisor:fdo:sha256:a26ab240be23579530f1fa8cc44eaf67682114d6f585098ef01def985cd69f44> a prov:Entity ; dct:identifier "cartovisor:PS:r03:prueba:prueba-p9" ; rdfs:label "P9 APROBADA: Más gente camina por los corredores: el mecanismo que supone el programa se observa."@es ; tlali:tipo "prueba" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e09_envolver.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4757608fe6d3cd49fddd18327e26f4bdc7d5f32686f1a92605e48df1d659f6a5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:e2933b6a234cf9c7a2a87ac54e2cc98622555145bb67c4447970a527326a480d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:03167f189ac95b8a4bc746ba325130b217d425d859f12b611e6fc5d9fc7ec03b> .
+
+<urn:x-cartovisor:fdo:sha256:a84a1c21da1b8fef00875eca1f83100b823b322f6401d6398d6c15b29b744f69> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:aprendizajes" ; rdfs:label "Cuatro aprendizajes de la política: A1 La obra hay que revisarla a tiempo; A2 El robo se mueve a la vuelta de la esquina; A3 Hay que darle tiempo y compararlo bien; A4 Sentirse seguro no va al ritmo de estar seguro."@es ; tlali:tipo "resultado" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07c_aprendizajes_y_voz.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:21d67543550128e0c78f02f9d9ef0dac63ff016f1506850fed2836aa4c8d72a7> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:04d2bd1c24500a3859babfce7d6dc584b8b13d622de9b78cbdcf1201528d8979> .
+
+<urn:x-cartovisor:fdo:sha256:e9619771f27e5e9cb01184367ce1efd4193c07784414b8771ae283ac7226a9bb> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:asociacion-p-trees-robos" ; rdfs:label "En los datos reales 2022-2023, un cuadro con más probabilidad de árboles (1 desviación estándar, DE, por encima del promedio) registra en promedio +6.7% carpetas de robo a transeúnte que otro de la misma alcaldía con igual entorno construido, acceso a Metro y mercados y elevación; el intervalo de co"@es ; tlali:tipo "resultado" ; tlali:dataKind "real" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e04_analizar_real.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:234fada32be63146573642e3db99bbff2389c3108fe3d0e28802cb5623945619> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:d321ee61f6ecb67f3ee80a8305d6c71fb8ecdaddc42c30f4bb775b51bc021b83> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:58d05b4e9d2b1651ab1cdfc52f54e4b528c7ee1f7ed70dd31f685decb558f355> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:b8f9e8fbc3e53499aad22d8dd7c6f5339464a50dbed5316da3cf2260c3f24a96> .
+
+<urn:x-cartovisor:fdo:sha256:21d67543550128e0c78f02f9d9ef0dac63ff016f1506850fed2836aa4c8d72a7> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:decisiones-y-aprendizajes" ; rdfs:label "Bitácora de decisiones por corte (ARRANCAR → CONTINUAR CON MONITOREO Y CORREGIR OBRA → CONTINUAR Y CORREGIR OBRA → AJUSTAR → CONTINUAR → ESCALAR CON CONDICIONES) y 8 aprendizajes candidatos (e07c elige los 4 finales)."@es ; tlali:tipo "resultado" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07_evaluar.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:c9fb56bbf3d03c4d80f21066b03a51a7ea23b34c2e75c4d1bf0f86cf56a77046> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:efecto-por-geometria" ; rdfs:label "El mismo programa se ve distinto según cómo se divida la ciudad: fuerte en el corredor, diluido en la alcaldía."@es ; tlali:tipo "resultado" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07_evaluar.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:efecto-programa-final" ; rdfs:label "Al final (mes +48), el programa redujo 26.3% los robos en los corredores (IC90 -31.3 a -21.2); robos evitados netos 598."@es ; tlali:tipo "resultado" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07_evaluar.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7887260386bd5d3f749a6cb027b18aa8dea8194fb56165b527a5c405775c42a1> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:encuesta-percepcion-observada" ; rdfs:label "Encuesta simulada: 6 olas × 229 corredores (30 del programa y 199 de comparación) × 50 personas = 68,700 respuestas."@es ; tlali:tipo "resultado" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e06b_encuesta.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7b0168fb121c4e4cd8b6bd277caff65e40633ce8596b6300a77fad67fdda742b> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1e62076c8daa4279eb4ddeb424b875dfc95f2496a4ca61fd4eb02c8f8829149d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:5203de9000acde3ce44eb058dbac739ce732d542041173acaede94bfd6059c99> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42> .
+
+<urn:x-cartovisor:fdo:sha256:cac01d6853d6c2351b790bfd90ab9066fd25dd30d398ec9f18be2e7089508c5c> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:encuesta-verdad" ; rdfs:label "Probabilidades verdaderas de la encuesta simulada, con y sin programa (sólo para validar el método)."@es ; tlali:tipo "resultado" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e06b_encuesta.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:7b0168fb121c4e4cd8b6bd277caff65e40633ce8596b6300a77fad67fdda742b> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:5203de9000acde3ce44eb058dbac739ce732d542041173acaede94bfd6059c99> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42> .
+
+<urn:x-cartovisor:fdo:sha256:12d7711f97fbd832dc91582ac02bd4aaacc6c7ee1a78ec6f7d16e2bace4bca8f> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:panel-sintetico-observado" ; rdfs:label "Datos simulados que observaría la evaluación: robos por cuadro y mes (73 meses), aforo peatonal por corredor y mes, y el registro de obra (inspecciones, fallas y reparaciones), para 4 escenarios y 2 formas de asignación."@es ; tlali:tipo "resultado" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e06_simular.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:52757b5f11dfc5b9d1b4059b4de695e66d3ab5bc40dc52259a0b3a0966add45b> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:percepcion-por-corte" ; rdfs:label "Al final (mes +48), la proporción de personas que se sienten seguras de noche en los corredores del programa cambió +15.8 puntos (IC90 +10.9 a +20.8) y la de quienes evitan la calle de noche -18.4 puntos (IC90 -21.7 a -15.0), frente a lo esperado sin programa."@es ; tlali:tipo "resultado" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07b_percepcion.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:96569dd04ddbdd86f6c8ff3a8a4b3d91b070adb77d0f2091f133ec73544b3da6> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:6d23db056be8ad2664164f996cf18e9ac7c0e74576eaef471666c97824411e7d> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:c08b9a8159b99f04f8b82b136e08e8d6d9da8fe274cefbada58cd4f34edbf5e8> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:1b139d3eddf7373bb3194474ed6d215d1c9afe07d829bdb143f5c1feeb5146dc> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:937dc75b8ed66b178d11be8c9c5203cdfb3b1d67d9d183cd26aa666c8a55fb84> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:verdad-sintetica" ; rdfs:label "Verdad de la simulación (robos y aforo sin programa, efecto por corredor y desplazados). Sólo la usa la validación del método en el anexo técnico."@es ; tlali:tipo "resultado" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e06_simular.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:52757b5f11dfc5b9d1b4059b4de695e66d3ab5bc40dc52259a0b3a0966add45b> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:31d5e50e4f37e38c185c0f99ccfbba88672bdf31ace7582650d0335f28184e42> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:0f10f239ac554c755c49c595c25952378ffc46f13d6a562bd4ecbf1ee091d9d2> .
+
+<urn:x-cartovisor:fdo:sha256:becc3f3de541dae8a59959e056c8b66ac12158d263a54f6d4d2880468511088f> a prov:Entity ; dct:identifier "cartovisor:PS:r03:resultado:voz-ciudadana-agregado" ; rdfs:label "Valoración ciudadana simulada (600 respuestas): qué tanto los resultados del programa reflejan las necesidades de la gente, por dimensión y perfil."@es ; tlali:tipo "resultado" ; tlali:dataKind "synthetic" ; tlali:release "PS_r03" ;
+  prov:wasGeneratedBy <https://w3id.org/tlali/ps_r03/actividad/e07c_aprendizajes_y_voz.py> ; dct:license "ver fuentes" ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:21d67543550128e0c78f02f9d9ef0dac63ff016f1506850fed2836aa4c8d72a7> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:cc48bf163599e528e77a4eb28a59fb90123192a2a0ab4723d938e00355184dd4> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:4d60630246079c95aba764b744d9382ed3dc4e0988a0adbd7992fd17846f2b04> ;
+  prov:wasDerivedFrom <urn:x-cartovisor:fdo:sha256:04d2bd1c24500a3859babfce7d6dc584b8b13d622de9b78cbdcf1201528d8979> .

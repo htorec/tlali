@@ -1,0 +1,593 @@
+{
+  "campos": [
+    {
+      "campo_origen": "FID_1",
+      "campo_entrega": "fid_1",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "FID_1",
+          "definicion": "Identificador",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC6",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "FID_1",
+            "Descripción de Campo": "Identificador",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "cve_ent",
+      "campo_entrega": "cve_ent",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "cve_ent",
+          "definicion": "Clave de la entidad",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC7",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "cve_ent",
+            "Descripción de Campo": "Clave de la entidad",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener dos dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "alcaldia",
+      "campo_entrega": "alcaldia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "alcaldia",
+          "definicion": "Alcaldía",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC8",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "alcaldia",
+            "Descripción de Campo": "Alcaldía",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Municipal, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI.",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "cve_col",
+      "campo_entrega": "cve_col",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "cve_col",
+          "definicion": "Clave de la colonia",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC9",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "cve_col",
+            "Descripción de Campo": "Clave de la colonia",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "Claves de las Unidades Territoriales apartir del Instituto Electoral de la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener cinco dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "colonia",
+      "campo_entrega": "colonia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "colonia",
+          "definicion": "Colonia",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC10",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "colonia",
+            "Descripción de Campo": "Colonia",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Instituto Electoral de la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Catalogo de Unidades Territoriales apartir del Instituto Electoral de la Ciudad de México",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VivHab2010",
+      "campo_entrega": "vivhab2010",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VivHab2010",
+          "definicion": "Viviendas habitadas 2010",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC11",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "VivHab2010",
+            "Descripción de Campo": "Viviendas habitadas 2010",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Información apartir del Censo de Población y Vivienda 2010",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "VivHab2020",
+      "campo_entrega": "vivhab2020",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "VivHab2020",
+          "definicion": "Viviendas habitadas 2020",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC12",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "VivHab2020",
+            "Descripción de Campo": "Viviendas habitadas 2020",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Información apartir del Censo de Población y Vivienda 2020",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "Area_ha",
+      "campo_entrega": "area_ha",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "Area_ha",
+          "definicion": "Área en hectareas",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC13",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "Area_ha",
+            "Descripción de Campo": "Área en hectareas",
+            "Tipo de dato": "Número con decimales",
+            "Rango o valores que permite el campo": "",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "DenViv10",
+      "campo_entrega": "denviv10",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "DenViv10",
+          "definicion": "Densidad de viviendas 2010",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC14",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "DenViv10",
+            "Descripción de Campo": "Densidad de viviendas 2010",
+            "Tipo de dato": "Número con decimales",
+            "Rango o valores que permite el campo": "Información apartir del Censo de Población y Vivienda 2010",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "Densidad",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "DenViv20",
+      "campo_entrega": "denviv20",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "DenViv20",
+          "definicion": "Densidad de viviendas 2010",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC15",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "DenViv20",
+            "Descripción de Campo": "Densidad de viviendas 2010",
+            "Tipo de dato": "Número con decimales",
+            "Rango o valores que permite el campo": "Información apartir del Censo de Población y Vivienda 2020",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "Densidad",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "Sum_TotHog",
+      "campo_entrega": "sum_tothog",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "Sum_TotHog",
+          "definicion": "Suma del total de hogares",
+          "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC16",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+            "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+            "Etiqueta del campo o variable (atributo)": "Sum_TotHog",
+            "Descripción de Campo": "Suma del total de hogares",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Información apartir del Censo de Población y Vivienda 2020",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "FID_1",
+      "definicion": "Identificador",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC6",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "FID_1",
+        "Descripción de Campo": "Identificador",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "cve_ent",
+      "definicion": "Clave de la entidad",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC7",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "cve_ent",
+        "Descripción de Campo": "Clave de la entidad",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener dos dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "alcaldia",
+      "definicion": "Alcaldía",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC8",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "alcaldia",
+        "Descripción de Campo": "Alcaldía",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Municipal, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI.",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "cve_col",
+      "definicion": "Clave de la colonia",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC9",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "cve_col",
+        "Descripción de Campo": "Clave de la colonia",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de las Unidades Territoriales apartir del Instituto Electoral de la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener cinco dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "colonia",
+      "definicion": "Colonia",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC10",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "colonia",
+        "Descripción de Campo": "Colonia",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Instituto Electoral de la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Catalogo de Unidades Territoriales apartir del Instituto Electoral de la Ciudad de México",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VivHab2010",
+      "definicion": "Viviendas habitadas 2010",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC11",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "VivHab2010",
+        "Descripción de Campo": "Viviendas habitadas 2010",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Información apartir del Censo de Población y Vivienda 2010",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "VivHab2020",
+      "definicion": "Viviendas habitadas 2020",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC12",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "VivHab2020",
+        "Descripción de Campo": "Viviendas habitadas 2020",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Información apartir del Censo de Población y Vivienda 2020",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "Area_ha",
+      "definicion": "Área en hectareas",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC13",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "Area_ha",
+        "Descripción de Campo": "Área en hectareas",
+        "Tipo de dato": "Número con decimales",
+        "Rango o valores que permite el campo": "",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "DenViv10",
+      "definicion": "Densidad de viviendas 2010",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC14",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "DenViv10",
+        "Descripción de Campo": "Densidad de viviendas 2010",
+        "Tipo de dato": "Número con decimales",
+        "Rango o valores que permite el campo": "Información apartir del Censo de Población y Vivienda 2010",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "Densidad",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "DenViv20",
+      "definicion": "Densidad de viviendas 2010",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC15",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "DenViv20",
+        "Descripción de Campo": "Densidad de viviendas 2010",
+        "Tipo de dato": "Número con decimales",
+        "Rango o valores que permite el campo": "Información apartir del Censo de Población y Vivienda 2020",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "Densidad",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "Sum_TotHog",
+      "definicion": "Suma del total de hogares",
+      "documento": "entradas/C2-001/c6fc3c68-106d-43a5-afb3-dedf5c17c801.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "hogares_colonia_2010_sinsc_vxdBoC16",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Total de hogares por colonia",
+        "Descripción de capa": "Total de Hogares por colonia de la Ciudad de México",
+        "Etiqueta del campo o variable (atributo)": "Sum_TotHog",
+        "Descripción de Campo": "Suma del total de hogares",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Información apartir del Censo de Población y Vivienda 2020",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

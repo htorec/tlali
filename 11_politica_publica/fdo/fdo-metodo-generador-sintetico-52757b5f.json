@@ -1,0 +1,121 @@
+{
+  "tipo": "metodo",
+  "nombre": "generador_sintetico",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e06_simular.py",
+      "sha256": "2ae187b70d48c724085da2f724a32a2bbf3016540b42b2d0579555cbe5db2461"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-resultado-asociacion-p-trees-robos-e9619771",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-codigo-e06-simular-py-31d5e50e",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Generador de datos simulados sobre la geografía real: produce, mes a mes, los robos, el aforo peatonal y el registro de obra con y sin programa, incluidas fallas de obra, reparaciones, desplazamiento y la regla de ajuste.",
+  "experto": "Y0~Poisson(mu0*Gamma); mu0 calibrado con robos reales y NB real; meses -24..48; escenarios ['nulo', 'beneficio', 'adverso', 'interferencia']; fallas {'fraccion_con_falla_inicial': 0.2, 'fraccion_sin_efecto_permanente': 0.05, 'inspeccion_meses_tras_entrada': 6, 'reparacion_meses_tras_inspeccion': 3, 'nota': 'La falla de obra la observa el monitoreo (G3). Los corredores con falla se reparan; en una parte la reparación no funciona y quedan sin efecto.'}; regla RD2 en ciclo cerrado (revisa con lo observado en los meses [24, 36]); aforo peatonal log-normal. Parámetros: {'a_gamma': 0.3, 'k_contraccion_meses': 12.0, 'tendencia_anual': -0.05, 'semilla': 20261126, 'meses': [-24, 48], 'escenarios': {'nulo': {'efecto_directo': 0.0, 'desplazamiento': 0.0, 'efecto_peatonal': 0.0}, 'beneficio': {'efecto_directo': -0.25, 'desplazamiento': 0.0, 'efecto_peatonal': 0.15}, 'adverso': {'efecto_directo': 0.1, 'desplazamiento': 0.0, 'efecto_peatonal': -0.05}, 'interferencia': {'efecto_directo': -0.25, 'desplazamiento': 0.6, 'efecto_peatonal': 0.15}}, 'implementacion': {'fraccion_con_falla_inicial': 0.2, 'fraccion_sin_efecto_permanente': 0.05, 'inspeccion_meses_tras_entrada': 6, 'reparacion_meses_tras_inspeccion': 3, 'nota': 'La falla de obra la observa el monitoreo (G3). Los corredores con falla se reparan; en una parte la reparación no funciona y quedan sin efecto.'}, 'rampa_meses': 9, 'regla_RD2': {'cortes': ['seguimiento_3', 'seguimiento_4'], 'condicion': 'D1 (efecto estimado en calles vecinas 0-500 m) >= +3% o el límite inferior de su IC 90% > 0', 'accion': 'Extender iluminación y mantenimiento a las calles vecinas (0-250 m) de los 30 corredores', 'meses_preparacion': 3, 'rampa_meses': 6, 'reduccion_desplazamiento': 0.75}, 'heterogeneidad': 'x1.5 cerca de Metro (<=400 m), x0.5 resto, normalizado sobre corredores efectivos', 'aforo': 'log-normal: log(1500) + 0.6 z(p_built) - 0.45 z(log dist_metro) + 0.2 [nodo Metro] + N(0, 0.35) por corredor + N(0, 0.06) por mes; estacionalidad supuesta; +1%/año'}",
+  "indicador": null,
+  "implicacion": "Permite calificar a los estimadores contra una verdad conocida y mostrar cómo la evaluación alimenta decisiones.",
+  "limites": "TODO lo producido por este generador es SIMULADO. Tendencia, sobredispersión, heterogeneidad, fallas, aforos y desplazamiento son supuestos. No es un modelo criminológico validado.",
+  "padres": [
+    "fdo-poligonos-asignacion-corredores-1e62076c",
+    "fdo-resultado-asociacion-p-trees-robos-e9619771",
+    "fdo-armonizacion-celdas-covariables-300m-234fada3",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+    "fdo-codigo-e06-simular-py-31d5e50e",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-poligonos-asignacion-corredores-1e62076c.json",
+    "fdo-resultado-asociacion-p-trees-robos-e9619771.json",
+    "fdo-armonizacion-celdas-covariables-300m-234fada3.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81.json",
+    "fdo-codigo-e06-simular-py-31d5e50e.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "verdad/parametros_generador.json",
+      "sha256": "a4562a15d0a936046a7326592da55b2878e7a48c1499703597db823b84d43f21",
+      "bytes": 1668
+    }
+  ],
+  "parametros": {
+    "a_gamma": 0.3,
+    "k_contraccion_meses": 12.0,
+    "tendencia_anual": -0.05,
+    "semilla": 20261126,
+    "meses": [
+      -24,
+      48
+    ],
+    "escenarios": {
+      "nulo": {
+        "efecto_directo": 0.0,
+        "desplazamiento": 0.0,
+        "efecto_peatonal": 0.0
+      },
+      "beneficio": {
+        "efecto_directo": -0.25,
+        "desplazamiento": 0.0,
+        "efecto_peatonal": 0.15
+      },
+      "adverso": {
+        "efecto_directo": 0.1,
+        "desplazamiento": 0.0,
+        "efecto_peatonal": -0.05
+      },
+      "interferencia": {
+        "efecto_directo": -0.25,
+        "desplazamiento": 0.6,
+        "efecto_peatonal": 0.15
+      }
+    },
+    "implementacion": {
+      "fraccion_con_falla_inicial": 0.2,
+      "fraccion_sin_efecto_permanente": 0.05,
+      "inspeccion_meses_tras_entrada": 6,
+      "reparacion_meses_tras_inspeccion": 3,
+      "nota": "La falla de obra la observa el monitoreo (G3). Los corredores con falla se reparan; en una parte la reparación no funciona y quedan sin efecto."
+    },
+    "rampa_meses": 9,
+    "regla_RD2": {
+      "cortes": [
+        "seguimiento_3",
+        "seguimiento_4"
+      ],
+      "condicion": "D1 (efecto estimado en calles vecinas 0-500 m) >= +3% o el límite inferior de su IC 90% > 0",
+      "accion": "Extender iluminación y mantenimiento a las calles vecinas (0-250 m) de los 30 corredores",
+      "meses_preparacion": 3,
+      "rampa_meses": 6,
+      "reduccion_desplazamiento": 0.75
+    },
+    "heterogeneidad": "x1.5 cerca de Metro (<=400 m), x0.5 resto, normalizado sobre corredores efectivos",
+    "aforo": "log-normal: log(1500) + 0.6 z(p_built) - 0.45 z(log dist_metro) + 0.2 [nodo Metro] + N(0, 0.35) por corredor + N(0, 0.06) por mes; estacionalidad supuesta; +1%/año"
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:27-06:00",
+  "fdo_id": "fdo-metodo-generador-sintetico-52757b5f",
+  "id": "cartovisor:PS:r03:metodo:generador-sintetico",
+  "pid": "urn:x-cartovisor:fdo:sha256:52757b5f11dfc5b9d1b4059b4de695e66d3ab5bc40dc52259a0b3a0966add45b",
+  "huella": "52757b5f11dfc5b9d1b4059b4de695e66d3ab5bc40dc52259a0b3a0966add45b"
+}

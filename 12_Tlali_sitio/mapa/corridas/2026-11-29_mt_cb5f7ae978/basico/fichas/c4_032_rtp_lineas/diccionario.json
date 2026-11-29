@@ -1,0 +1,482 @@
+{
+  "campos": [
+    {
+      "campo_origen": "NOMBRE",
+      "campo_entrega": "nombre",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NOMBRE",
+          "definicion": "Es el nombre de la ruta",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "NOMBRE",
+            "Descripción": "Es el nombre de la ruta"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "SISTEMA",
+      "campo_entrega": "sistema",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "SISTEMA",
+          "definicion": "Es el Sistema de Transporte Público",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "SISTEMA",
+            "Descripción": "Es el Sistema de Transporte Público"
+          }
+        },
+        {
+          "campo": "SISTEMA",
+          "definicion": "Es el Sistema de Transporte Público",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP paradas",
+          "declaraciones": {
+            "Campo": "SISTEMA",
+            "Descripción": "Es el Sistema de Transporte Público"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "RUTA",
+      "campo_entrega": "ruta",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "RUTA",
+          "definicion": "Es la clave del conjunto de vías y paradas por las que circulan las unidades para unir un punto de salida y otro de llegada teniendo un recorrido definido",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "RUTA",
+            "Descripción": "Es la clave del conjunto de vías y paradas por las que circulan las unidades para unir un punto de salida y otro de llegada teniendo un recorrido definido"
+          }
+        },
+        {
+          "campo": "RUTA",
+          "definicion": "Es la clave del conjunto de vías y paradas por las que circulan las unidades para unir un punto de salida y otro de llegada teniendo un recorrido definido",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP paradas",
+          "declaraciones": {
+            "Campo": "RUTA",
+            "Descripción": "Es la clave del conjunto de vías y paradas por las que circulan las unidades para unir un punto de salida y otro de llegada teniendo un recorrido definido"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "MODULO",
+      "campo_entrega": "modulo",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "MODULO",
+          "definicion": "Es el número de unidad operativa y administrativa que brinda mantenimiendo preventivo y/o correctivo a la Red de Transporte de Pasajeros ",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "MODULO",
+            "Descripción": "Es el número de unidad operativa y administrativa que brinda mantenimiendo preventivo y/o correctivo a la Red de Transporte de Pasajeros "
+          }
+        },
+        {
+          "campo": "MODULO",
+          "definicion": "Es el número de unidad operativa y administrativa que brinda mantenimiendo preventivo y/o correctivo a la Red de Transporte de Pasajeros ",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP paradas",
+          "declaraciones": {
+            "Campo": "MODULO",
+            "Descripción": "Es el número de unidad operativa y administrativa que brinda mantenimiendo preventivo y/o correctivo a la Red de Transporte de Pasajeros "
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ORIGEN",
+      "campo_entrega": "origen",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ORIGEN",
+          "definicion": "Es el nombre del lugar donde inicia el recorrido",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "ORIGEN",
+            "Descripción": "Es el nombre del lugar donde inicia el recorrido"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "DESTINO",
+      "campo_entrega": "destino",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "DESTINO",
+          "definicion": "Es el nombre del lugar donde termina el recorrido",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "DESTINO",
+            "Descripción": "Es el nombre del lugar donde termina el recorrido"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ORDINARIO",
+      "campo_entrega": "ordinario",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ORDINARIO",
+          "definicion": "Es un tipo de servicio dentro del horario normal, con nomenclaturas y asignación propia de unidades, se respeta el origen destino a lo largo de la jornada: Sí/No",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "ORDINARIO",
+            "Descripción": "Es un tipo de servicio dentro del horario normal, con nomenclaturas y asignación propia de unidades, se respeta el origen destino a lo largo de la jornada: Sí/No"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ATENEA",
+      "campo_entrega": "atenea",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ATENEA",
+          "definicion": "Es un tipo de servicio exclusivo para mujeres (se permite adultos mayores y a niños y niñas): Sí/No",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "ATENEA",
+            "Descripción": "Es un tipo de servicio exclusivo para mujeres (se permite adultos mayores y a niños y niñas): Sí/No"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "EXPRESO",
+      "campo_entrega": "expreso",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "EXPRESO",
+          "definicion": "Es un tipo de servicio de transporte con menos número de paradas al servicio ordinario, que agiliza los recorridos: Sí/No",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "EXPRESO",
+            "Descripción": "Es un tipo de servicio de transporte con menos número de paradas al servicio ordinario, que agiliza los recorridos: Sí/No"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ECOBUS",
+      "campo_entrega": "ecobus",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ECOBUS",
+          "definicion": "Es un tipo de servicio en el que el autobús recorre una ruta verde: Sí/No",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "ECOBUS",
+            "Descripción": "Es un tipo de servicio en el que el autobús recorre una ruta verde: Sí/No"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "EXPRESO_DI",
+      "campo_entrega": "expreso_di",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [],
+      "estado": "sin_definicion_oficial_coincidente"
+    },
+    {
+      "campo_origen": "NOCHEBUS",
+      "campo_entrega": "nochebus",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NOCHEBUS",
+          "definicion": "Es un tipo de servicio nocturno que opera de 12 de la noche a 5 de la mañana: Sí/No",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "NOCHEBUS",
+            "Descripción": "Es un tipo de servicio nocturno que opera de 12 de la noche a 5 de la mañana: Sí/No"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ESTATUS",
+      "campo_entrega": "estatus",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ESTATUS",
+          "definicion": "Es el estado que guarda la ruta: activa, suspendida o temporal",
+          "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+          "hoja": "RTP rutas",
+          "declaraciones": {
+            "Campo": "ESTATUS",
+            "Descripción": "Es el estado que guarda la ruta: activa, suspendida o temporal"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "SISTEMA",
+      "definicion": "Es el Sistema de Transporte Público",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "SISTEMA",
+        "Descripción": "Es el Sistema de Transporte Público"
+      }
+    },
+    {
+      "campo": "RUTA",
+      "definicion": "Es la clave del conjunto de vías y paradas por las que circulan las unidades para unir un punto de salida y otro de llegada teniendo un recorrido definido",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "RUTA",
+        "Descripción": "Es la clave del conjunto de vías y paradas por las que circulan las unidades para unir un punto de salida y otro de llegada teniendo un recorrido definido"
+      }
+    },
+    {
+      "campo": "NOMBRE",
+      "definicion": "Es el nombre de la ruta",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "NOMBRE",
+        "Descripción": "Es el nombre de la ruta"
+      }
+    },
+    {
+      "campo": "MODULO",
+      "definicion": "Es el número de unidad operativa y administrativa que brinda mantenimiendo preventivo y/o correctivo a la Red de Transporte de Pasajeros ",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "MODULO",
+        "Descripción": "Es el número de unidad operativa y administrativa que brinda mantenimiendo preventivo y/o correctivo a la Red de Transporte de Pasajeros "
+      }
+    },
+    {
+      "campo": "ORIGEN",
+      "definicion": "Es el nombre del lugar donde inicia el recorrido",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "ORIGEN",
+        "Descripción": "Es el nombre del lugar donde inicia el recorrido"
+      }
+    },
+    {
+      "campo": "DESTINO",
+      "definicion": "Es el nombre del lugar donde termina el recorrido",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "DESTINO",
+        "Descripción": "Es el nombre del lugar donde termina el recorrido"
+      }
+    },
+    {
+      "campo": "ORDINARIO",
+      "definicion": "Es un tipo de servicio dentro del horario normal, con nomenclaturas y asignación propia de unidades, se respeta el origen destino a lo largo de la jornada: Sí/No",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "ORDINARIO",
+        "Descripción": "Es un tipo de servicio dentro del horario normal, con nomenclaturas y asignación propia de unidades, se respeta el origen destino a lo largo de la jornada: Sí/No"
+      }
+    },
+    {
+      "campo": "ATENEA",
+      "definicion": "Es un tipo de servicio exclusivo para mujeres (se permite adultos mayores y a niños y niñas): Sí/No",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "ATENEA",
+        "Descripción": "Es un tipo de servicio exclusivo para mujeres (se permite adultos mayores y a niños y niñas): Sí/No"
+      }
+    },
+    {
+      "campo": "EXPRESO",
+      "definicion": "Es un tipo de servicio de transporte con menos número de paradas al servicio ordinario, que agiliza los recorridos: Sí/No",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "EXPRESO",
+        "Descripción": "Es un tipo de servicio de transporte con menos número de paradas al servicio ordinario, que agiliza los recorridos: Sí/No"
+      }
+    },
+    {
+      "campo": "ECOBUS",
+      "definicion": "Es un tipo de servicio en el que el autobús recorre una ruta verde: Sí/No",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "ECOBUS",
+        "Descripción": "Es un tipo de servicio en el que el autobús recorre una ruta verde: Sí/No"
+      }
+    },
+    {
+      "campo": "EXPRESP_DI",
+      "definicion": "Es un tipo de servicio expreso directo: Sí/No",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "EXPRESP_DI",
+        "Descripción": "Es un tipo de servicio expreso directo: Sí/No"
+      }
+    },
+    {
+      "campo": "NOCHEBUS",
+      "definicion": "Es un tipo de servicio nocturno que opera de 12 de la noche a 5 de la mañana: Sí/No",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "NOCHEBUS",
+        "Descripción": "Es un tipo de servicio nocturno que opera de 12 de la noche a 5 de la mañana: Sí/No"
+      }
+    },
+    {
+      "campo": "ESTATUS",
+      "definicion": "Es el estado que guarda la ruta: activa, suspendida o temporal",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP rutas",
+      "declaraciones": {
+        "Campo": "ESTATUS",
+        "Descripción": "Es el estado que guarda la ruta: activa, suspendida o temporal"
+      }
+    },
+    {
+      "campo": "SISTEMA",
+      "definicion": "Es el Sistema de Transporte Público",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP paradas",
+      "declaraciones": {
+        "Campo": "SISTEMA",
+        "Descripción": "Es el Sistema de Transporte Público"
+      }
+    },
+    {
+      "campo": "MODULO",
+      "definicion": "Es el número de unidad operativa y administrativa que brinda mantenimiendo preventivo y/o correctivo a la Red de Transporte de Pasajeros ",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP paradas",
+      "declaraciones": {
+        "Campo": "MODULO",
+        "Descripción": "Es el número de unidad operativa y administrativa que brinda mantenimiendo preventivo y/o correctivo a la Red de Transporte de Pasajeros "
+      }
+    },
+    {
+      "campo": "RUTA",
+      "definicion": "Es la clave del conjunto de vías y paradas por las que circulan las unidades para unir un punto de salida y otro de llegada teniendo un recorrido definido",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP paradas",
+      "declaraciones": {
+        "Campo": "RUTA",
+        "Descripción": "Es la clave del conjunto de vías y paradas por las que circulan las unidades para unir un punto de salida y otro de llegada teniendo un recorrido definido"
+      }
+    },
+    {
+      "campo": "ORIG_DEST",
+      "definicion": "Es el nombre del lugar del origen del recorrido y el destino",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP paradas",
+      "declaraciones": {
+        "Campo": "ORIG_DEST",
+        "Descripción": "Es el nombre del lugar del origen del recorrido y el destino"
+      }
+    },
+    {
+      "campo": "MODALIDAD",
+      "definicion": "Es el tipo de servicio que se ofrece: Ordinario, Atenea, Expreso, Ecobús, Nochebús.",
+      "documento": "entradas/C4-032/76f8b52b-1b21-4bc7-b667-936195850a5d.xlsx",
+      "hoja": "RTP paradas",
+      "declaraciones": {
+        "Campo": "MODALIDAD",
+        "Descripción": "Es el tipo de servicio que se ofrece: Ordinario, Atenea, Expreso, Ecobús, Nochebús."
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

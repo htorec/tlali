@@ -1,0 +1,48 @@
+{
+  "tipo": "codigo",
+  "nombre": "e06b_encuesta.py",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e00_codigo.py",
+      "sha256": "76420a443b1089f22a2ee132812955d6259307c46c7b16cacc721ba2fbabe086"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": []
+  },
+  "simple": "Código «codigo/pipeline/e06b_encuesta.py»: e06b_encuesta.py · GENERADOR SINTÉTICO de la encuesta de percepción de seguridad (PS_r03).",
+  "experto": "141 líneas; SHA-256 a09e495309c401b00bdc54255eb17e950f40d01a99dc4eb9f83b3174ebc09185; copia en codigo_usado/codigo/pipeline/e06b_encuesta.py.",
+  "indicador": null,
+  "implicacion": "Cada objeto que produce este archivo lo enlaza como padre: si el código cambia, cambia su huella y la de todo lo que depende de él.",
+  "limites": "La huella identifica la versión exacta del código; no prueba que sea correcto (eso lo hacen las pruebas falsables y la batería).",
+  "padres": [],
+  "padres_json": [],
+  "salidas": [
+    {
+      "ruta": "codigo_usado/codigo/pipeline/e06b_encuesta.py",
+      "sha256": "a09e495309c401b00bdc54255eb17e950f40d01a99dc4eb9f83b3174ebc09185",
+      "bytes": 9796
+    }
+  ],
+  "parametros": {
+    "ruta": "codigo/pipeline/e06b_encuesta.py",
+    "lineas": 141
+  },
+  "prueba_falsable": null,
+  "acceso": "abierto",
+  "licencia": "MIT (código del equipo Tlali)",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:18-06:00",
+  "fdo_id": "fdo-codigo-e06b-encuesta-py-5203de90",
+  "id": "cartovisor:PS:r03:codigo:e06b-encuesta-py",
+  "pid": "urn:x-cartovisor:fdo:sha256:5203de9000acde3ce44eb058dbac739ce732d542041173acaede94bfd6059c99",
+  "huella": "5203de9000acde3ce44eb058dbac739ce732d542041173acaede94bfd6059c99"
+}

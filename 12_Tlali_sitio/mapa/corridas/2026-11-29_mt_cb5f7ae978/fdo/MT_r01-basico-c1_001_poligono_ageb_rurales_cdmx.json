@@ -1,0 +1,91 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c1_001_poligono_ageb_rurales_cdmx",
+ "titulo": "AGEB Rurales (Áreas geoestadísticas básicas rurales) — poligono_ageb_rurales_cdmx",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C1-001",
+  "paquete": "C1_procesados.zip",
+  "paquete_sha256": "83fb86dc35a7430d06bf1162ed55af5bc87c06b10f776289cf7d1fdc02b0ab40",
+  "gpkg": "capas/c1_001_poligono_ageb_rurales_cdmx/c1_001_poligono_ageb_rurales_cdmx.gpkg",
+  "gpkg_sha256": "7e2884986501cbaa5ac87ac8624d5c977e950a697ab768d522227fe1d19bad87",
+  "geojson": "capas/c1_001_poligono_ageb_rurales_cdmx/c1_001_poligono_ageb_rurales_cdmx.geojson",
+  "geojson_sha256": "d5b75edcff2a8510572eb59ffe692a4fdbd19c8b0a36150d6a75994478354b13",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/ageb-rurales-areas-geoestadisticas-basicas-rurales",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 0.073,
+   "desviacion_maxima_declarada_m": 0.0
+  }
+ ],
+ "simple": "AGEB Rurales (Áreas geoestadísticas básicas rurales) — poligono_ageb_rurales_cdmx: 22 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C1-001 v1.0.0 (capas/c1_001_poligono_ageb_rurales_cdmx/c1_001_poligono_ageb_rurales_cdmx.gpkg); dibujo completo; atributos originales por registro_id.",
+ "limites": "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c1_001_poligono_ageb_rurales_cdmx/ficha.html",
+   "sha256": "f491e6852058699a35bd67048d0da040a293d6ce06cc37c9b4a257e6610863ad",
+   "bytes": 4060
+  },
+  {
+   "ruta": "basico/fichas/c1_001_poligono_ageb_rurales_cdmx/metadata.json",
+   "sha256": "82a302435b9f29a7fab98db7a0c2cddf1b5322d1525224877467177e205aa210",
+   "bytes": 4295
+  },
+  {
+   "ruta": "basico/fichas/c1_001_poligono_ageb_rurales_cdmx/diccionario.json",
+   "sha256": "e5ecf9f49cdea661d967ffe45b90f750554261c740d8b61073a6be7bbcbfc378",
+   "bytes": 1447
+  },
+  {
+   "ruta": "basico/geometrias/c1_001_poligono_ageb_rurales_cdmx.js",
+   "sha256": "65eebbdba5a33b934c352ea80af9a7a7ba8057f1779acd8c4c578a83010a195b",
+   "bytes": 436654
+  },
+  {
+   "ruta": "basico/atributos/c1_001_poligono_ageb_rurales_cdmx.js",
+   "sha256": "f5fe2a66ca36ec7fd4c50dd4ca6cb9ec8cd5353a24071980863d10acffa11108",
+   "bytes": 2690
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c1_001_poligono_ageb_rurales_cdmx",
+ "pid": "urn:x-cartovisor:fdo:sha256:2a06b01ccb112ad7eefdf44ae48b4589bd1f07d3aaae4ad43b9ec955993c3946",
+ "huella": "2a06b01ccb112ad7eefdf44ae48b4589bd1f07d3aaae4ad43b9ec955993c3946",
+ "creado": "2026-11-29T05:02:57-06:00"
+}

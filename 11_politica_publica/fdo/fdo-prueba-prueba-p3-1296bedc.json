@@ -1,0 +1,63 @@
+{
+  "tipo": "prueba",
+  "nombre": "prueba_P3",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e09_envolver.py",
+      "sha256": "593f73e6852f352ce0ff4254692002c922f19d92a8e151d50aa1ab84721a5c13"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-codigo-e09-envolver-py-e2933b6a",
+      "fdo-codigo-glosario-py-03167f18"
+    ]
+  },
+  "simple": "P3 APROBADA: El margen de error contiene el efecto verdadero de la simulación.",
+  "experto": "Enunciado preregistrado: El IC 90% del ATT final contiene el ATT verdadero (escenario principal). Evidencia: IC90 [-31.3, -21.2] vs verdad -24.9% · Batería: cobertura 96% en 200 repeticiones.",
+  "indicador": {
+    "estado": "aprobada"
+  },
+  "implicacion": "Una prueba fallida se reporta como fallida; no se ajustan parámetros para que pase.",
+  "limites": "Calificación sobre la corrida oficial con datos simulados (semilla preregistrada).",
+  "padres": [
+    "fdo-resultado-efecto-programa-final-cc48bf16",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-prueba-bateria-calibracion-did-4757608f",
+    "fdo-codigo-e09-envolver-py-e2933b6a",
+    "fdo-codigo-glosario-py-03167f18"
+  ],
+  "padres_json": [
+    "fdo-resultado-efecto-programa-final-cc48bf16.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-prueba-bateria-calibracion-did-4757608f.json",
+    "fdo-codigo-e09-envolver-py-e2933b6a.json",
+    "fdo-codigo-glosario-py-03167f18.json"
+  ],
+  "salidas": [],
+  "parametros": {},
+  "prueba_falsable": {
+    "enunciado": "El IC 90% del ATT final contiene el ATT verdadero (escenario principal)",
+    "estado": "aprobada",
+    "evidencia": "IC90 [-31.3, -21.2] vs verdad -24.9%"
+  },
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:46:31-06:00",
+  "fdo_id": "fdo-prueba-prueba-p3-1296bedc",
+  "id": "cartovisor:PS:r03:prueba:prueba-p3",
+  "pid": "urn:x-cartovisor:fdo:sha256:1296bedc2cef2167eb72bf1835e89335ac3cb3c5744a5c937686983e7c5129a3",
+  "huella": "1296bedc2cef2167eb72bf1835e89335ac3cb3c5744a5c937686983e7c5129a3"
+}

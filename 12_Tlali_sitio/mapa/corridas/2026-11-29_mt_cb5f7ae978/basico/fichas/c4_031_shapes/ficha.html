@@ -1,0 +1,57 @@
+<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>GTFS estático (General Transit Feed Specification) de la Ciudad de México — shapes</title><style>body{font:16px/1.5 system-ui,sans-serif;max-width:1150px;margin:35px auto;padding:0 22px;color:#203440}table{border-collapse:collapse;width:100%;font-size:14px}td,th{padding:9px;border-bottom:1px solid #cdd7dc;text-align:left;vertical-align:top}th{background:#e8f2f5}a{color:#12618c}pre{padding:16px;background:#edf1f4;overflow:auto}.aviso{padding:15px;background:#fff3cf}</style><body><h1>GTFS estático (General Transit Feed Specification) de la Ciudad de México — shapes</h1><p><a href="../../index.html">Volver al catálogo</a></p><p>Clave C4-031 · 721 registros dibujables · 0 registros en revisión.</p><p><a href="c4_031_shapes.gpkg">GeoPackage</a> · <a href="c4_031_shapes.geojson">GeoJSON</a> · <a href="metadata.json">Metadatos</a> · <a href="diccionario.json">Diccionario</a> · <a href="calidad.json">Calidad</a> · <a href="cambios_geometria.json">Cambios por registro</a></p><p>El GTFS estático es un estándar para dar a conocer la operación del transporte público y la información geográfica asociada. Se usa generalmente para suministrar datos que son utilizados por aplicaciones de navegación y planificación de viajes multimodales.
+Se compone de archivos de texto relacionados entre sí que modelan cada aspecto de los servicios de transporte público: agencias, rutas, viajes, frecuencias, horarios, entre otros. Los archivos que se publican comprenden información de Corredores Concesionados, Metro, Metrobús, Trolebús, RTP, Tren Ligero, Ferrocarril Suburbano, Cablebús y Pumabús.
+
+Aquí se publica la última versión del GTFS estático de la Ciudad de México (31 de octubre de 2022), el cual se mantiene en continua mejora y expansión a otros modos de transporte público. Entre las actualizaciones realizadas se tiene el cambio de los identificadores únicos de cada archivo. Los [nuevos identificadores](https://docs.google.com/document/d/1mVOvV9Yg6U-lj7kBT2a88999OQtAUgTUThc5VzI8SA0/edit?usp=sharing) codifican la información de manera más concisa y permiten identificar fácilmente la información a la que hacen referencia. Además se incorporó la nueva [nomenclatura](https://www.ort.cdmx.gob.mx/storage/app/media/nomenclatura.pdf) utilizada en Corredores Concesionados y se agregó la información relativa al servicio de PUMABUS (transporte gratuito dentro de CU).
+
+NOTA: los corredores TRIOXA, CONGESA y COREVSA tienen una nomenclatura provisional.
+
+El GTFS actual comprende ocho archivos en formato texto con sintaxis tipo csv (comma-separated values). Cada archivo contiene al menos un identificador, el cual permite relacionar la información entre los diferentes archivos. La información que describe cada uno de los archivos se encuentra a continuación.
+
+  * agency.txt: contiene el nombre de cada una de las agencias, así como páginas de internet donde se puede consultar más información sobre estas.
+
+
+  * routes.txt: incluye el origen y destino de cada una de las líneas, corredores o rutas  que integran el Sistema, así como la agencia a la cual pertenecen  y el nombre corto de la ruta correspondiente.
+
+
+  * trips.txt:  contiene las distintas ramificaciones o variaciones que puede tener una ruta, se indica el sentido de la ruta de transporte y los días de servicio.
+
+
+  * calendar.txt: especifica los días de la semana en que operan los distintos servicios de transporte.
+
+
+  * frequencies.txt: contiene las frecuencias promedio de arribo entre las estaciones de cada viaje que se indican en el archivo trips.txt, así como los horarios de operación.
+
+
+  * shapes.txt: incluye los puntos que conforman el trazado de las rutas de transporte.
+
+
+  * stops.txt: indica la ubicación geográfica de las estaciones, así como el nombre con el que son comúnmente conocidas.
+
+
+  * stop_times.txt: cuenta con la información del tiempo estimado de arribo entre las estaciones o paradas que conforman cada viaje.
+</p><h2>Advertencias de uso</h2><ul><li>Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición.</li><li>Hay geometrías no simples. Los recorridos pueden cruzarse a sí mismos; no se enderezaron.</li><li>GTFS: paradas y trazos derivados. Calendarios mezclan vigencias; no se afirma que todas las rutas estén activas hoy. Se conservan tablas GTFS para auditoría.</li><li>La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.</li></ul><h2>GeoQA: antes y después</h2><table><tr><th>Regla</th><th>Entrada</th><th>Entrega</th></tr><tr><td>missing_crs</td><td>0</td><td>0</td></tr><tr><td>invalid_crs</td><td>0</td><td>0</td></tr><tr><td>null_geometry</td><td>0</td><td>0</td></tr><tr><td>duplicate_geometry_same_layer</td><td>74</td><td>74</td></tr><tr><td>self_intersection</td><td>142</td><td>142</td></tr><tr><td>duplicate_vertex</td><td>3</td><td>0</td></tr></table><p>Las diferencias en coincidencias exactas dependen de precisión y representación. No se borraron duplicados. No simples en líneas no equivale a geometría inválida.</p><h2>Procedencia y temporalidad</h2><pre>{
+  &quot;fuente_pagina&quot;: &quot;https://datos.cdmx.gob.mx/dataset/gtfs&quot;,
+  &quot;productor&quot;: &quot;Secretaría de Movilidad&quot;,
+  &quot;licencia_declarada&quot;: {
+    &quot;license_id&quot;: &quot;CC-BY-4.0-ESP&quot;,
+    &quot;license_title&quot;: &quot;CC-BY-4.0-ESP&quot;,
+    &quot;license_url&quot;: null,
+    &quot;isopen&quot;: false
+  },
+  &quot;fechas&quot;: {
+    &quot;recepcion_recursos_utc&quot;: [
+      &quot;2026-11-19T00:27:27.225183+00:00&quot;
+    ],
+    &quot;metadata_created&quot;: &quot;2026-08-27T21:05:16.104433&quot;,
+    &quot;metadata_modified&quot;: &quot;2026-09-01T23:10:41.142302&quot;,
+    &quot;version_declarada&quot;: &quot;&quot;,
+    &quot;periodicidad&quot;: &quot;no_aplica&quot;,
+    &quot;anios_mencionados_en_titulo_o_descripcion&quot;: [
+      &quot;2022&quot;
+    ],
+    &quot;nota_temporalidad&quot;: &quot;Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos.&quot;
+  },
+  &quot;crs_origen&quot;: &quot;EPSG:4326&quot;,
+  &quot;crs_gpkg&quot;: &quot;EPSG:32614&quot;,
+  &quot;crs_geojson&quot;: &quot;EPSG:4326, longitud/latitud 2D RFC7946&quot;
+}</pre><h2>Campos</h2><table><tr><th>Origen → entrega</th><th>Tipo</th><th>Definición oficial</th></tr><tr><td>shape_id → shape_id</td><td>object</td><td>No localizada; no se inventó</td></tr><tr><td>puntos_origen → puntos_origen</td><td>int64</td><td>No localizada; no se inventó</td></tr><tr><td>secuencia_min → secuencia_min</td><td>float64</td><td>No localizada; no se inventó</td></tr><tr><td>secuencia_max → secuencia_max</td><td>float64</td><td>No localizada; no se inventó</td></tr><tr><td>secuencias_repetidas → secuencias_repetidas</td><td>int64</td><td>No localizada; no se inventó</td></tr></table></body></html>

@@ -1,0 +1,109 @@
+{
+  "id": "c3_012_espacio_publico_cdmx",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c3_012_espacio_publico_cdmx",
+  "version": "1.0.0",
+  "clave_inventario": "C3-012",
+  "fila_excel": 52,
+  "titulo_inventario": "Espacio público de la Ciudad de México",
+  "titulo_portal": "Espacio público de la Ciudad de México",
+  "tema": "3. Desarrollo urbano (Instituto de Planeación / SEDUVI)",
+  "subtema": "Espacio público",
+  "descripcion_oficial": "Localización de los espacios públicos en CDMX como áreas verdes, camellones, instalaciones deportivas o recreativas,  plazas y parques nacionales, estatales o urbanos a través de la compilación de información de las siguientes fuentes: Centro Geo (2020), cartas topográficas de escala 1:20,000, de la Ciudad de México provenientes del INEGI (2008), Marco Geoestadístico (INEGI, 2019), Censo de Población y Vivienda (INEGI, 2010)yComisión Nacional de Áreas Naturales Protegidas (CONANP)",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/espacio-publico-de-la-ciudad-de-mexico",
+  "productor": "CentroGeo; Cartas topográficas INEGI;Marco Geoestadistico INEGI; CENSO INEGI; CONANP",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:23.644247+00:00",
+      "2026-11-19T00:27:24.524369+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:39:53.190135",
+    "metadata_modified": "2026-09-01T23:09:07.628386",
+    "version_declarada": "2020; 2008; 2010; 2019",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [
+      "2008",
+      "2010",
+      "2019",
+      "2020"
+    ],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C3-012",
+    "modo": "archivo",
+    "ruta": "extraidos/C3-012/4c54880e-2c81-47ae-ac7f-416a3a7dde0c/Espacios pu╠üblicos de la Ciudad de Me╠üxico/espacio_publico_cdmx.shp",
+    "recurso": "4c54880e-2c81-47ae-ac7f-416a3a7dde0c",
+    "id": "c3_012_espacio_publico_cdmx"
+  },
+  "entrada_sha256": "1da4d54d94a05b46b6e53aa8b0bdd9c5dab8ce47c4920f31ab994fbdcbad1a2a",
+  "recursos_originales": [
+    {
+      "clave": "C3-012",
+      "fila_excel": 52,
+      "tema": "3. Desarrollo urbano (Instituto de Planeación / SEDUVI)",
+      "titulo_conjunto": "Espacio público de la Ciudad de México",
+      "id_conjunto": "1ba93027-5f1b-467a-b88e-4c58757b46ee",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/espacio-publico-de-la-ciudad-de-mexico",
+      "id_recurso": "94f330c7-333a-4233-8048-f8123e965bdc",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 1099,
+      "url": "https://datos.cdmx.gob.mx/dataset/1ba93027-5f1b-467a-b88e-4c58757b46ee/resource/94f330c7-333a-4233-8048-f8123e965bdc/download/94f330c7-333a-4233-8048-f8123e965bdc.csv",
+      "ruta": "entradas/C3-012/94f330c7-333a-4233-8048-f8123e965bdc.csv",
+      "estado": "descargado",
+      "bytes": 1099,
+      "tamano_coincide_ficha": true,
+      "sha256": "a7b0a1c998eaa4b85b4075023467854d32845e673a7b74fdd613b670720561c8",
+      "md5": "1f1f35235b2d2bfdb2dd59dd8f0882b0",
+      "fecha_recepcion_utc": "2026-11-19T00:27:23.644247+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "43617465676f72ed612c4e6f"
+    },
+    {
+      "clave": "C3-012",
+      "fila_excel": 52,
+      "tema": "3. Desarrollo urbano (Instituto de Planeación / SEDUVI)",
+      "titulo_conjunto": "Espacio público de la Ciudad de México",
+      "id_conjunto": "1ba93027-5f1b-467a-b88e-4c58757b46ee",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/espacio-publico-de-la-ciudad-de-mexico",
+      "id_recurso": "4c54880e-2c81-47ae-ac7f-416a3a7dde0c",
+      "nombre_recurso": "Espacio público de la Ciudad de México",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1774714,
+      "url": "https://datos.cdmx.gob.mx/dataset/1ba93027-5f1b-467a-b88e-4c58757b46ee/resource/4c54880e-2c81-47ae-ac7f-416a3a7dde0c/download/4c54880e-2c81-47ae-ac7f-416a3a7dde0c.zip",
+      "ruta": "entradas/C3-012/4c54880e-2c81-47ae-ac7f-416a3a7dde0c.zip",
+      "estado": "descargado",
+      "bytes": 1774714,
+      "tamano_coincide_ficha": true,
+      "sha256": "024152eee3d9640a14134ca8e0d4cbc96d499b25091c1164a2845b6f29b4deae",
+      "md5": "9800d950339d7dc1f2aaf8f432711535",
+      "fecha_recepcion_utc": "2026-11-19T00:27:24.524369+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000006a5f"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "Id": "id"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

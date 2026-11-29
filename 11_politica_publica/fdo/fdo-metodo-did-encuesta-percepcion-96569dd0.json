@@ -1,0 +1,59 @@
+{
+  "tipo": "metodo",
+  "nombre": "did_encuesta_percepcion",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07b_percepcion.py",
+      "sha256": "d4b6b7a0fe91f309dd748fe2bbde71e7f2e88dbf848dda0446f647a4ee5c4d08"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-codigo-e07b-percepcion-py-1b139d3e",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Método para medir si la gente se siente más segura: compara cuánto cambió la percepción en los corredores del programa frente a corredores parecidos sin programa, desde la línea base.",
+  "experto": "e07b_percepcion.py · EVALUACIÓN de la percepción de seguridad (PE1, PE2) en cada corte (PS_r03).\n\nSólo lee la encuesta simulada OBSERVADA (simulados/encuesta_percepcion.csv). Para cada corte k >= +6:\n  * corredores del programa «en operación»: los que entraron antes del corte (g < k);\n  * DiD en puntos porcentuales (pp): [p_programa(k) - p_programa(línea base)] - [p_comparación(k) - p_comparación(línea base)],\n    con proporciones ponderadas por el número de personas encuestadas;\n  * bootstrap por corredor, estratificado por grupo (programa / comparación), B réplicas;\n    IC 90% = estimación ± t(G-1) × EE (G = corredores del programa en operación), como en R1;\n  * niveles para lenguaje claro: % de personas seguras de noche en el programa (línea base y corte) y contrafactual\n    (línea base + cambio de la comparación).\nIndicadores: PE1_dia_pp, PE1_noche_pp (resultado), PE2_pp (impacto en calidad de vida: dejar de evitar la calle de noche).\nSemáforo preregistrado en estrategia_experimental.yaml (encuesta_percepcion.semaforo). La comparación con la verdad\nsimulada se guarda aparte (sólo anexo técnico).",
+  "indicador": null,
+  "implicacion": "Mismo principio que R1 (diferencias en diferencias) aplicado a una encuesta.",
+  "limites": "Proporciones agregadas por corredor; el IC usa bootstrap por corredor. Indicadores agregados en PS_r03 (AD-15): no entran en RD1-RD3.",
+  "padres": [
+    "fdo-resultado-encuesta-percepcion-observada-6d23db05",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+    "fdo-codigo-e07b-percepcion-py-1b139d3e",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-resultado-encuesta-percepcion-observada-6d23db05.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81.json",
+    "fdo-codigo-e07b-percepcion-py-1b139d3e.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [],
+  "parametros": {
+    "bootstrap": 499
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:34-06:00",
+  "fdo_id": "fdo-metodo-did-encuesta-percepcion-96569dd0",
+  "id": "cartovisor:PS:r03:metodo:did-encuesta-percepcion",
+  "pid": "urn:x-cartovisor:fdo:sha256:96569dd04ddbdd86f6c8ff3a8a4b3d91b070adb77d0f2091f133ec73544b3da6",
+  "huella": "96569dd04ddbdd86f6c8ff3a8a4b3d91b070adb77d0f2091f133ec73544b3da6"
+}

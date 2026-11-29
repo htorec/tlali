@@ -1,0 +1,127 @@
+{
+  "tipo": "resultado",
+  "nombre": "percepcion_por_corte",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07b_percepcion.py",
+      "sha256": "d4b6b7a0fe91f309dd748fe2bbde71e7f2e88dbf848dda0446f647a4ee5c4d08"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-did-encuesta-percepcion-96569dd0",
+      "fdo-resultado-encuesta-percepcion-observada-6d23db05",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+      "fdo-codigo-e07b-percepcion-py-1b139d3e",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Al final (mes +48), la proporción de personas que se sienten seguras de noche en los corredores del programa cambió +15.8 puntos (IC90 +10.9 a +20.8) y la de quienes evitan la calle de noche -18.4 puntos (IC90 -21.7 a -15.0), frente a lo esperado sin programa.",
+  "experto": "[{\"corte\":\"linea_base\",\"nombre_corte\":\"Línea base\",\"mes\":-1,\"n_personas_ola\":11450,\"pct_seguros_noche_programa\":21.0,\"pct_seguros_dia_programa\":43.4,\"pct_evitan_noche_programa\":55.8,\"pct_seguros_noche_comparacion\":29.8391959799,\"pct_evitan_noche_comparacion\":53.567839196,\"estado\":\"linea_base\",\"n_programa_en_operacion\":null,\"n_comparacion\":null,\"PE1_dia_pp\":null,\"PE1_dia_ee\":null,\"PE1_dia_ic90_inf\":null,\"PE1_dia_ic90_sup\":null,\"PE1_noche_pp\":null,\"PE1_noche_ee\":null,\"PE1_noche_ic90_inf\":null,\"PE1_noche_ic90_sup\":null,\"PE2_pp\":null,\"PE2_ee\":null,\"PE2_ic90_inf\":null,\"PE2_ic90_sup\":null,\"base_seguros_noche_programa_en_operacion\":null,\"base_evitan_noche_programa_en_operacion\":null,\"contrafactual_seguros_noche\":null,\"contrafactual_evitan_noche\":null,\"semaforo_PE1\":null,\"semaforo_PE2\":null},{\"corte\":\"seguimiento_1\",\"nombre_corte\":\"Seguimiento 1\",\"mes\":6,\"n_personas_ola\":11450,\"pct_seguros_noche_programa\":23.6,\"pct_seguros_dia_programa\":48.0666666667,\"pct_evitan_noche_programa\":50.6,\"pct_seguros_noche_comparacion\":29.7587939698,\"pct_evitan_noche_comparacion\":53.0351758794,\"estado\":\"estimado\",\"n_programa_en_operacion\":10.0,\"n_comparacion\":199.0,\"PE1_dia_pp\":10.2442211055,\"PE1_dia_ee\":3.0449466842,\"PE1_dia_ic90_inf\":4.6624899595,\"PE1_dia_ic90_sup\":15.8259522515,\"PE1_noche_pp\":8.8804020101,\"PE1_noche_ee\":2.8530809953,\"PE1_noche_ic90_inf\":3.6503823397,\"PE1_noche_ic90_sup\":14.1104216804,\"PE2_pp\":-14.0673366834,\"PE2_ee\":3.9729996613,\"PE2_ic90_inf\":-21.350293744,\"PE2_ic90_sup\":-6.7843796229,\"base_seguros_noche_programa_en_operacion\":14.0,\"base_evitan_noche_programa_en_operacion\":59.0,\"contrafactual_seguros_noche\":13.9195979899,\"contrafactual_evitan_noche\":58.4673366834,\"semaforo_PE1\":\"verde\",\"semaforo_PE2\":\"verde\"},{\"corte\":\"seguimiento_2\",\"nombre_corte\":\"Seguimiento 2\",\"mes\":12,\"n_personas_ola\":11450,\"pct_seguros_noche_programa\":26.5333333333,\"pct_seguros_dia_programa\":51.2,\"pct_evitan_noche_programa\":47.4,\"pct_seguros_noche_comparacion\":31.0150753769,\"pct_evitan_noche_comparacion\":52.9949748744,\"estado\":\"estimado\",\"n_programa_en_operacion\":20.0,\"n_comparacion\":199.0,\"PE1_dia_pp\":11.572361809,\"PE1_dia_ee\":2.862305942,\"PE1_dia_ic90_inf\":6.6230546881,\"PE1_dia_ic90_sup\":16.52166893,\"PE1_noche_pp\":5.524120603,\"PE1_noche_ee\":2.4493187099,\"PE1_noche_ic90_inf\":1.2889232559,\"PE1_noche_ic90_sup\":9.7593179501,\"PE2_pp\":-12.9271356784,\"PE2_ee\":2.5858182974,\"PE2_ic90_inf\":-17.3983589411,\"PE2_ic90_sup\":-8.4559124157,\"base_seguros_noche_programa_en_operacion\":18.7,\"base_evitan_noche_programa_en_operacion\":57.5,\"contrafactual_seguros_noche\":19.875879397,\"contrafactual_evitan_noche\":56.9271356784,\"semaforo_PE1\":\"verde\",\"semaforo_PE2\":\"verde\"},{\"corte\":\"seguimiento_3\",\"nombre_corte\":\"Seguimiento 3\",\"mes\":24,\"n_personas_ola\":11450,\"pct_seguros_noche_programa\":34.9333333333,\"pct_seguros_dia_programa\":57.0,\"pct_evitan_noche_programa\":37.2666666667,\"pct_seguros_noche_comparacion\":31.608040201,\"pct_evitan_noche_comparacion\":52.6733668342,\"estado\":\"estimado\",\"n_programa_en_operacion\":30.0,\"n_comparacion\":199.0,\"PE1_dia_pp\":13.3386934673,\"PE1_dia_ee\":2.419179185,\"PE1_dia_ic90_inf\":9.2282007321,\"PE1_dia_ic90_sup\":17.4491862026,\"PE1_noche_pp\":12.1644891122,\"PE1_noche_ee\":2.1807275006,\"PE1_noche_ic90_inf\":8.4591560784,\"PE1_noche_ic90_sup\":15.8698221461,\"PE2_pp\":-17.6388609715,\"PE2_ee\":2.6436423997,\"PE2_ic90_inf\":-22.1307452214,\"PE2_ic90_sup\":-13.1469767217,\"base_seguros_noche_programa_en_operacion\":21.0,\"base_evitan_noche_programa_en_operacion\":55.8,\"contrafactual_seguros_noche\":22.7688442211,\"contrafactual_evitan_noche\":54.9055276382,\"semaforo_PE1\":\"verde\",\"semaforo_PE2\":\"verde\"},{\"corte\":\"seguimiento_4\",\"nombre_corte\":\"Seguimiento 4\",\"mes\":36,\"n_personas_ola\":11450,\"pct_seguros_noche_programa\":33.0666666667,\"pct_seguros_dia_programa\":57.6666666667,\"pct_evitan_noche_programa\":38.5333333333,\"pct_seguros_noche_comparacion\":31.4974874372,\"pct_evitan_noche_comparacion\":52.3015075377,\"estado\":\"estimado\",\"n_programa_en_operacion\":30.0,\"n_comparacion\":199.0,\"PE1_dia_pp\":13.7742043551,\"PE1_dia_ee\":2.4091971328,\"PE1_dia_ic90_inf\":9.6806723945,\"PE1_dia_ic90_sup\":17.8677363158,\"PE1_noche_pp\":10.4083752094,\"PE1_noche_ee\":2.0899636044,\"PE1_noche_ic90_inf\":6.8572615647,\"PE1_noche_ic90_sup\":13.959488854,\"PE2_pp\":-16.0003350084,\"PE2_ee\":2.4859315503,\"PE2_ic90_inf\":-20.2242484916,\"PE2_ic90_sup\":-11.7764215251,\"base_seguros_noche_programa_en_operacion\":21.0,\"base_evitan_noche_programa_en_operacion\":55.8,\"contrafactual_seguros_noche\":22.6582914573,\"contrafactual_evitan_noche\":54.5336683417,\"semaforo_PE1\":\"verde\",\"semaforo_PE2\":\"verde\"},{\"corte\":\"final\",\"nombre_corte\":\"Evaluación final\",\"mes\":48,\"n_personas_ola\":11450,\"pct_seguros_noche_programa\":38.2666666667,\"pct_seguros_dia_programa\":56.3333333333,\"pct_evitan_noche_programa\":36.1333333333,\"pct_seguros_noche_comparacion\":31.2663316583,\"pct_evitan_noche_comparacion\":52.2814070352,\"estado\":\"estimado\",\"n_programa_en_operacion\":30.0,\"n_comparacion\":199.0,\"PE1_dia_pp\":11.6971524288,\"PE1_dia_ee\":2.2723676384,\"PE1_dia_ic90_inf\":7.8361111602,\"PE1_dia_ic90_sup\":15.5581936975,\"PE1_noche_pp\":15.8395309883,\"PE1_noche_ee\":2.8957535651,\"PE1_noche_ic90_inf\":10.9192778437,\"PE1_noche_ic90_sup\":20.7597841329,\"PE2_pp\":-18.3802345059,\"PE2_ee\":1.9615216222,\"PE2_ic90_inf\":-21.7131089072,\"PE2_ic90_sup\":-15.0473601045,\"base_seguros_noche_programa_en_operacion\":21.0,\"base_evitan_noche_programa_en_operacion\":55.8,\"contrafactual_seguros_noche\":22.4271356784,\"contrafactual_evitan_noche\":54.5135678392,\"semaforo_PE1\":\"verde\",\"semaforo_PE2\":\"verde\"}]",
+  "indicador": {
+    "seguimiento_1": {
+      "PE1_dia_pp": 10.244221105527629,
+      "PE1_noche_pp": 8.88040201005025,
+      "PE1_noche_ic90_inf": 3.650382339660612,
+      "PE1_noche_ic90_sup": 14.110421680439888,
+      "PE2_pp": -14.06733668341708,
+      "PE2_ic90_inf": -21.350293743981332,
+      "PE2_ic90_sup": -6.784379622852829,
+      "semaforo_PE1": "verde",
+      "semaforo_PE2": "verde"
+    },
+    "seguimiento_2": {
+      "PE1_dia_pp": 11.572361809045217,
+      "PE1_noche_pp": 5.524120603015076,
+      "PE1_noche_ic90_inf": 1.288923255886564,
+      "PE1_noche_ic90_sup": 9.759317950143588,
+      "PE2_pp": -12.927135678391949,
+      "PE2_ic90_inf": -17.398358941092877,
+      "PE2_ic90_sup": -8.45591241569102,
+      "semaforo_PE1": "verde",
+      "semaforo_PE2": "verde"
+    },
+    "seguimiento_3": {
+      "PE1_dia_pp": 13.338693467336677,
+      "PE1_noche_pp": 12.164489112227802,
+      "PE1_noche_ic90_inf": 8.45915607839715,
+      "PE1_noche_ic90_sup": 15.869822146058453,
+      "PE2_pp": -17.638860971524288,
+      "PE2_ic90_inf": -22.130745221384924,
+      "PE2_ic90_sup": -13.146976721663652,
+      "semaforo_PE1": "verde",
+      "semaforo_PE2": "verde"
+    },
+    "seguimiento_4": {
+      "PE1_dia_pp": 13.774204355108871,
+      "PE1_noche_pp": 10.408375209380235,
+      "PE1_noche_ic90_inf": 6.8572615647489314,
+      "PE1_noche_ic90_sup": 13.95948885401154,
+      "PE2_pp": -16.000335008375206,
+      "PE2_ic90_inf": -20.224248491634764,
+      "PE2_ic90_sup": -11.776421525115648,
+      "semaforo_PE1": "verde",
+      "semaforo_PE2": "verde"
+    },
+    "final": {
+      "PE1_dia_pp": 11.697152428810714,
+      "PE1_noche_pp": 15.839530988274705,
+      "PE1_noche_ic90_inf": 10.91927784368503,
+      "PE1_noche_ic90_sup": 20.75978413286438,
+      "PE2_pp": -18.380234505862642,
+      "PE2_ic90_inf": -21.71310890719843,
+      "PE2_ic90_sup": -15.047360104526856,
+      "semaforo_PE1": "verde",
+      "semaforo_PE2": "verde"
+    }
+  },
+  "implicacion": "Indica si el beneficio llega a la vida diaria: sentirse seguro y recuperar la calle de noche.",
+  "limites": "Datos simulados (encuesta ficticia). Percepción declarada, no seguridad medida. Indicadores agregados después de conocer PS_r02 (AD-15).",
+  "padres": [
+    "fdo-metodo-did-encuesta-percepcion-96569dd0",
+    "fdo-resultado-encuesta-percepcion-observada-6d23db05",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81",
+    "fdo-codigo-e07b-percepcion-py-1b139d3e",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-metodo-did-encuesta-percepcion-96569dd0.json",
+    "fdo-resultado-encuesta-percepcion-observada-6d23db05.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-documento_politica-teoria-de-cambio-c08b9a81.json",
+    "fdo-codigo-e07b-percepcion-py-1b139d3e.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "evaluacion/percepcion_por_corte.csv",
+      "sha256": "83af1d4516890a8caef3ee54bdfeeb52ac4d16b195212797b59d1d3aae1da66a",
+      "bytes": 2858
+    },
+    {
+      "ruta": "evaluacion/percepcion_por_corte.json",
+      "sha256": "392b8b1cac7cb931e9ac294d75c89e64ce1de0392ecd60c2837de3adf115bb06",
+      "bytes": 7194
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:34-06:00",
+  "fdo_id": "fdo-resultado-percepcion-por-corte-9de02a07",
+  "id": "cartovisor:PS:r03:resultado:percepcion-por-corte",
+  "pid": "urn:x-cartovisor:fdo:sha256:9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5",
+  "huella": "9de02a07b10706d40cd79216db04577b41943e35800138e70bed5ad08219a5e5"
+}

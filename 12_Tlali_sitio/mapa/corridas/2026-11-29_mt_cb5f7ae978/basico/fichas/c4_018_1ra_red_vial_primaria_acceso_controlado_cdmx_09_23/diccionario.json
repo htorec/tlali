@@ -1,0 +1,289 @@
+{
+  "campos": [
+    {
+      "campo_origen": "ID_VIA",
+      "campo_entrega": "id_via",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ID_VIA",
+          "definicion": "Es el identificador de la vialidad, de acuerdo con listado anexo al Reglamento de Tránsito de la Ciudad de México",
+          "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+          "hoja": "Descriptor",
+          "declaraciones": {
+            "Campo": "ID_VIA",
+            "Descripción": "Es el identificador de la vialidad, de acuerdo con listado anexo al Reglamento de Tránsito de la Ciudad de México"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "NOMBRE",
+      "campo_entrega": "nombre",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NOMBRE",
+          "definicion": "Es el nombre de la vialidad, de acuerdo con la subclasificación mostrada en el listado anexo al Reglamento de Tránsito de la Ciudad de México",
+          "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+          "hoja": "Descriptor",
+          "declaraciones": {
+            "Campo": "NOMBRE",
+            "Descripción": "Es el nombre de la vialidad, de acuerdo con la subclasificación mostrada en el listado anexo al Reglamento de Tránsito de la Ciudad de México"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ID_NOM",
+      "campo_entrega": "id_nom",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ID_NOM",
+          "definicion": "Es el identificador del tramo de la vialidad, de acuerdo con listado anexo al Reglamento de Tránsito de la Ciudad de México",
+          "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+          "hoja": "Descriptor",
+          "declaraciones": {
+            "Campo": "ID_NOM",
+            "Descripción": "Es el identificador del tramo de la vialidad, de acuerdo con listado anexo al Reglamento de Tránsito de la Ciudad de México"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "NOMENCLAT",
+      "campo_entrega": "nomenclat",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 20,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NOMENCLAT",
+          "definicion": "Nomenclatura asignada al tramo de la vialidad, de acuerdo con lo estipulado por la Secretaría de Desarrollo Urbano y Vivienda",
+          "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+          "hoja": "Descriptor",
+          "declaraciones": {
+            "Campo": "NOMENCLAT",
+            "Descripción": "Nomenclatura asignada al tramo de la vialidad, de acuerdo con lo estipulado por la Secretaría de Desarrollo Urbano y Vivienda"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "TIPO_VIA",
+      "campo_entrega": "tipo_via",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "TIPO_VIA",
+          "definicion": "Es el tipo de vialidad donde se encuentra la infraestructura ciclista: vía primaria, vía de acceso controlado, de acuerdo con la clasificación estipulada en el artículo 178 de la Ley de Movilidad de la Ciudad de México",
+          "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+          "hoja": "Descriptor",
+          "declaraciones": {
+            "Campo": "TIPO_VIA",
+            "Descripción": "Es el tipo de vialidad donde se encuentra la infraestructura ciclista: vía primaria, vía de acceso controlado, de acuerdo con la clasificación estipulada en el artículo 178 de la Ley de Movilidad de la Ciudad de México"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "CARRILES",
+      "campo_entrega": "carriles",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "CARRILES",
+          "definicion": "Número de carriles con los que cuenta la vialidad, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)",
+          "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+          "hoja": "Descriptor",
+          "declaraciones": {
+            "Campo": "CARRILES",
+            "Descripción": "Número de carriles con los que cuenta la vialidad, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "NIVEL",
+      "campo_entrega": "nivel",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NIVEL",
+          "definicion": "Nivel en el que se encuentra el tramo de vialidad respecto al suelo, siendo 0 el nivel de suelo, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)",
+          "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+          "hoja": "Descriptor",
+          "declaraciones": {
+            "Campo": "NIVEL",
+            "Descripción": "Nivel en el que se encuentra el tramo de vialidad respecto al suelo, siendo 0 el nivel de suelo, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "CIRCULA",
+      "campo_entrega": "circula",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "CIRCULA",
+          "definicion": "Número de sentidos en los que es posible la circulación del tramo, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)",
+          "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+          "hoja": "Descriptor",
+          "declaraciones": {
+            "Campo": "CIRCULA",
+            "Descripción": "Número de sentidos en los que es posible la circulación del tramo, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ALCALDIA",
+      "campo_entrega": "alcaldia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ALCALDIA",
+          "definicion": "Alcaldía en la que se localiza el tramo",
+          "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+          "hoja": "Descriptor",
+          "declaraciones": {
+            "Campo": "ALCALDIA",
+            "Descripción": "Alcaldía en la que se localiza el tramo"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "ID_VIA",
+      "definicion": "Es el identificador de la vialidad, de acuerdo con listado anexo al Reglamento de Tránsito de la Ciudad de México",
+      "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "hoja": "Descriptor",
+      "declaraciones": {
+        "Campo": "ID_VIA",
+        "Descripción": "Es el identificador de la vialidad, de acuerdo con listado anexo al Reglamento de Tránsito de la Ciudad de México"
+      }
+    },
+    {
+      "campo": "NOMBRE",
+      "definicion": "Es el nombre de la vialidad, de acuerdo con la subclasificación mostrada en el listado anexo al Reglamento de Tránsito de la Ciudad de México",
+      "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "hoja": "Descriptor",
+      "declaraciones": {
+        "Campo": "NOMBRE",
+        "Descripción": "Es el nombre de la vialidad, de acuerdo con la subclasificación mostrada en el listado anexo al Reglamento de Tránsito de la Ciudad de México"
+      }
+    },
+    {
+      "campo": "ID_NOM",
+      "definicion": "Es el identificador del tramo de la vialidad, de acuerdo con listado anexo al Reglamento de Tránsito de la Ciudad de México",
+      "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "hoja": "Descriptor",
+      "declaraciones": {
+        "Campo": "ID_NOM",
+        "Descripción": "Es el identificador del tramo de la vialidad, de acuerdo con listado anexo al Reglamento de Tránsito de la Ciudad de México"
+      }
+    },
+    {
+      "campo": "NOMENCLAT",
+      "definicion": "Nomenclatura asignada al tramo de la vialidad, de acuerdo con lo estipulado por la Secretaría de Desarrollo Urbano y Vivienda",
+      "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "hoja": "Descriptor",
+      "declaraciones": {
+        "Campo": "NOMENCLAT",
+        "Descripción": "Nomenclatura asignada al tramo de la vialidad, de acuerdo con lo estipulado por la Secretaría de Desarrollo Urbano y Vivienda"
+      }
+    },
+    {
+      "campo": "TIPO_VIA",
+      "definicion": "Es el tipo de vialidad donde se encuentra la infraestructura ciclista: vía primaria, vía de acceso controlado, de acuerdo con la clasificación estipulada en el artículo 178 de la Ley de Movilidad de la Ciudad de México",
+      "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "hoja": "Descriptor",
+      "declaraciones": {
+        "Campo": "TIPO_VIA",
+        "Descripción": "Es el tipo de vialidad donde se encuentra la infraestructura ciclista: vía primaria, vía de acceso controlado, de acuerdo con la clasificación estipulada en el artículo 178 de la Ley de Movilidad de la Ciudad de México"
+      }
+    },
+    {
+      "campo": "CARRILES",
+      "definicion": "Número de carriles con los que cuenta la vialidad, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)",
+      "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "hoja": "Descriptor",
+      "declaraciones": {
+        "Campo": "CARRILES",
+        "Descripción": "Número de carriles con los que cuenta la vialidad, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)"
+      }
+    },
+    {
+      "campo": "NIVEL",
+      "definicion": "Nivel en el que se encuentra el tramo de vialidad respecto al suelo, siendo 0 el nivel de suelo, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)",
+      "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "hoja": "Descriptor",
+      "declaraciones": {
+        "Campo": "NIVEL",
+        "Descripción": "Nivel en el que se encuentra el tramo de vialidad respecto al suelo, siendo 0 el nivel de suelo, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)"
+      }
+    },
+    {
+      "campo": "CIRCULA",
+      "definicion": "Número de sentidos en los que es posible la circulación del tramo, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)",
+      "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "hoja": "Descriptor",
+      "declaraciones": {
+        "Campo": "CIRCULA",
+        "Descripción": "Número de sentidos en los que es posible la circulación del tramo, de acuerdo con la Red Nacional de Caminos (SITC -INEGI)"
+      }
+    },
+    {
+      "campo": "ALCALDIA",
+      "definicion": "Alcaldía en la que se localiza el tramo",
+      "documento": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "hoja": "Descriptor",
+      "declaraciones": {
+        "Campo": "ALCALDIA",
+        "Descripción": "Alcaldía en la que se localiza el tramo"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

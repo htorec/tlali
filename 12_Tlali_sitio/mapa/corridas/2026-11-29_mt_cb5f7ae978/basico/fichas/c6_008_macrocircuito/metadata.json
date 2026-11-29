@@ -1,0 +1,107 @@
+{
+  "id": "c6_008_macrocircuito",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c6_008_macrocircuito",
+  "version": "1.0.0",
+  "clave_inventario": "C6-008",
+  "fila_excel": 173,
+  "titulo_inventario": "Macrocircuito de agua potable, Zona Metropolitana del Valle de México",
+  "titulo_portal": "Macrocircuito de agua potable, Zona Metropolitana del Valle de México",
+  "tema": "6. Infraestructura, agua, equipamiento y obras",
+  "subtema": "Agua potable y drenaje",
+  "descripcion_oficial": "Capa de información vectorial que muestra la línea del macrocircuito de distribución de red de agua potable para la Zona Metropolitana del Valle de México",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/macrocircuito-zmvm",
+  "productor": "SACMEX",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:29.801845+00:00",
+      "2026-11-19T00:27:29.855494+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:43:51.923702",
+    "metadata_modified": "2026-09-01T23:09:05.057652",
+    "version_declarada": "2020",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C6-008",
+    "modo": "archivo",
+    "ruta": "extraidos/C6-008/53b83217-f48c-4bea-9555-62edf90325f3/macrocircuito.shp",
+    "recurso": "53b83217-f48c-4bea-9555-62edf90325f3",
+    "id": "c6_008_macrocircuito"
+  },
+  "entrada_sha256": "3a4b1752b8827582f2476d358404c2d26e05a80287f8dbd97057c4d3e3a94b6c",
+  "recursos_originales": [
+    {
+      "clave": "C6-008",
+      "fila_excel": 173,
+      "tema": "6. Infraestructura, agua, equipamiento y obras",
+      "titulo_conjunto": "Macrocircuito de agua potable, Zona Metropolitana del Valle de México",
+      "id_conjunto": "0694bacc-685b-4491-a11a-7d6c61b10e56",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/macrocircuito-zmvm",
+      "id_recurso": "d476098f-5cf6-4234-8f2e-042c098be1b5",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 1157,
+      "url": "https://datos.cdmx.gob.mx/dataset/0694bacc-685b-4491-a11a-7d6c61b10e56/resource/d476098f-5cf6-4234-8f2e-042c098be1b5/download/d476098f-5cf6-4234-8f2e-042c098be1b5.csv",
+      "ruta": "entradas/C6-008/d476098f-5cf6-4234-8f2e-042c098be1b5.csv",
+      "estado": "descargado",
+      "bytes": 1157,
+      "tamano_coincide_ficha": true,
+      "sha256": "b795214e7b70f0f33089d4e4feec1451a1d9bb0c90b7cf152abe213fc88b06e3",
+      "md5": "291edab53242e548bb2467033284ec92",
+      "fecha_recepcion_utc": "2026-11-19T00:27:29.801845+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "436c61766520537562736973"
+    },
+    {
+      "clave": "C6-008",
+      "fila_excel": 173,
+      "tema": "6. Infraestructura, agua, equipamiento y obras",
+      "titulo_conjunto": "Macrocircuito de agua potable, Zona Metropolitana del Valle de México",
+      "id_conjunto": "0694bacc-685b-4491-a11a-7d6c61b10e56",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/macrocircuito-zmvm",
+      "id_recurso": "53b83217-f48c-4bea-9555-62edf90325f3",
+      "nombre_recurso": "Microcircuito ZMVM",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 6131,
+      "url": "https://datos.cdmx.gob.mx/dataset/0694bacc-685b-4491-a11a-7d6c61b10e56/resource/53b83217-f48c-4bea-9555-62edf90325f3/download/53b83217-f48c-4bea-9555-62edf90325f3.zip",
+      "ruta": "entradas/C6-008/53b83217-f48c-4bea-9555-62edf90325f3.zip",
+      "estado": "descargado",
+      "bytes": 6131,
+      "tamano_coincide_ficha": true,
+      "sha256": "4f8a282abd07a18d73f5c8d4fc3f8591d009f0d4cbb72027be8a06d98409cae7",
+      "md5": "f0a5fbd7d7b2034d019b6ab2b477526e",
+      "fecha_recepcion_utc": "2026-11-19T00:27:29.855494+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b0304140000000800f90e"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "Id": "id",
+    "Infraestru": "infraestru"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "29 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente.",
+    "Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

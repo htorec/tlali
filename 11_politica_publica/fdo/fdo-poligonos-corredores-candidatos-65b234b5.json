@@ -1,0 +1,104 @@
+{
+  "tipo": "poligonos",
+  "nombre": "corredores_candidatos",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e03_corredores.py",
+      "sha256": "ab99b3811d6f0d40533d6ec504262a0cbf9b771b14ddd3fd6ad2236ff5fae995"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": [
+      "fdo-fuente-vialidades-5722f445",
+      "fdo-fuente-red-primaria-ca9ec959",
+      "fdo-fuente-metro-e258ef68",
+      "fdo-fuente-metrobus-19efffbf",
+      "fdo-fuente-mercados-2149da38",
+      "fdo-armonizacion-celdas-covariables-300m-234fada3"
+    ]
+  },
+  "simple": "Se trazaron 246 corredores peatonales candidatos sobre calles reales cerca de Metro, Metrobús y mercados.",
+  "experto": "Tramos C4-017 de la misma calle a <= 400 m de un nodo (radio reducido a 300/200 m si excede 1500 m); largo 800-1500 m; buffer 50 m; huellas disjuntas por selección codiciosa (largo desc.). Anillos por distancia al borde del buffer: 0-250 y 250-500 m. QA: {'tramos_elegibles': 138848, 'nodos': 848, 'candidatos_finales': 246, 'largo_m': {'count': 246.0, 'mean': 986.6, 'std': 142.8, 'min': 803.4, '25%': 877.1, '50%': 952.6, '75%': 1049.3, 'max': 1474.6}, 'cuadros_huella': 1664, 'cuadros_anillo_0_250': 1971, 'cuadros_anillo_250_500': 1413, 'por_nodo': {'mercado': 148, 'metrobus': 54, 'metro': 44}}",
+  "indicador": {
+    "tramos_elegibles": 138848,
+    "nodos": 848,
+    "candidatos_finales": 246,
+    "largo_m": {
+      "count": 246.0,
+      "mean": 986.6,
+      "std": 142.8,
+      "min": 803.4,
+      "25%": 877.1,
+      "50%": 952.6,
+      "75%": 1049.3,
+      "max": 1474.6
+    },
+    "cuadros_huella": 1664,
+    "cuadros_anillo_0_250": 1971,
+    "cuadros_anillo_250_500": 1413,
+    "por_nodo": {
+      "mercado": 148,
+      "metrobus": 54,
+      "metro": 44
+    }
+  },
+  "implicacion": "Unidad de asignación del programa ficticio. Los anillos permiten medir desplazamiento.",
+  "limites": "Ser candidato no implica ninguna condición real de la calle. La huella en cuadros de 300 m es más ancha que el corredor: el efecto se diluye por diseño. Nombres de calle tal como C4-017.",
+  "padres": [
+    "fdo-fuente-vialidades-5722f445",
+    "fdo-fuente-red-primaria-ca9ec959",
+    "fdo-fuente-metro-e258ef68",
+    "fdo-fuente-metrobus-19efffbf",
+    "fdo-fuente-mercados-2149da38",
+    "fdo-armonizacion-celdas-covariables-300m-234fada3"
+  ],
+  "salidas": [
+    {
+      "ruta": "corredores/corredor_cuadros.csv",
+      "sha256": "f09cd4872fa45fa8a0a4165e99615b6af07ddf4475feca77d2cf78184db8e389",
+      "bytes": 377367
+    },
+    {
+      "ruta": "corredores/corredores.csv",
+      "sha256": "83c65c6cbdefb61623470d2e11d832a2aa620677feb71bc9c95ece2c638d5e57",
+      "bytes": 65934
+    },
+    {
+      "ruta": "corredores/corredores.gpkg",
+      "sha256": "3f2e1c8b3d1a0995f3f734ce53c4655efdde168c274ebc9171fb248c086de460",
+      "bytes": 872448
+    },
+    {
+      "ruta": "corredores/qa_corredores.json",
+      "sha256": "5b16855cd5a1251a1a353fe545c4bf93eb5816530f30fe3df1afdcade20faad1",
+      "bytes": 414
+    }
+  ],
+  "parametros": {
+    "corredor_buffer_m": 50,
+    "corredor_largo_min_m": 800,
+    "corredor_largo_max_m": 1500,
+    "distancia_nodo_m": 400,
+    "anillos_m": [
+      250,
+      500
+    ]
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:25:00-06:00",
+  "fdo_id": "fdo-poligonos-corredores-candidatos-65b234b5",
+  "id": "cartovisor:PS:r01:poligonos:corredores-candidatos",
+  "pid": "urn:x-cartovisor:fdo:sha256:65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159",
+  "huella": "65b234b5f93f4ef2e05542abf941066933a2ad3f6bd0383d8c795d7ca9eef159"
+}

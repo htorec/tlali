@@ -1,0 +1,93 @@
+{
+  "id": "c2_021_viviendas_acceso_interneto_censo2020",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c2_021_viviendas_acceso_interneto_censo2020",
+  "version": "1.0.0",
+  "clave_inventario": "C2-021",
+  "fila_excel": 35,
+  "titulo_inventario": "Viviendas con acceso a Internet (Censo 2020)",
+  "titulo_portal": "Viviendas con acceso a Internet (Censo 2020)",
+  "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+  "subtema": "Vivienda",
+  "descripcion_oficial": "**Sobre el Censo 2020**\r\n\r\nEl Censo de Población y Vivienda 2020 (Censo 2020) se realizó del 2 al 27 de marzo; en éste participaron poco más de 147 mil entrevistadoras y entrevistadores que recorrieron los cerca de dos millones de kilómetros cuadrados del territorio nacional, visitando cada una de las viviendas para obtener información sobre estas, contar a la población que vive en México e indagar sobre sus principales características demográficas, socioeconómicas y culturales.\r\n\r\nConsulta más informción en el siguiente **[enlace](https://www.inegi.org.mx/programas/ccpv/2020/)**\r\n\r\n___________________________________________________________________________________________________\r\n\r\n**Sobre este conjunto de datos**\r\n\r\nEn este conjunto de datos podrás encontrar la información de las viviendas de la Ciudad de México en torno a:\r\n\r\n* VPH con computadora, laptop o tablet\r\n* VPH con celular\r\n* VPH con internet\r\n\r\nTodas las variables fueron procesadas para poder desagregrse por sexo, alcaldía, localidad y AGEB.",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/viviendas-con-acceso-a-internet-censo-2020",
+  "productor": "Instituto Nacional de Estadística y Geografía (INEGI)",
+  "organizacion": "Instituto Nacional de Estadística y Geografía (INEGI)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:23.634938+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:39:33.429839",
+    "metadata_modified": "2026-09-01T23:10:34.622344",
+    "version_declarada": "",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [
+      "2020"
+    ],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C2-021",
+    "modo": "archivo",
+    "ruta": "extraidos/C2-021/58fd961b-ae7d-4d9a-b1fd-079063ca4dfa/viviendas_acceso_interneto_censo2020.shp",
+    "recurso": "58fd961b-ae7d-4d9a-b1fd-079063ca4dfa",
+    "id": "c2_021_viviendas_acceso_interneto_censo2020"
+  },
+  "entrada_sha256": "b102adbfa24a4ab1bb7258c49412a62aca7cddd921faedc1f75f1d45a3806d48",
+  "recursos_originales": [
+    {
+      "clave": "C2-021",
+      "fila_excel": 35,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Viviendas con acceso a Internet (Censo 2020)",
+      "id_conjunto": "06b5cbac-08f4-4267-bf19-474d2ee570d5",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/viviendas-con-acceso-a-internet-censo-2020",
+      "id_recurso": "58fd961b-ae7d-4d9a-b1fd-079063ca4dfa",
+      "nombre_recurso": "Viviendas con acceso a internet",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 1769648,
+      "url": "https://datos.cdmx.gob.mx/dataset/06b5cbac-08f4-4267-bf19-474d2ee570d5/resource/58fd961b-ae7d-4d9a-b1fd-079063ca4dfa/download/58fd961b-ae7d-4d9a-b1fd-079063ca4dfa.zip",
+      "ruta": "entradas/C2-021/58fd961b-ae7d-4d9a-b1fd-079063ca4dfa.zip",
+      "estado": "descargado",
+      "bytes": 1769648,
+      "tamano_coincide_ficha": true,
+      "sha256": "e23866c9a72d07309d5ff7f4bfaf45f6dc5e253ca6394b30497fc9aecb5c53e7",
+      "md5": "cee1f5b326b4034f894d188e78e7beb2",
+      "fecha_recepcion_utc": "2026-11-19T00:27:23.634938+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000000005168"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "alc": "alc",
+    "loc": "loc",
+    "amb_loc": "amb_loc",
+    "ageb": "ageb",
+    "vph_pc": "vph_pc",
+    "vph_cel": "vph_cel",
+    "vph_ntr": "vph_ntr",
+    "p_vph_pc": "p_vph_pc",
+    "p_vph_cl": "p_vph_cl",
+    "p_vph_n": "p_vph_n"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "2 registros conservados en revision, fuera de la capa dibujable. No se inventó ubicación.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

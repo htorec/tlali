@@ -1,0 +1,46 @@
+{
+  "tipo": "fuente",
+  "nombre": "marginalidad",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "repo-comun/05_Datos_geograficos/01_Originales/DATOS ABIERTOS CDMX/ENTREGA_LIMPIEZA_CDMX_v1.0.0_2026-11-16/01_CAPAS_PREPARADAS/11_grado-de-marginalidad-y-violencia-urbana-por-colonia-en-la-ciudad-de-mexico.zip -> marginalidad_colonias.gpkg",
+        "sha256": "e3fa1333d6f64753fb1c1d8f0a95d565f72d361df09eacb352bf42e757a52691",
+        "bytes": 3141632
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e01_extraer.py",
+      "sha256": "ffdb6b1a1db212c0430a91e7011a4228e72790d13c2fe9ed2d49b463c98d0f92"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": []
+  },
+  "simple": "Insumo real registrado: Grado de marginalidad y violencia urbana por colonia (c_us).",
+  "experto": "1 archivo(s) con SHA-256; origen repo-comun/05_Datos_geograficos/01_Originales/DATOS ABIERTOS CDMX/ENTREGA_LIMPIEZA_CDMX_v1.0.0_2026-11-16/01_CAPAS_PREPARADAS/11_grado-de-marginalidad-y-violencia-urbana-por-colonia-en-la-ciudad-de-mexico.zip; creador IPDP / portal Datos Abiertos CDMX; limpieza etapa 01 (2026-11-16).",
+  "indicador": null,
+  "implicacion": "Cualquier resultado que use este insumo puede rastrearse hasta estos bytes.",
+  "limites": "La huella prueba identidad de bytes, no exactitud, vigencia ni completitud del registro.",
+  "padres": [],
+  "salidas": [],
+  "parametros": {
+    "clave": "marginalidad"
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "Libre uso MX",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:24:37-06:00",
+  "fdo_id": "fdo-fuente-marginalidad-990722bc",
+  "id": "cartovisor:PS:r01:fuente:marginalidad",
+  "pid": "urn:x-cartovisor:fdo:sha256:990722bc020a812b8e8e7a4c8085f9dc696d0083908ab859bd3da3b8b43d0c04",
+  "huella": "990722bc020a812b8e8e7a4c8085f9dc696d0083908ab859bd3da3b8b43d0c04"
+}

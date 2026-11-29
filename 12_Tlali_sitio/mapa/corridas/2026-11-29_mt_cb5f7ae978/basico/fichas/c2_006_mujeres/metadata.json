@@ -1,0 +1,126 @@
+{
+  "id": "c2_006_mujeres",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c2_006_mujeres",
+  "version": "1.0.0",
+  "clave_inventario": "C2-006",
+  "fila_excel": 20,
+  "titulo_inventario": "Características demográficas AGEB (Censo 2020)",
+  "titulo_portal": "Características demográficas AGEB (Censo 2020)",
+  "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+  "subtema": "Población",
+  "descripcion_oficial": "**Sobre el Censo 2020**\r\n\r\nEl Censo de Población y Vivienda 2020 (Censo 2020) se realizó del 2 al 27 de marzo; en éste participaron poco más de 147 mil entrevistadoras y entrevistadores que recorrieron los cerca de dos millones de kilómetros cuadrados del territorio nacional, visitando cada una de las viviendas para obtener información sobre estas, contar a la población que vive en México e indagar sobre sus principales características demográficas, socioeconómicas y culturales.\r\n\r\nConsulta más informción en el siguiente **[enlace](https://www.inegi.org.mx/programas/ccpv/2020/)**\r\n\r\n___________________________________________________________________________________________________\r\n\r\n**Sobre este conjunto de datos**\r\n\r\nEn este conjunto de datos podrás encontrar la información de la población de la Ciudad de México en torno a:\r\n\r\n* Población total\r\n* Población nacida en otra entidad\r\n* Población de 5 años y más residente en otra entidad en marzo de 2015\r\n* Población de 3 años y más que habla alguna lengua indígena\r\n* Población de 3 años y más que habla alguna lengua indígena y no habla español\r\n* Población de 3 años y más que habla alguna lengua indígena y habla español\r\n* Población que se considera afromexicana o afrodescendiente\r\n* Población de 12 años y más soltera o nunca unida\r\n* Población de 12 años y más casada o unida\r\n* Población de 12 años y más que estuvo casada o unida\r\n* Población con religión católica\r\n* Población con grupo religioso protestante/cristiano evangélico\r\n* Población con otras religiones diferentes a las anteriores\r\n* Población sin religión o sin adscripción religiosa\r\n\r\nTodas las variables fueron procesadas para poder desagregrse por sexo, alcaldía, localidad y AGEB,",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/caracteristicas-demograficas-de-la-poblacion-ageb-censo-2020",
+  "productor": "Instituto Nacional de Estadística y Geografía (INEGI)",
+  "organizacion": "Instituto Nacional de Estadística y Geografía (INEGI)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:22.038575+00:00",
+      "2026-11-19T00:27:22.306756+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:38:39.244315",
+    "metadata_modified": "2026-09-01T23:55:42.340067",
+    "version_declarada": "",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [
+      "2015",
+      "2020"
+    ],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C2-006",
+    "modo": "archivo",
+    "ruta": "extraidos/C2-006/593c12fd-4ff0-47b4-ab98-f5e930afd0e9/mujeres.shp",
+    "recurso": "593c12fd-4ff0-47b4-ab98-f5e930afd0e9",
+    "id": "c2_006_mujeres"
+  },
+  "entrada_sha256": "b102adbfa24a4ab1bb7258c49412a62aca7cddd921faedc1f75f1d45a3806d48",
+  "recursos_originales": [
+    {
+      "clave": "C2-006",
+      "fila_excel": 20,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Características demográficas AGEB (Censo 2020)",
+      "id_conjunto": "6de99912-dad3-4f74-92f5-90bac36daa58",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/caracteristicas-demograficas-de-la-poblacion-ageb-censo-2020",
+      "id_recurso": "ac90576c-3d74-4582-83d3-e3a4db8667b1",
+      "nombre_recurso": "Diccionario de datos",
+      "formato_declarado": "XLSX",
+      "bytes_declarados": 10639,
+      "url": "https://datos.cdmx.gob.mx/dataset/6de99912-dad3-4f74-92f5-90bac36daa58/resource/ac90576c-3d74-4582-83d3-e3a4db8667b1/download/ac90576c-3d74-4582-83d3-e3a4db8667b1.xlsx",
+      "ruta": "entradas/C2-006/ac90576c-3d74-4582-83d3-e3a4db8667b1.xlsx",
+      "estado": "descargado",
+      "bytes": 10639,
+      "tamano_coincide_ficha": true,
+      "sha256": "e76cd2af4efcd1b55e77b75c307eabf5cb960cd6502db1952a316bbe78bf7c48",
+      "md5": "1ae1596ab17de3956617653f28b24459",
+      "fecha_recepcion_utc": "2026-11-19T00:27:22.038575+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400060008000000"
+    },
+    {
+      "clave": "C2-006",
+      "fila_excel": 20,
+      "tema": "2. Población, vivienda y hogares (sociodemográfico)",
+      "titulo_conjunto": "Características demográficas AGEB (Censo 2020)",
+      "id_conjunto": "6de99912-dad3-4f74-92f5-90bac36daa58",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/caracteristicas-demograficas-de-la-poblacion-ageb-censo-2020",
+      "id_recurso": "593c12fd-4ff0-47b4-ab98-f5e930afd0e9",
+      "nombre_recurso": "Características demográficas (Nivel AGEB)",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 5760631,
+      "url": "https://datos.cdmx.gob.mx/dataset/6de99912-dad3-4f74-92f5-90bac36daa58/resource/593c12fd-4ff0-47b4-ab98-f5e930afd0e9/download/593c12fd-4ff0-47b4-ab98-f5e930afd0e9.zip",
+      "ruta": "entradas/C2-006/593c12fd-4ff0-47b4-ab98-f5e930afd0e9.zip",
+      "estado": "descargado",
+      "bytes": 5760631,
+      "tamano_coincide_ficha": true,
+      "sha256": "efe0ca2d068e42af97e270b0238668601fe7c177cc88f3d571956075ec3cb742",
+      "md5": "9a05290f435759bf03771a58eeed7308",
+      "fecha_recepcion_utc": "2026-11-19T00:27:22.306756+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b0304140000000800ef74"
+    }
+  ],
+  "crs_origen": "EPSG:4326",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "alc": "alc",
+    "loc": "loc",
+    "amb_loc": "amb_loc",
+    "ageb": "ageb",
+    "pob": "pob",
+    "p_3ymas": "p_3ymas",
+    "p_12ymas": "p_12ymas",
+    "p_nacoe": "p_nacoe",
+    "p_vivoe": "p_vivoe",
+    "p_hli": "p_hli",
+    "p_hli_nhe": "p_hli_nhe",
+    "p_hli_he": "p_hli_he",
+    "p_afromex": "p_afromex",
+    "t_nacoe": "t_nacoe",
+    "t_vivoe": "t_vivoe",
+    "t_hli": "t_hli",
+    "t_hli_nhe": "t_hli_nhe",
+    "t_hli_he": "t_hli_he",
+    "t_afromex": "t_afromex"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "2 registros conservados en revision, fuera de la capa dibujable. No se inventó ubicación.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://w3id.org/tlali/ps_r02/esquema_fdo.json",
+  "title": "FDO de la Política S (PS_r02): JANUS 6 campos + kernel de la serie I + tipo codigo + padres_json",
+  "description": "Un FDO (objeto digital FAIR) describe un objeto de la evaluación (código, dato, modelo, resultado, reporte): de dónde sale, qué dice, qué implica y qué no dice, con huella SHA-256. Los FDO heredados de PS_r01 conservan su release y su esquema (sin padres_json).",
+  "type": "object",
+  "required": ["fdo_id", "id", "pid", "huella", "tipo", "nombre", "release", "data_kind", "fuente_traza",
+               "simple", "experto", "indicador", "implicacion", "limites", "padres", "salidas", "acceso", "licencia", "acceptance", "creado"],
+  "properties": {
+    "fdo_id": {"type": "string", "pattern": "^fdo-[a-z_]+-[a-z0-9-]+-[0-9a-f]{8}$", "description": "Nombre del archivo JSON del FDO (sin .json)"},
+    "id": {"type": "string", "pattern": "^cartovisor:PS:r0[12]:"},
+    "pid": {"type": "string", "pattern": "^urn:x-cartovisor:fdo:sha256:[0-9a-f]{64}$", "description": "Identificador persistente provisional formado con la huella"},
+    "huella": {"type": "string", "description": "SHA-256 del contenido sin 'creado' ni identificadores"},
+    "tipo": {"enum": ["codigo", "fuente", "documento_politica", "calidad", "armonizacion", "indicador", "poligonos", "metodo", "resultado", "prueba", "reporte"]},
+    "release": {"enum": ["PS_r01", "PS_r02"]},
+    "data_kind": {"enum": ["real", "synthetic", "mixed", "synthetic_substitute", "documento"]},
+    "fuente_traza": {"type": "object", "required": ["insumos", "script", "config_sha256", "padres"],
+                     "description": "Insumos con huella, script que lo produjo (ruta y SHA-256), huella de la configuración y padres"},
+    "simple": {"type": "string", "description": "Qué dice, para quien decide"},
+    "experto": {"type": "string", "description": "Método, parámetros y cifras para quien revisa"},
+    "indicador": {"description": "Valor(es) que respalda"},
+    "implicacion": {"type": "string", "description": "Qué significa para la decisión"},
+    "limites": {"type": "string", "description": "Qué NO dice"},
+    "padres": {"type": "array", "items": {"type": "string"}, "description": "fdo_id de los objetos de los que se deriva (incluye el FDO del código que lo produjo)"},
+    "padres_json": {"type": "array", "items": {"type": "string"}, "description": "Nombres de archivo JSON de los padres, para navegar la cadena (PS_r02)"},
+    "salidas": {"type": "array", "items": {"type": "object", "required": ["ruta", "sha256", "bytes"]}, "description": "Archivos que respalda, con ruta relativa a la carpeta de la corrida"},
+    "prueba_falsable": {"type": ["object", "null"]},
+    "acceso": {"enum": ["restringido", "abierto"]},
+    "acceptance": {"type": "object", "required": ["technical", "scientific_eligible", "ui_verified", "public_release_authorized"]}
+  }
+}

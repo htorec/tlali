@@ -1,0 +1,114 @@
+{
+  "id": "c4_018_1ra_red_vial_primaria_acceso_controlado_cdmx_09_23",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c4_018_1ra_red_vial_primaria_acceso_controlado_cdmx_09_23",
+  "version": "1.0.0",
+  "clave_inventario": "C4-018",
+  "fila_excel": 86,
+  "titulo_inventario": "Vialidades primarias de la Ciudad de México",
+  "titulo_portal": "Vialidades primarias de la Ciudad de México",
+  "tema": "4. Movilidad",
+  "subtema": "Red vial",
+  "descripcion_oficial": "En este conjunto de datos podrás encontrar información de las vialidades primarias de acceso controlado de la Ciudad de México, como su clasificación, nombre, tipo de vía, carriles y sentido.",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/vialidades-de-la-ciudad-de-mexico",
+  "productor": "Secretaría de Movilidad (SEMOVI)",
+  "organizacion": "Secretaría de Movilidad (SEMOVI)",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:26.268175+00:00",
+      "2026-11-19T00:27:26.306713+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:38:38.380998",
+    "metadata_modified": "2026-09-01T22:59:20.363198",
+    "version_declarada": "",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C4-018",
+    "modo": "archivo",
+    "ruta": "extraidos/C4-018/f246ca7d-ff19-472f-9cf3-556e55c4e34a/1ra_Red_vial_primaria_acceso_controlado_cdmx_09_23.shp",
+    "recurso": "f246ca7d-ff19-472f-9cf3-556e55c4e34a",
+    "id": "c4_018_1ra_red_vial_primaria_acceso_controlado_cdmx_09_23"
+  },
+  "entrada_sha256": "3f7cefea7a85247ee7c993f918c564769bb253dfe75bc55265dcddee9cdabaad",
+  "recursos_originales": [
+    {
+      "clave": "C4-018",
+      "fila_excel": 86,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "Vialidades primarias de la Ciudad de México",
+      "id_conjunto": "b3514d29-dedc-4006-90f3-156e0c56fb90",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/vialidades-de-la-ciudad-de-mexico",
+      "id_recurso": "f246ca7d-ff19-472f-9cf3-556e55c4e34a",
+      "nombre_recurso": "Mapa de las vialidades primarias de la Ciudad de México ",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 926944,
+      "url": "https://datos.cdmx.gob.mx/dataset/b3514d29-dedc-4006-90f3-156e0c56fb90/resource/f246ca7d-ff19-472f-9cf3-556e55c4e34a/download/f246ca7d-ff19-472f-9cf3-556e55c4e34a.zip",
+      "ruta": "entradas/C4-018/f246ca7d-ff19-472f-9cf3-556e55c4e34a.zip",
+      "estado": "descargado",
+      "bytes": 926944,
+      "tamano_coincide_ficha": true,
+      "sha256": "aa9e0cd82dd4025a5273c08fa094b3ca7f19c5983d998f5fad51546eaaaf42fe",
+      "md5": "ce909f9b699df4049f1dc7c361fbf272",
+      "fecha_recepcion_utc": "2026-11-19T00:27:26.268175+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b0304140000000000dd6a"
+    },
+    {
+      "clave": "C4-018",
+      "fila_excel": 86,
+      "tema": "4. Movilidad",
+      "titulo_conjunto": "Vialidades primarias de la Ciudad de México",
+      "id_conjunto": "b3514d29-dedc-4006-90f3-156e0c56fb90",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/vialidades-de-la-ciudad-de-mexico",
+      "id_recurso": "bb5e67e7-daa7-464d-b77d-7c58db82ecf3",
+      "nombre_recurso": "Diccionario de datos",
+      "formato_declarado": "XLSX",
+      "bytes_declarados": 10447,
+      "url": "https://datos.cdmx.gob.mx/dataset/b3514d29-dedc-4006-90f3-156e0c56fb90/resource/bb5e67e7-daa7-464d-b77d-7c58db82ecf3/download/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "ruta": "entradas/C4-018/bb5e67e7-daa7-464d-b77d-7c58db82ecf3.xlsx",
+      "estado": "descargado",
+      "bytes": 10447,
+      "tamano_coincide_ficha": true,
+      "sha256": "c75441cb78bfa3837bf906a4ed7af635e8a7d393721b9f62766a79ec88fa41fc",
+      "md5": "5b6f2b822f197ca127eae9168e5d707c",
+      "fecha_recepcion_utc": "2026-11-19T00:27:26.306713+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400060008000000"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "ID_VIA": "id_via",
+    "NOMBRE": "nombre",
+    "ID_NOM": "id_nom",
+    "NOMENCLAT": "nomenclat",
+    "TIPO_VIA": "tipo_via",
+    "CARRILES": "carriles",
+    "NIVEL": "nivel",
+    "CIRCULA": "circula",
+    "ALCALDIA": "alcaldia"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición.",
+    "Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

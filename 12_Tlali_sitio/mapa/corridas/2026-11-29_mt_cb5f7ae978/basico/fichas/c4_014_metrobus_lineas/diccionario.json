@@ -1,0 +1,244 @@
+{
+  "campos": [
+    {
+      "campo_origen": "SISTEMA",
+      "campo_entrega": "sistema",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "SISTEMA",
+          "definicion": "Es el nombre del Sistema de Transporte Público",
+          "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+          "hoja": "Descriptor Líneas Metrobús ",
+          "declaraciones": {
+            "Campo": "SISTEMA",
+            "Descripción": "Es el nombre del Sistema de Transporte Público"
+          }
+        },
+        {
+          "campo": "SISTEMA",
+          "definicion": "Es el nombre del Sistema de Transporte Público",
+          "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+          "hoja": "Descriptor Estaciones Metrobús",
+          "declaraciones": {
+            "Campo": "SISTEMA",
+            "Descripción": "Es el nombre del Sistema de Transporte Público"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "RUTA",
+      "campo_entrega": "ruta",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "RUTA",
+          "definicion": "Es el nombre del recorrido que se realiza desde una estación inicial a una estación final",
+          "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+          "hoja": "Descriptor Líneas Metrobús ",
+          "declaraciones": {
+            "Campo": "RUTA",
+            "Descripción": "Es el nombre del recorrido que se realiza desde una estación inicial a una estación final"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "TRAMO",
+      "campo_entrega": "tramo",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 10,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "TRAMO",
+          "definicion": "Es la parte que comprende una sección de la ruta de la línea",
+          "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+          "hoja": "Descriptor Líneas Metrobús ",
+          "declaraciones": {
+            "Campo": "TRAMO",
+            "Descripción": "Es la parte que comprende una sección de la ruta de la línea"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "LINEA",
+      "campo_entrega": "linea",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "LINEA",
+          "definicion": "Es el número de la línea",
+          "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+          "hoja": "Descriptor Líneas Metrobús ",
+          "declaraciones": {
+            "Campo": "LINEA",
+            "Descripción": "Es el número de la línea"
+          }
+        },
+        {
+          "campo": "LINEA",
+          "definicion": "Es el número de la línea",
+          "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+          "hoja": "Descriptor Estaciones Metrobús",
+          "declaraciones": {
+            "Campo": "LINEA",
+            "Descripción": "Es el número de la línea"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "SISTEMA",
+      "definicion": "Es el nombre del Sistema de Transporte Público",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Líneas Metrobús ",
+      "declaraciones": {
+        "Campo": "SISTEMA",
+        "Descripción": "Es el nombre del Sistema de Transporte Público"
+      }
+    },
+    {
+      "campo": "LINEA",
+      "definicion": "Es el número de la línea",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Líneas Metrobús ",
+      "declaraciones": {
+        "Campo": "LINEA",
+        "Descripción": "Es el número de la línea"
+      }
+    },
+    {
+      "campo": "RUTA",
+      "definicion": "Es el nombre del recorrido que se realiza desde una estación inicial a una estación final",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Líneas Metrobús ",
+      "declaraciones": {
+        "Campo": "RUTA",
+        "Descripción": "Es el nombre del recorrido que se realiza desde una estación inicial a una estación final"
+      }
+    },
+    {
+      "campo": "TRAMO",
+      "definicion": "Es la parte que comprende una sección de la ruta de la línea",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Líneas Metrobús ",
+      "declaraciones": {
+        "Campo": "TRAMO",
+        "Descripción": "Es la parte que comprende una sección de la ruta de la línea"
+      }
+    },
+    {
+      "campo": "SISTEMA",
+      "definicion": "Es el nombre del Sistema de Transporte Público",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Estaciones Metrobús",
+      "declaraciones": {
+        "Campo": "SISTEMA",
+        "Descripción": "Es el nombre del Sistema de Transporte Público"
+      }
+    },
+    {
+      "campo": "NOMBRE",
+      "definicion": "Es el nombre de la estación",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Estaciones Metrobús",
+      "declaraciones": {
+        "Campo": "NOMBRE",
+        "Descripción": "Es el nombre de la estación"
+      }
+    },
+    {
+      "campo": "LINEA",
+      "definicion": "Es el número de la línea",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Estaciones Metrobús",
+      "declaraciones": {
+        "Campo": "LINEA",
+        "Descripción": "Es el número de la línea"
+      }
+    },
+    {
+      "campo": "EST",
+      "definicion": "Es el número de la estación, la numeración comienza por cada línea",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Estaciones Metrobús",
+      "declaraciones": {
+        "Campo": "EST",
+        "Descripción": "Es el número de la estación, la numeración comienza por cada línea"
+      }
+    },
+    {
+      "campo": "CVE_EST",
+      "definicion": "Es la clave de estación compuesta por dos letras del Sistema de Transporte, la línea y el número de la estación ",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Estaciones Metrobús",
+      "declaraciones": {
+        "Campo": "CVE_EST",
+        "Descripción": "Es la clave de estación compuesta por dos letras del Sistema de Transporte, la línea y el número de la estación "
+      }
+    },
+    {
+      "campo": "CVE_EOD17",
+      "definicion": "Es la clave que de la Encuesta Origen Destino en Hogares de la Zona Metropolitana del Valle de México 2017",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Estaciones Metrobús",
+      "declaraciones": {
+        "Campo": "CVE_EOD17",
+        "Descripción": "Es la clave que de la Encuesta Origen Destino en Hogares de la Zona Metropolitana del Valle de México 2017"
+      }
+    },
+    {
+      "campo": "TIPO",
+      "definicion": "Es el tipo de estación: Terminal, Transbordo, Intermedia",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Estaciones Metrobús",
+      "declaraciones": {
+        "Campo": "TIPO",
+        "Descripción": "Es el tipo de estación: Terminal, Transbordo, Intermedia"
+      }
+    },
+    {
+      "campo": "ALCALDIAS",
+      "definicion": "Es el nombre de la alcaldía",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Estaciones Metrobús",
+      "declaraciones": {
+        "Campo": "ALCALDIAS",
+        "Descripción": "Es el nombre de la alcaldía"
+      }
+    },
+    {
+      "campo": "AÑO",
+      "definicion": "Es el año en el que comenzó a funcionar la estación",
+      "documento": "entradas/C4-014/61fd8d85-9598-4dfe-890b-2780ed26efc8.xlsx",
+      "hoja": "Descriptor Estaciones Metrobús",
+      "declaraciones": {
+        "Campo": "AÑO",
+        "Descripción": "Es el año en el que comenzó a funcionar la estación"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

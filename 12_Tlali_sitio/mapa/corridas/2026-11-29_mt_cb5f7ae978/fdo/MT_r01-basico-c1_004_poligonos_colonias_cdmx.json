@@ -1,0 +1,98 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c1_004_poligonos_colonias_cdmx",
+ "titulo": "Catálogo de colonias (Datos abiertos) — poligonos_colonias_cdmx",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C1-004",
+  "paquete": "C1_procesados.zip",
+  "paquete_sha256": "83fb86dc35a7430d06bf1162ed55af5bc87c06b10f776289cf7d1fdc02b0ab40",
+  "gpkg": "capas/c1_004_poligonos_colonias_cdmx/c1_004_poligonos_colonias_cdmx.gpkg",
+  "gpkg_sha256": "7c2afb6bc13744d57745878c221cca6cb9e1c557b1703f67e71a0d1ba17affb7",
+  "geojson": "capas/c1_004_poligonos_colonias_cdmx/c1_004_poligonos_colonias_cdmx.geojson",
+  "geojson_sha256": "a656952cc5363e09b11533bd6368d673dfb70158178adb9416f0dd73e7e8b762",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/catalogo-de-colonias-datos-abiertos",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "simplificacion",
+   "tolerancia_m": 1.0,
+   "crs": "EPSG:32614",
+   "preserva_topologia_por_registro": true,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 1.036,
+   "desviacion_maxima_declarada_m": 2.0
+  }
+ ],
+ "simple": "Catálogo de colonias (Datos abiertos) — poligonos_colonias_cdmx: 1,543 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C1-004 v1.0.0 (capas/c1_004_poligonos_colonias_cdmx/c1_004_poligonos_colonias_cdmx.gpkg); dibujo simplificado; atributos originales por registro_id.",
+ "limites": "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c1_004_poligonos_colonias_cdmx/ficha.html",
+   "sha256": "0ccd5f70929361d29a0027fb40b37b100040c75d06f3e88a056e9e1678093547",
+   "bytes": 4231
+  },
+  {
+   "ruta": "basico/fichas/c1_004_poligonos_colonias_cdmx/metadata.json",
+   "sha256": "51f63eed669dd61fe9d9d198de14a7cee99983cf8352eed40a42ccaf4cade3e8",
+   "bytes": 4232
+  },
+  {
+   "ruta": "basico/fichas/c1_004_poligonos_colonias_cdmx/diccionario.json",
+   "sha256": "9299be70850cb1a0808ea18fedad6058226498b13f96e4aed84d37b50f77e638",
+   "bytes": 2262
+  },
+  {
+   "ruta": "basico/geometrias/c1_004_poligonos_colonias_cdmx.js",
+   "sha256": "e1405f4077e6bf5176c1b20361a3f6a6a2a89aa0fefc141c2327c2cc0248ee52",
+   "bytes": 1939657
+  },
+  {
+   "ruta": "basico/atributos/c1_004_poligonos_colonias_cdmx.js",
+   "sha256": "089faa2528dbbca309232b10fe1099ede1b5b37fbdc0266b9707ca9e2b1b7898",
+   "bytes": 271198
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c1_004_poligonos_colonias_cdmx",
+ "pid": "urn:x-cartovisor:fdo:sha256:be9aa341336e6617146072c36e30aa261a3a927589eafdea1987ee18e29db286",
+ "huella": "be9aa341336e6617146072c36e30aa261a3a927589eafdea1987ee18e29db286",
+ "creado": "2026-11-29T05:03:05-06:00"
+}

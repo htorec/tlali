@@ -1,0 +1,60 @@
+{
+  "tipo": "metodo",
+  "nombre": "did_escalonado_y_estudio_de_eventos",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "documento",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/estimadores.py",
+      "sha256": "6ef65bbe735446acf84e56731ede4adf91673bf2d535b38dbdce421c84d797c9"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Método para medir el efecto del programa: compara cómo cambian los corredores intervenidos frente a corredores parecidos que no lo fueron, oleada por oleada (diferencias en diferencias escalonadas).",
+  "experto": "DiD (diferencias en diferencias) escalonado tipo Callaway-Sant'Anna con nunca tratados, en razón (tendencias paralelas multiplicativas, apropiado para conteos); base = promedio de 12 meses previos; placebo con base [g-24, g-13]; ventana posterior opcional (desde); bootstrap por corredor estratificado (499 réplicas), IC 90% = estimación ± t(G-1)·EE; TWFE (efectos fijos de dos vías) e ingenuos como contraste; WDQ (cociente ponderado de desplazamiento) de Bowers y Johnson; subgrupos Q1 y H1 con los mismos controles.",
+  "indicador": null,
+  "implicacion": "Es el estimador preregistrado; sus resultados se califican contra la verdad sintética en el anexo técnico.",
+  "limites": "Con 10 corredores por oleada la inferencia es imprecisa. La base de 12 meses es una variante declarada de CS. Supone tendencias paralelas (válidas por construcción en la simulación, no necesariamente en la realidad). La diferencia H1 usa EE combinados suponiendo independencia.",
+  "padres": [
+    "fdo-resultado-panel-sintetico-observado-12d7711f",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-poligonos-asignacion-corredores-1e62076c",
+    "fdo-poligonos-corredores-candidatos-65b234b5",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-resultado-panel-sintetico-observado-12d7711f.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-poligonos-asignacion-corredores-1e62076c.json",
+    "fdo-poligonos-corredores-candidatos-65b234b5.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [],
+  "parametros": {
+    "bootstrap": 499,
+    "base_meses": 12
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:34-06:00",
+  "fdo_id": "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+  "id": "cartovisor:PS:r03:metodo:did-escalonado-y-estudio-de-eventos",
+  "pid": "urn:x-cartovisor:fdo:sha256:c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a",
+  "huella": "c5266e31d455efba5fde7e074701b717d869c41ba1e17aa90b39b415062b797a"
+}

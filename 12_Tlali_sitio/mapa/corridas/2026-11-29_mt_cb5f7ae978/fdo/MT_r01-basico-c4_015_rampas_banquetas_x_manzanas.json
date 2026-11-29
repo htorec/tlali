@@ -1,0 +1,274 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c4_015_rampas_banquetas_x_manzanas",
+ "titulo": "Banquetas y Rampas por manzana — rampas_banquetas_x_manzanas",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C4-015",
+  "paquete": "C4_procesados.zip",
+  "paquete_sha256": "718b599be50df9bf5166e768a3204195098e19257a0d5f48b781391e55796754",
+  "gpkg": "capas/c4_015_rampas_banquetas_x_manzanas/c4_015_rampas_banquetas_x_manzanas.gpkg",
+  "gpkg_sha256": "ac84d3b618c5525662043b6b58662870c1e9b0b1eb41b77eb99f485098085024",
+  "geojson": "capas/c4_015_rampas_banquetas_x_manzanas/c4_015_rampas_banquetas_x_manzanas.geojson",
+  "geojson_sha256": "458088dd2b66a8fadef161b38803d13d984112016491eeff20aa393b3101ca87",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/banquetas-y-rampas-por-manzana",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "nivel_general",
+   "criterio": "todas las geometrías simplificadas 15 m",
+   "tolerancia_m": 15.0,
+   "uso": "solo dibujar con zoom < 14"
+  },
+  {
+   "paso": "particion",
+   "por": "alcaldía (C1-003) según el centroide; no se cortan geometrías",
+   "partes": 17,
+   "uso": "cargar sólo las alcaldías visibles con zoom ≥ 14"
+  },
+  {
+   "paso": "simplificacion",
+   "tolerancia_m": 1.0,
+   "crs": "EPSG:32614",
+   "uso": "solo dibujar (nivel detalle)"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 1.011,
+   "desviacion_maxima_declarada_m": 2.0
+  }
+ ],
+ "simple": "Banquetas y Rampas por manzana — rampas_banquetas_x_manzanas: 64,281 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C4-015 v1.0.0 (capas/c4_015_rampas_banquetas_x_manzanas/c4_015_rampas_banquetas_x_manzanas.gpkg); dibujo dos_niveles; atributos originales por registro_id.",
+ "limites": "64221 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente. Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c4_015_rampas_banquetas_x_manzanas/ficha.html",
+   "sha256": "65d0c52b3280737a3dc1eaef30e24965449a2fa3d92f1622954630a788eaf2b7",
+   "bytes": 3976
+  },
+  {
+   "ruta": "basico/fichas/c4_015_rampas_banquetas_x_manzanas/metadata.json",
+   "sha256": "e69189ea313cfe5bcde497321689615ec672bad0f8b54d39078fdd23c5cb978d",
+   "bytes": 5312
+  },
+  {
+   "ruta": "basico/fichas/c4_015_rampas_banquetas_x_manzanas/diccionario.json",
+   "sha256": "8095ad16241b15b1a30c0dbf1a86c2a5fc1d13ed217a0b286a537e9395ec150a",
+   "bytes": 12159
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__general.js",
+   "sha256": "2f5c5380ff1e9e7afcb1b6cd28b7f02ca37f71a3cd9887b3f63fbc371d0dc784",
+   "bytes": 18546613
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09002.js",
+   "sha256": "e1ed2fcf54aa4d018ae43b14b360557440540ab4e1a4b8178a25cabd7b155be2",
+   "bytes": 933005
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09003.js",
+   "sha256": "dcf046ce1997f00118429cf2e15989b716cc246b45d68da791d8aceac6f4bd9e",
+   "bytes": 1895230
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09004.js",
+   "sha256": "41edb0719403f1b10f69230f2a5367339b4f07be149d67e89586927beee0518e",
+   "bytes": 729129
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09005.js",
+   "sha256": "e6cf48ca7d7ecab3a6b54c3ecdad3b883566659ca67700e68a1cb7ba30177e70",
+   "bytes": 2684539
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09006.js",
+   "sha256": "1428b9ea3fc4a0088d31033a0b941126843cc796c497c5a044f40f77862e1572",
+   "bytes": 821606
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09007.js",
+   "sha256": "3bd17fc84d3ad913b26fe6432104b0eb96e4585aa99cc73aefec150f8329153f",
+   "bytes": 4436533
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09008.js",
+   "sha256": "d480fede79a1a56714896594db402f3796767b11e79ece01963e915ab8edf189",
+   "bytes": 683736
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09009.js",
+   "sha256": "1253344819c6dc653548d02f96eae359d337d0372542a8a471e840c49acc663b",
+   "bytes": 662159
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09010.js",
+   "sha256": "24aeba9d9bfa90a90809584495e8edeb778b90d1977544b82066093c9186ccad",
+   "bytes": 2099071
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09011.js",
+   "sha256": "59d62fb956a1c0daa6268bfaf93bb05fe747c48949ab5e06ce43d4fb53690aa6",
+   "bytes": 1200262
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09012.js",
+   "sha256": "8e0d58d01727f49835c8ddd598878abfb6d347c73d3964abb46164a2139589c5",
+   "bytes": 2245057
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09013.js",
+   "sha256": "0bfb2ec9a82f27d56ee102e897f03aff4c3bb5ce1b5215dc1dca57883903aaf7",
+   "bytes": 1678050
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09014.js",
+   "sha256": "0c7ac8425b37657be117a0b6567c013aad2ff09d5c032edb2f8e22d25c443c89",
+   "bytes": 633500
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09015.js",
+   "sha256": "8507740dc52b0ee44a5138e943e1893efc7a673ebf67a5d428a7e2fd53e9d1f3",
+   "bytes": 751473
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09016.js",
+   "sha256": "26f6e0daac265b88f8b662c57732a01d57448cdb7e689c0c50d5234e156fc3d5",
+   "bytes": 947232
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__09017.js",
+   "sha256": "44fce383afb03c23871835d02bde5ae837a23e86d704a4abffdb99eefc1aa54f",
+   "bytes": 940782
+  },
+  {
+   "ruta": "basico/geometrias/c4_015_rampas_banquetas_x_manzanas__fuera.js",
+   "sha256": "5b46d7d7ab39baee17db14c78847c4f00869e74265a16f47ec3a71834018f7cf",
+   "bytes": 1511
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09002.js",
+   "sha256": "57d37e4b677928542e19ed2ee9eabdd0b4dac09c17c8758b1db7fb220020ae1b",
+   "bytes": 363091
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09003.js",
+   "sha256": "4369e221d24f5ba00c457e319a0f5020889b36272b5dc293cc252250d3f047ee",
+   "bytes": 566418
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09004.js",
+   "sha256": "c4e8702f0430a5e660592d1eea0dac0a2cb73c9af89e6ad6e8f609471a62c81f",
+   "bytes": 122669
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09005.js",
+   "sha256": "fe9c5fba6e4ffadd676f4442ca17843db39a3f2b39063d705b3533097ef25034",
+   "bytes": 1015908
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09006.js",
+   "sha256": "0eac6ff202e39aee6a7cb05db19edb40df0e5c83257d940d6fbc6080b120097d",
+   "bytes": 337201
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09007.js",
+   "sha256": "868158a1ff0ababb7d28294d258317b1e95e65eeca1bdce8f5fb4ae52bd90919",
+   "bytes": 1763307
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09008.js",
+   "sha256": "2c92af70cea43995afe6a5925e74ffbb93f6629035f14d1cc4d2098c5f700f5f",
+   "bytes": 174456
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09009.js",
+   "sha256": "7afd448af39e6ce282ce15a33f1569f8a13da6a641612c76025bc33b8c20a6f4",
+   "bytes": 120732
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09010.js",
+   "sha256": "cb65eafe5059d939b697062602665714b77eb41209014580da6722f3d2723c22",
+   "bytes": 635103
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09011.js",
+   "sha256": "3e87538247e8b2d2d40904f564a0280169addf2520ac6416fb4d9baee6cacccd",
+   "bytes": 379914
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09012.js",
+   "sha256": "9e2280f268b659011370ec93b35269dc1a49f02aa7c6c5428b08e04c6eb8cd70",
+   "bytes": 608725
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09013.js",
+   "sha256": "4dbbc8dcd4d77cdc50ad1506714411c5d56e113c785f116641ca52884a5597ce",
+   "bytes": 346881
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09014.js",
+   "sha256": "5a233cdc8a7db2f1ddbea45cb6054112c964969a797270b15a921b3fcfe24131",
+   "bytes": 269441
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09015.js",
+   "sha256": "774f25726fc5eeb90be5e1b268354b91f5753b1bf7ad4a29760232555ab69ec8",
+   "bytes": 331272
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09016.js",
+   "sha256": "66790e5cacd0b58ed5a9822d8f5336ae8f31db65da80178ae9adb92623b452a9",
+   "bytes": 314090
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__09017.js",
+   "sha256": "1174db66da3150fd5a19d9494745d1e4613c9771e313b26ff72180f131eba738",
+   "bytes": 409438
+  },
+  {
+   "ruta": "basico/atributos/c4_015_rampas_banquetas_x_manzanas__fuera.js",
+   "sha256": "45d2d0692409504228e8f7630775e3dfb037efb495b23e0406fc6c1ad6dc5a16",
+   "bytes": 811
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c4_015_rampas_banquetas_x_manzanas",
+ "pid": "urn:x-cartovisor:fdo:sha256:022dffc5b20780825ef8cd360310944202c7ddd61d5a765beccdcf4ef14170de",
+ "huella": "022dffc5b20780825ef8cd360310944202c7ddd61d5a765beccdcf4ef14170de",
+ "creado": "2026-11-29T05:04:10-06:00"
+}

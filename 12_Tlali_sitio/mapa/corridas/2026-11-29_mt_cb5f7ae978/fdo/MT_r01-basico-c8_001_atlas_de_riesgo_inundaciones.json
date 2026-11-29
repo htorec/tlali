@@ -1,0 +1,274 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c8_001_atlas_de_riesgo_inundaciones",
+ "titulo": "Atlas de riesgo - Inundaciones — atlas_de_riesgo_inundaciones",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C8-001",
+  "paquete": "C8_procesados.zip",
+  "paquete_sha256": "509d48e4bf87858b4736a94f8c602a19e40545ff86d9ad30c63e5dc3de2c10b0",
+  "gpkg": "capas/c8_001_atlas_de_riesgo_inundaciones/c8_001_atlas_de_riesgo_inundaciones.gpkg",
+  "gpkg_sha256": "838b229a0dd765e344d42e8829cf98c794776986af538b3f45c382bc8ad2134b",
+  "geojson": "capas/c8_001_atlas_de_riesgo_inundaciones/c8_001_atlas_de_riesgo_inundaciones.geojson",
+  "geojson_sha256": "e4694dccc0a38c5e050aba1471cd17c25d10fd165ea5323c7ebc87230de848dc",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/atlas-de-riesgo-inundaciones",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "nivel_general",
+   "criterio": "todas las geometrías simplificadas 15 m",
+   "tolerancia_m": 15.0,
+   "uso": "solo dibujar con zoom < 14"
+  },
+  {
+   "paso": "particion",
+   "por": "alcaldía (C1-003) según el centroide; no se cortan geometrías",
+   "partes": 17,
+   "uso": "cargar sólo las alcaldías visibles con zoom ≥ 14"
+  },
+  {
+   "paso": "simplificacion",
+   "tolerancia_m": 1.0,
+   "crs": "EPSG:32614",
+   "uso": "solo dibujar (nivel detalle)"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 1.669,
+   "desviacion_maxima_declarada_m": 2.0
+  }
+ ],
+ "simple": "Atlas de riesgo - Inundaciones — atlas_de_riesgo_inundaciones: 4,908 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C8-001 v1.0.0 (capas/c8_001_atlas_de_riesgo_inundaciones/c8_001_atlas_de_riesgo_inundaciones.gpkg); dibujo dos_niveles; atributos originales por registro_id.",
+ "limites": "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c8_001_atlas_de_riesgo_inundaciones/ficha.html",
+   "sha256": "9c2eddbd4a8726fda0183b8d7d9686a2dc07049abb864e3b6de974f2e1126151",
+   "bytes": 5423
+  },
+  {
+   "ruta": "basico/fichas/c8_001_atlas_de_riesgo_inundaciones/metadata.json",
+   "sha256": "157efa026ffe5c61dd8f7daf953987ac9334bf43d60ceb468d1df2056cbd9219",
+   "bytes": 8144
+  },
+  {
+   "ruta": "basico/fichas/c8_001_atlas_de_riesgo_inundaciones/diccionario.json",
+   "sha256": "63ba4efdfdad2fd249bc3ca766007e0febe44e9690f6f0d4aac5c7f2d97db115",
+   "bytes": 5547
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__general.js",
+   "sha256": "f18e8e93f0dbf5ec82da598dc86c1b656b29f3929973a8dd70f1d4f24da6e700",
+   "bytes": 2371212
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09002.js",
+   "sha256": "17ad9bc5347cd52c4881ab99b09fff2236f37581fab9abe4c5f9dbbdc153eb32",
+   "bytes": 126052
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09003.js",
+   "sha256": "8ea3c9f204082f4b65e24244440449c962c0916e719620c21e02a6589cd1a5a3",
+   "bytes": 247712
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09004.js",
+   "sha256": "4cfa9b3f5e1c0581138b5b6c242cd04ceecf8e732040427ea320f677c250ace8",
+   "bytes": 217118
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09005.js",
+   "sha256": "ff8a58120bbfe3ba37238b320259f6f50876d90efe9919006498abd41b79400c",
+   "bytes": 406342
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09006.js",
+   "sha256": "61ee6285254da50cb66f9de26619b7f2b2298f24f543d9a8600c9d2150fd04e4",
+   "bytes": 111486
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09007.js",
+   "sha256": "5b912c7e54ad9b56385db9fd700a20e6bcd1e5c3d2f1a550f88c0748a5c38311",
+   "bytes": 581688
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09008.js",
+   "sha256": "4636c76b0174ba11c9202c8b7bf7eac203b4d8c29bc2e85ddbe43b8cfb1a2d79",
+   "bytes": 195604
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09009.js",
+   "sha256": "ab56a78a905a5d6135531244c82a39fcf5ffe216e43b59ca0ab336c75d18f93b",
+   "bytes": 364810
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09010.js",
+   "sha256": "f706af7e1cde1770efabb7d6349e7814a3e8ec6057190000fd2f55f0f2108e73",
+   "bytes": 546114
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09011.js",
+   "sha256": "9b9c39ef6c4583bb0f76056f378ed8377746b32037af4af2f78bd8f464f64fbd",
+   "bytes": 195566
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09012.js",
+   "sha256": "95b3eae34b9be32a38f821c95bf2fbf0fb70ec06ed99edae76378341234cae36",
+   "bytes": 701260
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09013.js",
+   "sha256": "9833e237eb6578428bd9ca546925dad61ac82a39a96ab47809711807cfb34d95",
+   "bytes": 547800
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09014.js",
+   "sha256": "7a18e4b4d7205977b7db8631aa6b1c6a9f2693c6833e3329a15d5c147e7d88ad",
+   "bytes": 99822
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09015.js",
+   "sha256": "48ea0dda4709ffa81d541a9651eb82e324c897bf568c0af073d0bcf2e6acba99",
+   "bytes": 147266
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09016.js",
+   "sha256": "09a54f2be7721b0221f975150dd5c4c6d3406d362a24f1278c8c1969d05d3cd3",
+   "bytes": 262930
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__09017.js",
+   "sha256": "bd0009c1746abd8cf45fd1330344dce4793ec1eead2a37af97f9983559b6a12a",
+   "bytes": 142254
+  },
+  {
+   "ruta": "basico/geometrias/c8_001_atlas_de_riesgo_inundaciones__fuera.js",
+   "sha256": "f40e17f3e5e7b792dbc5701c61bd26935abdebb22d62a1e185495d87d16e81a1",
+   "bytes": 1956
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09002.js",
+   "sha256": "e1c925fd10acd5289cbd095d729f00c30f8e0791e96968e63de06950299f865b",
+   "bytes": 176128
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09003.js",
+   "sha256": "9484aeecabe83f6b6ad99b11ad45a0d64182a8a9b4da7383b350205ded1ecf0c",
+   "bytes": 265148
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09004.js",
+   "sha256": "e56faf9920e7d599fbeaae015fd384ec3a80c5c5e5696c5e0694568274b301f6",
+   "bytes": 57458
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09005.js",
+   "sha256": "ea44802e2678844a771611718fede23defb3e6586cf829d4dea1453b0ed428d3",
+   "bytes": 524071
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09006.js",
+   "sha256": "d869781193f6b3d014bccc025df79645d1fdd84d606edbe141d347eb018ec28a",
+   "bytes": 187337
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09007.js",
+   "sha256": "5c05825a5a9f120abd618a12baf5850c0186ac4eca8cfed09eac59f8801c385d",
+   "bytes": 779740
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09008.js",
+   "sha256": "1d09f92d095cd4edc073fb84d4ac1f4f17b9c5afcaeef6f7f954171d70434720",
+   "bytes": 92119
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09009.js",
+   "sha256": "346dd2f98c4bdec70fa0a9b6f2758279e8bfc004d292eada3ef69438abedbdc1",
+   "bytes": 78842
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09010.js",
+   "sha256": "d54981f87e8eb305c1df520221c4ab769935cfcf2dfae7e5823b5433285fa181",
+   "bytes": 342351
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09011.js",
+   "sha256": "d4a0aad9a64c346427aa5491ac1a6f9d69d67468ac553f7d455c96eb16e57559",
+   "bytes": 194969
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09012.js",
+   "sha256": "9aa61af107c579eda6d1a3db7d17c8ebe86d9e03c2bdcbc4551c7699111140ac",
+   "bytes": 357131
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09013.js",
+   "sha256": "8f6b2b4755cac5d272eac543b4ac1684606c8a2e2acba4bdb765410e58d10a28",
+   "bytes": 216547
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09014.js",
+   "sha256": "ce678f664018af2c672b4135dd5d57ff4800e1f808f89542e25ba9c254d70121",
+   "bytes": 174149
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09015.js",
+   "sha256": "fec957fe009835391595f3af97b568f298486fa5a7e3e2c1f54bddbfecfa46e6",
+   "bytes": 260524
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09016.js",
+   "sha256": "5eec6a4bfe23dcc55f35bc5ac03cc7ab698532b874cf7c4e1b97c976df8a37d5",
+   "bytes": 224800
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__09017.js",
+   "sha256": "9d4d0684901462e715a60937304e3d9d042fb318dbc064d0279a664e2d9dd902",
+   "bytes": 260147
+  },
+  {
+   "ruta": "basico/atributos/c8_001_atlas_de_riesgo_inundaciones__fuera.js",
+   "sha256": "4e216191634778645625e59d3e4e84ed286290ea2a6792d0c36ef6f69d5571fe",
+   "bytes": 2080
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c8_001_atlas_de_riesgo_inundaciones",
+ "pid": "urn:x-cartovisor:fdo:sha256:5aa126801aed063b667b14c1399918778568d4fe71958b0da810178939d55319",
+ "huella": "5aa126801aed063b667b14c1399918778568d4fe71958b0da810178939d55319",
+ "creado": "2026-11-29T05:04:55-06:00"
+}

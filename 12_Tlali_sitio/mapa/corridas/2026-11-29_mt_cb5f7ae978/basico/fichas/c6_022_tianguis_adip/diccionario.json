@@ -1,0 +1,478 @@
+{
+  "campos": [
+    {
+      "campo_origen": "CONS",
+      "campo_entrega": "cons",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "CONS",
+          "definicion": "Número de tianguis registrado",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "1",
+            "nombre_de_variable": "ID",
+            "variable": "CONS",
+            "descripción_de_variable": "Número de tianguis registrado",
+            "clasificación_variable": "Número",
+            "tipo_variable": "Discreta"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ID_SUB_NOR",
+      "campo_entrega": "id_sub_nor",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ID_SUB_NOR",
+          "definicion": "Número de tianguis registrado por alcaldía",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "2",
+            "nombre_de_variable": "ID por alcaldía",
+            "variable": "ID_SUB_NOR",
+            "descripción_de_variable": "Número de tianguis registrado por alcaldía",
+            "clasificación_variable": "Número",
+            "tipo_variable": "Discreta"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ESTADO",
+      "campo_entrega": "estado",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ESTADO",
+          "definicion": "Estado en donde opera el tianguis",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "3",
+            "nombre_de_variable": "Estado",
+            "variable": "ESTADO",
+            "descripción_de_variable": "Estado en donde opera el tianguis",
+            "clasificación_variable": "Texto",
+            "tipo_variable": "Categorica"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "ALCALDÍA",
+      "campo_entrega": "alcaldia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "ALCALDÍA",
+          "definicion": "Alcaldía en donde opera el tianguis",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "4",
+            "nombre_de_variable": "Alcaldía",
+            "variable": "ALCALDÍA",
+            "descripción_de_variable": "Alcaldía en donde opera el tianguis",
+            "clasificación_variable": "Texto",
+            "tipo_variable": "Categorica"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "NOMBRE_COL",
+      "campo_entrega": "nombre_col",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NOMBRE_COL",
+          "definicion": "Colonia en donde opera el tianguis",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "5",
+            "nombre_de_variable": "Colonia",
+            "variable": "NOMBRE_COL",
+            "descripción_de_variable": "Colonia en donde opera el tianguis",
+            "clasificación_variable": "Texto",
+            "tipo_variable": "Categorica"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "COORD_UTM_",
+      "campo_entrega": "coord_utm",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "COORD_UTM_",
+          "definicion": "Coordenada UTM sobre eje X",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "6",
+            "nombre_de_variable": "Coordenada X UTM",
+            "variable": "COORD_UTM_",
+            "descripción_de_variable": "Coordenada UTM sobre eje X",
+            "clasificación_variable": "Coordenada",
+            "tipo_variable": "Continua"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "COORD_UTM1",
+      "campo_entrega": "coord_utm1",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "COORD_UTM1",
+          "definicion": "Coordenada UTM sobre eje Y",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "7",
+            "nombre_de_variable": "Coordenada Y UTM",
+            "variable": "COORD_UTM1",
+            "descripción_de_variable": "Coordenada UTM sobre eje Y",
+            "clasificación_variable": "Coordenada",
+            "tipo_variable": "Continua"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "GIRO",
+      "campo_entrega": "giro",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 1053,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "GIRO",
+          "definicion": "Giros y actividades desarrolladas en el tianguis",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "8",
+            "nombre_de_variable": "Giro del tianguis",
+            "variable": "GIRO",
+            "descripción_de_variable": "Giros y actividades desarrolladas en el tianguis",
+            "clasificación_variable": "Texto",
+            "tipo_variable": "Categorica"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "DÍA",
+      "campo_entrega": "dia",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "DÍA",
+          "definicion": "Días en los que opera el tianguis",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "9",
+            "nombre_de_variable": "Días de operación",
+            "variable": "DÍA",
+            "descripción_de_variable": "Días en los que opera el tianguis",
+            "clasificación_variable": "Texto",
+            "tipo_variable": "Categorica"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "HORARIO",
+      "campo_entrega": "horario",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "HORARIO",
+          "definicion": "Horario en el que opera el tianguis",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "10",
+            "nombre_de_variable": "Horario",
+            "variable": "HORARIO",
+            "descripción_de_variable": "Horario en el que opera el tianguis",
+            "clasificación_variable": "Hora",
+            "tipo_variable": "Continua"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "UBIC_",
+      "campo_entrega": "ubic",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "UBIC_",
+          "definicion": "Calle exacta en la que opera el tianguis",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "11",
+            "nombre_de_variable": "Dirección",
+            "variable": "UBIC_",
+            "descripción_de_variable": "Calle exacta en la que opera el tianguis",
+            "clasificación_variable": "Texto",
+            "tipo_variable": "Policotómicas"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "NUM_OFER_1",
+      "campo_entrega": "num_ofer_1",
+      "tipo_origen": "float64",
+      "tipo_entrega": "float64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "NUM_OFER_1",
+          "definicion": "Número ",
+          "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+          "hoja": "",
+          "declaraciones": {
+            "#": "12",
+            "nombre_de_variable": "",
+            "variable": "NUM_OFER_1",
+            "descripción_de_variable": "Número ",
+            "clasificación_variable": "Número",
+            "tipo_variable": "Continua"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "CONS",
+      "definicion": "Número de tianguis registrado",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "1",
+        "nombre_de_variable": "ID",
+        "variable": "CONS",
+        "descripción_de_variable": "Número de tianguis registrado",
+        "clasificación_variable": "Número",
+        "tipo_variable": "Discreta"
+      }
+    },
+    {
+      "campo": "ID_SUB_NOR",
+      "definicion": "Número de tianguis registrado por alcaldía",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "2",
+        "nombre_de_variable": "ID por alcaldía",
+        "variable": "ID_SUB_NOR",
+        "descripción_de_variable": "Número de tianguis registrado por alcaldía",
+        "clasificación_variable": "Número",
+        "tipo_variable": "Discreta"
+      }
+    },
+    {
+      "campo": "ESTADO",
+      "definicion": "Estado en donde opera el tianguis",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "3",
+        "nombre_de_variable": "Estado",
+        "variable": "ESTADO",
+        "descripción_de_variable": "Estado en donde opera el tianguis",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Categorica"
+      }
+    },
+    {
+      "campo": "ALCALDÍA",
+      "definicion": "Alcaldía en donde opera el tianguis",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "4",
+        "nombre_de_variable": "Alcaldía",
+        "variable": "ALCALDÍA",
+        "descripción_de_variable": "Alcaldía en donde opera el tianguis",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Categorica"
+      }
+    },
+    {
+      "campo": "NOMBRE_COL",
+      "definicion": "Colonia en donde opera el tianguis",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "5",
+        "nombre_de_variable": "Colonia",
+        "variable": "NOMBRE_COL",
+        "descripción_de_variable": "Colonia en donde opera el tianguis",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Categorica"
+      }
+    },
+    {
+      "campo": "COORD_UTM_",
+      "definicion": "Coordenada UTM sobre eje X",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "6",
+        "nombre_de_variable": "Coordenada X UTM",
+        "variable": "COORD_UTM_",
+        "descripción_de_variable": "Coordenada UTM sobre eje X",
+        "clasificación_variable": "Coordenada",
+        "tipo_variable": "Continua"
+      }
+    },
+    {
+      "campo": "COORD_UTM1",
+      "definicion": "Coordenada UTM sobre eje Y",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "7",
+        "nombre_de_variable": "Coordenada Y UTM",
+        "variable": "COORD_UTM1",
+        "descripción_de_variable": "Coordenada UTM sobre eje Y",
+        "clasificación_variable": "Coordenada",
+        "tipo_variable": "Continua"
+      }
+    },
+    {
+      "campo": "GIRO",
+      "definicion": "Giros y actividades desarrolladas en el tianguis",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "8",
+        "nombre_de_variable": "Giro del tianguis",
+        "variable": "GIRO",
+        "descripción_de_variable": "Giros y actividades desarrolladas en el tianguis",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Categorica"
+      }
+    },
+    {
+      "campo": "DÍA",
+      "definicion": "Días en los que opera el tianguis",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "9",
+        "nombre_de_variable": "Días de operación",
+        "variable": "DÍA",
+        "descripción_de_variable": "Días en los que opera el tianguis",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Categorica"
+      }
+    },
+    {
+      "campo": "HORARIO",
+      "definicion": "Horario en el que opera el tianguis",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "10",
+        "nombre_de_variable": "Horario",
+        "variable": "HORARIO",
+        "descripción_de_variable": "Horario en el que opera el tianguis",
+        "clasificación_variable": "Hora",
+        "tipo_variable": "Continua"
+      }
+    },
+    {
+      "campo": "UBIC_",
+      "definicion": "Calle exacta en la que opera el tianguis",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "11",
+        "nombre_de_variable": "Dirección",
+        "variable": "UBIC_",
+        "descripción_de_variable": "Calle exacta en la que opera el tianguis",
+        "clasificación_variable": "Texto",
+        "tipo_variable": "Policotómicas"
+      }
+    },
+    {
+      "campo": "NUM_OFER_1",
+      "definicion": "Número ",
+      "documento": "entradas/C6-022/092ed975-7759-41eb-84c9-85ef5cce2ff2.csv",
+      "hoja": "",
+      "declaraciones": {
+        "#": "12",
+        "nombre_de_variable": "",
+        "variable": "NUM_OFER_1",
+        "descripción_de_variable": "Número ",
+        "clasificación_variable": "Número",
+        "tipo_variable": "Continua"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}

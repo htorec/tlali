@@ -1,0 +1,109 @@
+{
+  "id": "c5_052_inventario_areas_verdes_1",
+  "identificador": "urn:cartovisor:alta:2026-11-18:c5_052_inventario_areas_verdes_1",
+  "version": "1.0.0",
+  "clave_inventario": "C5-052",
+  "fila_excel": 162,
+  "titulo_inventario": "Inventario de Áreas Verdes",
+  "titulo_portal": "Inventario de Áreas Verdes",
+  "tema": "5. Suelo, arbolado y vegetación (SEDEMA)",
+  "subtema": "Áreas verdes y arbolado",
+  "descripcion_oficial": "Capa de información geoespacial del Inventario de Áreas Verdes a partir de cartografía del marco geoestadístico para la Ciudad de México, catastro e imagen satelital para la proyección y ejecución de acciones que permitan visualizar el manejo, distribución y creación de áreas verdes por categorías y subcategorías de gestión\r\n",
+  "fuente_pagina": "https://datos.cdmx.gob.mx/dataset/inventario-de-areas-verdes-en-la-ciudad-de-mexico",
+  "productor": "IPDP",
+  "organizacion": "Instituto de Planeación Democrática y Prospectiva",
+  "licencia_declarada": {
+    "license_id": "CC-BY-4.0-ESP",
+    "license_title": "CC-BY-4.0-ESP",
+    "license_url": null,
+    "isopen": false
+  },
+  "fechas": {
+    "recepcion_recursos_utc": [
+      "2026-11-19T00:27:28.730483+00:00",
+      "2026-11-19T00:27:29.249446+00:00"
+    ],
+    "metadata_created": "2026-08-27T22:41:44.610716",
+    "metadata_modified": "2026-09-01T23:05:57.502053",
+    "version_declarada": "2021",
+    "periodicidad": "no_aplica",
+    "anios_mencionados_en_titulo_o_descripcion": [],
+    "nota_temporalidad": "Los años mencionados son evidencia textual; no asignan un único corte. La actualización de la ficha no equivale a la fecha de los fenómenos."
+  },
+  "entrada": {
+    "clave": "C5-052",
+    "modo": "archivo",
+    "ruta": "extraidos/C5-052/aab4c1d6-e6e5-4562-91f9-3bcafd174f30/inventario_areas_verdes_1.shp",
+    "recurso": "aab4c1d6-e6e5-4562-91f9-3bcafd174f30",
+    "id": "c5_052_inventario_areas_verdes_1"
+  },
+  "entrada_sha256": "609739e4c3e1ae2bfeec255b25dda522824555724f388026f2990b07e03afc87",
+  "recursos_originales": [
+    {
+      "clave": "C5-052",
+      "fila_excel": 162,
+      "tema": "5. Suelo, arbolado y vegetación (SEDEMA)",
+      "titulo_conjunto": "Inventario de Áreas Verdes",
+      "id_conjunto": "33f7efb2-540a-41e5-a7b2-f5c83e030b54",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/inventario-de-areas-verdes-en-la-ciudad-de-mexico",
+      "id_recurso": "9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a",
+      "nombre_recurso": "Diccionario de Datos",
+      "formato_declarado": "CSV",
+      "bytes_declarados": 2295,
+      "url": "https://datos.cdmx.gob.mx/dataset/33f7efb2-540a-41e5-a7b2-f5c83e030b54/resource/9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a/download/9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a.csv",
+      "ruta": "entradas/C5-052/9385bd44-2d9e-4cd2-9aa4-03aa8c6f523a.csv",
+      "estado": "descargado",
+      "bytes": 2295,
+      "tamano_coincide_ficha": true,
+      "sha256": "fa2cdd169556c9815f78840e7346592005276b62b708662870aaca208fc42491",
+      "md5": "a93471898c097d1a158f29197f185819",
+      "fecha_recepcion_utc": "2026-11-19T00:27:28.730483+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "436c61766520537562736973"
+    },
+    {
+      "clave": "C5-052",
+      "fila_excel": 162,
+      "tema": "5. Suelo, arbolado y vegetación (SEDEMA)",
+      "titulo_conjunto": "Inventario de Áreas Verdes",
+      "id_conjunto": "33f7efb2-540a-41e5-a7b2-f5c83e030b54",
+      "pagina": "https://datos.cdmx.gob.mx/dataset/inventario-de-areas-verdes-en-la-ciudad-de-mexico",
+      "id_recurso": "aab4c1d6-e6e5-4562-91f9-3bcafd174f30",
+      "nombre_recurso": "Inventario de Áreas verdes, en la Ciudad de México.",
+      "formato_declarado": "SHP",
+      "bytes_declarados": 3393815,
+      "url": "https://datos.cdmx.gob.mx/dataset/33f7efb2-540a-41e5-a7b2-f5c83e030b54/resource/aab4c1d6-e6e5-4562-91f9-3bcafd174f30/download/aab4c1d6-e6e5-4562-91f9-3bcafd174f30.zip",
+      "ruta": "entradas/C5-052/aab4c1d6-e6e5-4562-91f9-3bcafd174f30.zip",
+      "estado": "descargado",
+      "bytes": 3393815,
+      "tamano_coincide_ficha": true,
+      "sha256": "4e85b39742576b3a0ba5f497a41454a850c7cb5eea9f55c1cc27dc9f88068846",
+      "md5": "78a1fc15bec7c4f765ab681d8511f85b",
+      "fecha_recepcion_utc": "2026-11-19T00:27:29.249446+00:00",
+      "metodo": "descarga_oficial",
+      "firma_inicial_hex": "504b03041400000008001d67"
+    }
+  ],
+  "crs_origen": "EPSG:32614",
+  "crs_gpkg": "EPSG:32614",
+  "crs_geojson": "EPSG:4326, longitud/latitud 2D RFC7946",
+  "mapa_campos": {
+    "nombre": "nombre",
+    "categoria_": "categoria",
+    "subcat_sed": "subcat_sed"
+  },
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  },
+  "estado": "preparacion_tecnica_revision_humana_pendiente",
+  "revisor": null,
+  "advertencias": [
+    "10598 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente.",
+    "61 registros conservados en revision, fuera de la capa dibujable. No se inventó ubicación.",
+    "Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana.",
+    "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia."
+  ],
+  "acceso": "Sujeto a permisos existentes en Drive; no se cambiaron permisos.",
+  "automatizacion": "Integración Python elaborada y ejecutada con asistencia LLM; no inventa atributos ni aprueba exactitud temática."
+}

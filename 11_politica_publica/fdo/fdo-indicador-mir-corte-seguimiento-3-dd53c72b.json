@@ -1,0 +1,89 @@
+{
+  "tipo": "indicador",
+  "nombre": "mir_corte_seguimiento_3",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07_evaluar.py",
+      "sha256": "5d9220767f0337e05c237a499dbe935d9ac81b8362f37d869cdcd1a03a73795a"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+      "fdo-resultado-panel-sintetico-observado-12d7711f",
+      "fdo-documento_politica-estrategia-experimental-4d606302",
+      "fdo-poligonos-asignacion-corredores-1e62076c",
+      "fdo-poligonos-corredores-candidatos-65b234b5",
+      "fdo-codigo-e07-evaluar-py-78872603",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Seguimiento 3 (mes +24): 30 corredores en operación; efecto en robos -27.0% (IC90 -33.8 a -20.2); robos evitados netos 262; decisión: AJUSTAR.",
+  "experto": "{\"asignacion\": \"necesidad\", \"escenario\": \"interferencia\", \"corte\": \"seguimiento_3\", \"nombre_corte\": \"Seguimiento 3\", \"mes\": 24, \"G1_corredores_intervenidos\": 30, \"G2_km_intervenidos\": 29.71777082808807, \"G3_pct_implementacion_efectiva\": 93.33333333333333, \"G3_fallas_activas\": [\"COR0014\", \"COR0181\"], \"G3_reparados\": [\"COR0078\", \"COR0098\", \"COR0148\", \"COR0242\"], \"G3_sin_efecto_permanente\": [\"COR0014\", \"COR0181\"], \"G3_inspeccionados\": 30, \"estado\": \"estimado\", \"I1_peatonal_pct\": 9.791797553571627, \"I1_ic90_inf\": 8.47923828268065, \"I1_ic90_sup\": 11.104356824462604, \"R1_att_pct\": -27.005487896564915, \"R1_ic90_inf\": -33.834474333257994, \"R1_ic90_sup\": -20.176501459871837, \"R1_att_robos_corredor_mes\": -0.5763680891557296, \"R1_contrafactual_robos_corredor_mes\": 2.1342628259978347, \"R2_robos_evitados_estimados\": 328.52981081876584, \"D1_pct\": 4.865161106991282, \"D1_ic90_inf\": -4.891851567218536, \"D1_ic90_sup\": 14.6221737812011, \"D1_robos_desplazados_estimados\": 66.94718630361571, \"D1_post_ajuste_pct\": null, \"D1_post_ic90_inf\": null, \"D1_post_ic90_sup\": null, \"D1_post_desde_mes\": null, \"N1_robos_evitados_netos_estimados\": 261.58262451515014, \"N2_WDQ\": 0.004203801077685559, \"costo_acumulado_mxn\": 138867376.98231885, \"costo_inversion_mxn\": 118871083.31235228, \"costo_mantenimiento_mxn\": 14115553.019242434, \"costo_reparacion_mxn\": 5880740.65072413, \"costo_ampliacion_mxn\": 0.0, \"E1_costo_por_robo_evitado_neto_mxn\": 530873.8576949175, \"Q1_att_pct_alta_marginacion\": -21.069975623676147, \"Q1_att_pct_resto\": -29.209454126781996, \"H1_att_pct_cerca_metro\": -27.146127906182535, \"H1_cerca_ic90_inf\": -38.528843091509216, \"H1_cerca_ic90_sup\": -15.763412720855854, \"H1_att_pct_resto\": -26.616363806168877, \"H1_resto_ic90_inf\": -45.810555203362455, \"H1_resto_ic90_sup\": -7.422172408975303, \"H1_diferencia_pp\": -0.5297641000136579, \"H1_dif_ic90_inf\": -13.101421471697854, \"H1_dif_ic90_sup\": 12.041893271670538, \"H1_n_cerca\": 16, \"H1_n_resto\": 14, \"pretendencia_p\": 0.2184373716432877, \"pretendencia_placebo_pct\": -8.292905223649772, \"n_tratados\": 30, \"n_controles\": 199, \"rd2_revisada_en_corte\": true, \"rd2_activada\": true, \"rd2_activada_en_este_corte\": true, \"rd2_inicio_mes\": 27, \"rd2_d1_que_activo\": 4.865161106991282, \"semaforo\": {\"G1\": \"verde\", \"G3\": \"verde\", \"I1\": \"verde\", \"R1\": \"verde\", \"D1\": \"ambar\", \"N1\": \"verde\", \"Q1\": \"ambar\", \"V1\": \"verde\"}, \"decision\": \"AJUSTAR\", \"recomendacion\": \"El programa reduce robos en los corredores, pero las calles vecinas suben +4.9%: se activa la regla RD2 y se amplía luz y mantenimiento a esas calles desde el mes +27.\", \"acciones\": [\"Ampliar iluminación y mantenimiento a las calles vecinas (0-250 m) de los 30 corredores a partir del mes +27 (regla RD2).\", \"Revisar equidad: en colonias de alta marginación el efecto es menor.\"]}",
+  "indicador": {
+    "G1_corredores_intervenidos": 30,
+    "G2_km_intervenidos": 29.71777082808807,
+    "G3_pct_implementacion_efectiva": 93.33333333333333,
+    "I1_peatonal_pct": 9.791797553571627,
+    "I1_ic90_inf": 8.47923828268065,
+    "I1_ic90_sup": 11.104356824462604,
+    "R1_att_pct": -27.005487896564915,
+    "R1_ic90_inf": -33.834474333257994,
+    "R1_ic90_sup": -20.176501459871837,
+    "R2_robos_evitados_estimados": 328.52981081876584,
+    "D1_pct": 4.865161106991282,
+    "D1_ic90_inf": -4.891851567218536,
+    "D1_ic90_sup": 14.6221737812011,
+    "D1_post_ajuste_pct": null,
+    "N1_robos_evitados_netos_estimados": 261.58262451515014,
+    "N2_WDQ": 0.004203801077685559,
+    "costo_acumulado_mxn": 138867376.98231885,
+    "E1_costo_por_robo_evitado_neto_mxn": 530873.8576949175,
+    "Q1_att_pct_alta_marginacion": -21.069975623676147,
+    "Q1_att_pct_resto": -29.209454126781996,
+    "H1_att_pct_cerca_metro": -27.146127906182535,
+    "H1_att_pct_resto": -26.616363806168877,
+    "H1_diferencia_pp": -0.5297641000136579,
+    "pretendencia_p": 0.2184373716432877,
+    "decision": "AJUSTAR"
+  },
+  "implicacion": "Insumo de la ficha ejecutiva y del tablero de este corte. El programa reduce robos en los corredores, pero las calles vecinas suben +4.9%: se activa la regla RD2 y se amplía luz y mantenimiento a esas calles desde el mes +27.",
+  "limites": "Datos simulados (escenario interferencia, asignación por necesidad). Costos supuestos. Marginación c_us: se asume que valores mayores indican más marginación (dirección no documentada en la ficha de origen) y el índice incluye carpetas de investigación entre sus insumos.",
+  "padres": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31",
+    "fdo-resultado-panel-sintetico-observado-12d7711f",
+    "fdo-documento_politica-estrategia-experimental-4d606302",
+    "fdo-poligonos-asignacion-corredores-1e62076c",
+    "fdo-poligonos-corredores-candidatos-65b234b5",
+    "fdo-codigo-e07-evaluar-py-78872603",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-metodo-did-escalonado-y-estudio-de-eventos-c5266e31.json",
+    "fdo-resultado-panel-sintetico-observado-12d7711f.json",
+    "fdo-documento_politica-estrategia-experimental-4d606302.json",
+    "fdo-poligonos-asignacion-corredores-1e62076c.json",
+    "fdo-poligonos-corredores-candidatos-65b234b5.json",
+    "fdo-codigo-e07-evaluar-py-78872603.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:34-06:00",
+  "fdo_id": "fdo-indicador-mir-corte-seguimiento-3-dd53c72b",
+  "id": "cartovisor:PS:r03:indicador:mir-corte-seguimiento-3",
+  "pid": "urn:x-cartovisor:fdo:sha256:dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0",
+  "huella": "dd53c72bf083b6181d31d345faab011c67a12a1fcc97b114c28b92f5d01bc0a0"
+}

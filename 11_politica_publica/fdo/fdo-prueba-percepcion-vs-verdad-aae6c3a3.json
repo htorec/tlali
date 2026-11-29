@@ -1,0 +1,60 @@
+{
+  "tipo": "prueba",
+  "nombre": "percepcion_vs_verdad",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "synthetic",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e07b_percepcion.py",
+      "sha256": "d4b6b7a0fe91f309dd748fe2bbde71e7f2e88dbf848dda0446f647a4ee5c4d08"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-metodo-did-encuesta-percepcion-96569dd0",
+      "fdo-resultado-encuesta-verdad-cac01d68",
+      "fdo-codigo-e07b-percepcion-py-1b139d3e",
+      "fdo-codigo-estimadores-py-0f10f239"
+    ]
+  },
+  "simple": "Comparación de PE1 y PE2 estimados con su valor verdadero en la simulación (sólo anexo técnico).",
+  "experto": "[{\"corte\":\"seguimiento_1\",\"PE1_noche_pp\":8.8804020101,\"verdad_PE1_noche_pp\":6.062445431,\"PE2_pp\":-14.0673366834,\"verdad_PE2_pp\":-9.688979591},{\"corte\":\"seguimiento_2\",\"PE1_noche_pp\":5.524120603,\"verdad_PE1_noche_pp\":7.1717912089,\"PE2_pp\":-12.9271356784,\"verdad_PE2_pp\":-10.24005425},{\"corte\":\"seguimiento_3\",\"PE1_noche_pp\":12.1644891122,\"verdad_PE1_noche_pp\":11.5889259483,\"PE2_pp\":-17.6388609715,\"verdad_PE2_pp\":-14.0971632696},{\"corte\":\"seguimiento_4\",\"PE1_noche_pp\":10.4083752094,\"verdad_PE1_noche_pp\":12.9693048133,\"PE2_pp\":-16.0003350084,\"verdad_PE2_pp\":-15.8588631617},{\"corte\":\"final\",\"PE1_noche_pp\":15.8395309883,\"verdad_PE1_noche_pp\":12.0822705775,\"PE2_pp\":-18.3802345059,\"verdad_PE2_pp\":-14.4120448113}]",
+  "indicador": null,
+  "implicacion": "Muestra si el método de la encuesta recupera el efecto conocido.",
+  "limites": "Una sola semilla; sin batería para la encuesta.",
+  "padres": [
+    "fdo-metodo-did-encuesta-percepcion-96569dd0",
+    "fdo-resultado-encuesta-verdad-cac01d68",
+    "fdo-codigo-e07b-percepcion-py-1b139d3e",
+    "fdo-codigo-estimadores-py-0f10f239"
+  ],
+  "padres_json": [
+    "fdo-metodo-did-encuesta-percepcion-96569dd0.json",
+    "fdo-resultado-encuesta-verdad-cac01d68.json",
+    "fdo-codigo-e07b-percepcion-py-1b139d3e.json",
+    "fdo-codigo-estimadores-py-0f10f239.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "verdad/percepcion_vs_verdad.csv",
+      "sha256": "a5a44c6d012567355c3c7a1ea578fcc95a7fe83be619c3d81c6571177976a0fb",
+      "bytes": 985
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:43:34-06:00",
+  "fdo_id": "fdo-prueba-percepcion-vs-verdad-aae6c3a3",
+  "id": "cartovisor:PS:r03:prueba:percepcion-vs-verdad",
+  "pid": "urn:x-cartovisor:fdo:sha256:aae6c3a3cdb4077b23c3cd28a64fa5436d4fe05f94ff2db828e5f8337473d5bf",
+  "huella": "aae6c3a3cdb4077b23c3cd28a64fa5436d4fe05f94ff2db828e5f8337473d5bf"
+}

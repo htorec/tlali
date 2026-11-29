@@ -1,0 +1,113 @@
+{
+  "tipo": "reporte",
+  "nombre": "fichas_ejecutivas_y_anexo",
+  "release": "PS_r03",
+  "version_esquema": "PS-1.1 (JANUS 6 campos + kernel serie I + tipo codigo + padres_json)",
+  "data_kind": "mixed",
+  "fuente_traza": {
+    "insumos": [],
+    "script": {
+      "ruta": "codigo/pipeline/e11_reportes.py",
+      "sha256": "4c55bdd10eca472bcf9bbfa2568189fcbf84e027d086287353db2ae2e5737389"
+    },
+    "config_sha256": "55585f74cac5e46230abef648fdb510f8e7b9e9924cd969ad64f5ffcc69b12d0",
+    "padres": [
+      "fdo-indicador-mir-corte-final-4fde9ab9",
+      "fdo-resultado-efecto-programa-final-cc48bf16",
+      "fdo-prueba-integridad-cadena-fdo-4f25f21d",
+      "fdo-prueba-bateria-calibracion-did-4757608f",
+      "fdo-resultado-decisiones-y-aprendizajes-21d67543",
+      "fdo-resultado-aprendizajes-a84a1c21",
+      "fdo-resultado-percepcion-por-corte-9de02a07",
+      "fdo-codigo-e11-reportes-py-2829c559",
+      "fdo-codigo-graficas-py-514ee17b",
+      "fdo-codigo-glosario-py-03167f18"
+    ]
+  },
+  "simple": "6 fichas ejecutivas (línea base, +6, +12, +24, +36 y +48) con semáforo, decisión y aprendizajes; página de nanopublicaciones y anexo técnico.",
+  "experto": "HTML autocontenido e imprimible; gráficas SVG con leyenda y ejes; cada dato destacado enlaza a su nanopublicación y cada FDO a su JSON (../fdo/<fdo_id>.json).",
+  "indicador": null,
+  "implicacion": "Material para tomadores de decisiones: qué se hizo, qué se logró, qué decidir, qué se aprendió y qué no dice la evidencia.",
+  "limites": "Plantillas generadas por máquina: una persona experta debe revisarlas antes de entregarlas. Datos simulados.",
+  "padres": [
+    "fdo-indicador-mir-corte-final-4fde9ab9",
+    "fdo-resultado-efecto-programa-final-cc48bf16",
+    "fdo-prueba-integridad-cadena-fdo-4f25f21d",
+    "fdo-prueba-bateria-calibracion-did-4757608f",
+    "fdo-resultado-decisiones-y-aprendizajes-21d67543",
+    "fdo-resultado-aprendizajes-a84a1c21",
+    "fdo-resultado-percepcion-por-corte-9de02a07",
+    "fdo-codigo-e11-reportes-py-2829c559",
+    "fdo-codigo-graficas-py-514ee17b",
+    "fdo-codigo-glosario-py-03167f18"
+  ],
+  "padres_json": [
+    "fdo-indicador-mir-corte-final-4fde9ab9.json",
+    "fdo-resultado-efecto-programa-final-cc48bf16.json",
+    "fdo-prueba-integridad-cadena-fdo-4f25f21d.json",
+    "fdo-prueba-bateria-calibracion-did-4757608f.json",
+    "fdo-resultado-decisiones-y-aprendizajes-21d67543.json",
+    "fdo-resultado-aprendizajes-a84a1c21.json",
+    "fdo-resultado-percepcion-por-corte-9de02a07.json",
+    "fdo-codigo-e11-reportes-py-2829c559.json",
+    "fdo-codigo-graficas-py-514ee17b.json",
+    "fdo-codigo-glosario-py-03167f18.json"
+  ],
+  "salidas": [
+    {
+      "ruta": "reportes/ficha_ejecutiva_linea_base.html",
+      "sha256": "0c73b9627e9fe7f87a6d5456cc5eeeed3834fd75ca1c2d96342e3007b96e5b0a",
+      "bytes": 13339
+    },
+    {
+      "ruta": "reportes/ficha_ejecutiva_seguimiento_1.html",
+      "sha256": "929b25cd039e4b10f875f85d2446419d72a1ae1bf67f630c9c51513f91ba4624",
+      "bytes": 21487
+    },
+    {
+      "ruta": "reportes/ficha_ejecutiva_seguimiento_2.html",
+      "sha256": "3761f94f2ef97f6fb182fb313b03949b3b3bfe143c43bc9a89297220f20c09c3",
+      "bytes": 21955
+    },
+    {
+      "ruta": "reportes/ficha_ejecutiva_seguimiento_3.html",
+      "sha256": "853f453cc7a446b03ca33caf62bfc3bf9a7b3d2cbe92e953c931e224f029b979",
+      "bytes": 23084
+    },
+    {
+      "ruta": "reportes/ficha_ejecutiva_seguimiento_4.html",
+      "sha256": "e06a04a11fc242fcfd3072125565b7eeb1ae2be1e6ebd590024719bf528cb494",
+      "bytes": 23597
+    },
+    {
+      "ruta": "reportes/ficha_ejecutiva_final.html",
+      "sha256": "499591b28ea5cec88942fce9e1e31b240ddf40d99f4786959b314a2371e0ebe7",
+      "bytes": 27881
+    },
+    {
+      "ruta": "reportes/nanopublicaciones.html",
+      "sha256": "ea619c4c206004b570e5753e1be0c4e6aa9564b5219361f83451070cf17c2569",
+      "bytes": 88184
+    },
+    {
+      "ruta": "reportes/anexo_tecnico.html",
+      "sha256": "76f05b91978445ae0612bcbe4bad984ff4985fbefba0915f2be4259438ec3aef",
+      "bytes": 171132
+    }
+  ],
+  "parametros": {},
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "ver fuentes",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-28T17:46:34-06:00",
+  "fdo_id": "fdo-reporte-fichas-ejecutivas-y-anexo-4faa2385",
+  "id": "cartovisor:PS:r03:reporte:fichas-ejecutivas-y-anexo",
+  "pid": "urn:x-cartovisor:fdo:sha256:4faa2385613e0e23fdf0a6110368b7c00863245c6140ce166946eb7970e095e3",
+  "huella": "4faa2385613e0e23fdf0a6110368b7c00863245c6140ce166946eb7970e095e3"
+}

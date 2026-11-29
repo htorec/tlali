@@ -1,0 +1,46 @@
+{
+  "tipo": "fuente",
+  "nombre": "red_primaria",
+  "release": "PS_r01",
+  "version_esquema": "PS-1.0 (JANUS 6 campos + kernel serie I)",
+  "data_kind": "real",
+  "fuente_traza": {
+    "insumos": [
+      {
+        "ruta": "repo-comun/05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/C4_procesados.zip -> c4_018_1ra_red_vial_primaria_acceso_controlado_cdmx_09_23.gpkg",
+        "sha256": "8704070a5a9e407c832adae81a16418a9b82da82d21a7e5011a28615982086df",
+        "bytes": 3661824
+      }
+    ],
+    "script": {
+      "ruta": "codigo/pipeline/e01_extraer.py",
+      "sha256": "ffdb6b1a1db212c0430a91e7011a4228e72790d13c2fe9ed2d49b463c98d0f92"
+    },
+    "config_sha256": "ff0be033cb604cb74e18dbfb3e523dc4711fef5d8f8c27f6d7a33f6200a3009d",
+    "padres": []
+  },
+  "simple": "Insumo real registrado: C4-018 Red vial primaria y de acceso controlado CDMX (09/23).",
+  "experto": "1 archivo(s) con SHA-256; origen repo-comun/05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/C4_procesados.zip; creador SEMOVI / portal Datos Abiertos CDMX; procesado etapa 01.",
+  "indicador": null,
+  "implicacion": "Cualquier resultado que use este insumo puede rastrearse hasta estos bytes.",
+  "limites": "La huella prueba identidad de bytes, no exactitud, vigencia ni completitud del registro.",
+  "padres": [],
+  "salidas": [],
+  "parametros": {
+    "clave": "red_primaria"
+  },
+  "prueba_falsable": null,
+  "acceso": "restringido",
+  "licencia": "Libre uso MX",
+  "acceptance": {
+    "technical": true,
+    "scientific_eligible": false,
+    "ui_verified": false,
+    "public_release_authorized": false
+  },
+  "creado": "2026-11-26T22:24:37-06:00",
+  "fdo_id": "fdo-fuente-red-primaria-ca9ec959",
+  "id": "cartovisor:PS:r01:fuente:red-primaria",
+  "pid": "urn:x-cartovisor:fdo:sha256:ca9ec95952a82638ce44749985236b7e7665ae99fe6949ed95198a3e889384ae",
+  "huella": "ca9ec95952a82638ce44749985236b7e7665ae99fe6949ed95198a3e889384ae"
+}

@@ -1,0 +1,328 @@
+{
+  "campos": [
+    {
+      "campo_origen": "FID_1",
+      "campo_entrega": "fid_1",
+      "tipo_origen": "int32",
+      "tipo_entrega": "int32",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "FID_1",
+          "definicion": "Identificador",
+          "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+            "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+            "Etiqueta del campo o variable (atributo)": "FID_1",
+            "Descripción de Campo": "Identificador",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "Número consecutivo",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "No aplica",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "nom_mun",
+      "campo_entrega": "nom_mun",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "nom_mun",
+          "definicion": "Nombre Alcadía",
+          "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+            "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+            "Etiqueta del campo o variable (atributo)": "nom_mun",
+            "Descripción de Campo": "Nombre Alcadía",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener dos dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "municipio",
+      "campo_entrega": "municipio",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "municipio",
+          "definicion": "Clave municipio",
+          "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+            "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+            "Etiqueta del campo o variable (atributo)": "municipio",
+            "Descripción de Campo": "Clave municipio",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_ent, de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI.",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "nombre",
+      "campo_entrega": "nombre",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "nombre",
+          "definicion": "Nombre colonia",
+          "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+            "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+            "Etiqueta del campo o variable (atributo)": "nombre",
+            "Descripción de Campo": "Nombre colonia",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "Claves de las Unidades Territoriales a partir del Instituto Electoral de la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El código debe tener cinco dígitos",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "entidad",
+      "campo_entrega": "entidad",
+      "tipo_origen": "object",
+      "tipo_entrega": "object",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "entidad",
+          "definicion": "Clave entidad",
+          "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+            "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+            "Etiqueta del campo o variable (atributo)": "entidad",
+            "Descripción de Campo": "Clave entidad",
+            "Tipo de dato": "Alfanumérico",
+            "Rango o valores que permite el campo": "Claves de las Unidades Territoriales a partir del Instituto Electoral de la Ciudad de México",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Catalogo de Unidades Territoriales a partir del Instituto Electoral de la Ciudad de México",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    },
+    {
+      "campo_origen": "sumaval",
+      "campo_entrega": "sumaval",
+      "tipo_origen": "int64",
+      "tipo_entrega": "int64",
+      "nulos": 0,
+      "vacios_texto": 0,
+      "definiciones_oficiales": [
+        {
+          "campo": "sumaval",
+          "definicion": "Rezago de espacio público",
+          "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+          "hoja": "",
+          "declaraciones": {
+            "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+            "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+            "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+            "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+            "Etiqueta del campo o variable (atributo)": "sumaval",
+            "Descripción de Campo": "Rezago de espacio público",
+            "Tipo de dato": "Número entero",
+            "Rango o valores que permite el campo": "0 a 6",
+            "Clasificación de la información": "Pública",
+            "Especificaciones y/o reglas de cálculo": "0=Nulo\n6= Alto",
+            "Obligatoriedad del campo": "Obligatorio",
+            "Registro de campos vacíos ": "Sin datos vacios",
+            "Tipo de archivo": "Shape file (.shp)"
+          }
+        }
+      ],
+      "estado": "documentado"
+    }
+  ],
+  "declaraciones_documentales": [
+    {
+      "campo": "FID_1",
+      "definicion": "Identificador",
+      "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+        "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+        "Etiqueta del campo o variable (atributo)": "FID_1",
+        "Descripción de Campo": "Identificador",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "Número consecutivo",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "No aplica",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "nom_mun",
+      "definicion": "Nombre Alcadía",
+      "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+        "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+        "Etiqueta del campo o variable (atributo)": "nom_mun",
+        "Descripción de Campo": "Nombre Alcadía",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener dos dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "municipio",
+      "definicion": "Clave municipio",
+      "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+        "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+        "Etiqueta del campo o variable (atributo)": "municipio",
+        "Descripción de Campo": "Clave municipio",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de Áreas Geoestadísticas Estatales, de acuerdo al Marco Geoestadístico Nacional para la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_ent, de conformidad con el Catálogo único de claves del Marco geoestadístico del INEGI.",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "nombre",
+      "definicion": "Nombre colonia",
+      "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+        "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+        "Etiqueta del campo o variable (atributo)": "nombre",
+        "Descripción de Campo": "Nombre colonia",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de las Unidades Territoriales a partir del Instituto Electoral de la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El código debe tener cinco dígitos",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "entidad",
+      "definicion": "Clave entidad",
+      "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+        "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+        "Etiqueta del campo o variable (atributo)": "entidad",
+        "Descripción de Campo": "Clave entidad",
+        "Tipo de dato": "Alfanumérico",
+        "Rango o valores que permite el campo": "Claves de las Unidades Territoriales a partir del Instituto Electoral de la Ciudad de México",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "El nombre debe corresponder con el código del campo cve_col, de conformidad con el Catalogo de Unidades Territoriales a partir del Instituto Electoral de la Ciudad de México",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    },
+    {
+      "campo": "sumaval",
+      "definicion": "Rezago de espacio público",
+      "documento": "entradas/C3-017/1171da95-2c39-46ba-af99-c94c11660ed1.csv",
+      "hoja": "",
+      "declaraciones": {
+        "Categoría": "Desarrollo Urbano, Vivienda y Territorio",
+        "Nombre de la base y/o conjunto de datos": "rezago_esppublico",
+        "Nombre de la tabla de la base de datos / hoja del conjunto de datos": "Rezago de espacio público",
+        "Descripción de capa": "Capa relacionada al rezago de espacio público la cual se construyó a partir del análisis multicriterio de seis variables: Distancia promedio a espacios públicos; M2 por habitante de espacio público; iIntegración espacial local; Total de delitos por habitantes;Cercanía con centralidades económicas; Presencia de inmuebles catalogados o zonas patrimoniales. El resultado es un valor de 0 a 6, donde las colonias con menor puntuación son señaladas como colonias con rezago en espacio público",
+        "Etiqueta del campo o variable (atributo)": "sumaval",
+        "Descripción de Campo": "Rezago de espacio público",
+        "Tipo de dato": "Número entero",
+        "Rango o valores que permite el campo": "0 a 6",
+        "Clasificación de la información": "Pública",
+        "Especificaciones y/o reglas de cálculo": "0=Nulo\n6= Alto",
+        "Obligatoriedad del campo": "Obligatorio",
+        "Registro de campos vacíos ": "Sin datos vacios",
+        "Tipo de archivo": "Shape file (.shp)"
+      }
+    }
+  ],
+  "campos_tecnicos": {
+    "registro_id": "UUID5 derivado de id de capa, SHA256 de archivo de entrada y posición base cero. Estable para la misma versión; no sustituye una clave oficial entre campañas.",
+    "fila_origen": "Posición base cero en capa leída o grupo GTFS derivado."
+  }
+}
