@@ -2810,6 +2810,11 @@ const tituloCorto = c => txt(c).nombre || String(c.titulo).replace(/\s+—\s+\S+
 const FRECUENCIA = { no_aplica: ['Sin calendario fijo', 'gris'], anual: ['Anual', 'azul'], mensual: ['Mensual', 'verde'], trimestral: ['Trimestral', 'verde'], semestral: ['Semestral', 'azul'], diaria: ['Diaria', 'verde'], semanal: ['Semanal', 'verde'], irregular: ['Irregular', 'ambar'] };
 const frecuencia = c => { const p = c.fechas && c.fechas.periodicidad; return p ? (FRECUENCIA[String(p).toLowerCase()] || [String(p).replace(/_/g, ' ').replace(/^./, x => x.toUpperCase()), 'azul']) : ['No declarada', 'gris']; };
 const pildora = ([t, color]) => `<span class="tl-badge-p tl-p-${color}">${esc(t)}</span>`;
+/* Última actualización de la ficha en el portal (metadata_modified). El portal no declara frecuencia de actualización. */
+const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+const fichaIso = c => (c.fechas && c.fechas.ficha_modificada) ? String(c.fechas.ficha_modificada).slice(0, 10) : '';
+const fichaTexto = c => { const f = fichaIso(c); if (!f) return 'Sin fecha'; const [a, m, d] = f.split('-'); return `${+d} ${MESES[+m - 1]} ${a}`; };
+const celdaFicha = (c, etq) => `<td${etq ? ` data-label="${etq}"` : ''} class="nw" data-orden="${fichaIso(c) || '0000'}">${fichaIso(c) ? `<time datetime="${fichaIso(c)}">${esc(fichaTexto(c))}</time>` : '<span class="tl-muted">Sin fecha</span>'}</td>`;
 const sinAcentos = t => String(t).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 /* Tabla con búsqueda rápida y orden por columna (clic en el encabezado), en Vanilla JS. */
 TL.tablaViva = function (raiz) {
@@ -2846,20 +2851,21 @@ function capas() {
   let cuerpo;
   if (!tec()) {
     cuerpo = `${buscador}<div class="table-wrapper" data-tabla="capas"><table class="tl-tabla tl-apilable"><caption class="tl-sr">Catálogo de capas del Visor Básico</caption>
-      <thead><tr><th scope="col" data-ord="txt">Capa</th><th scope="col" data-ord="txt">Fuente oficial</th><th scope="col" data-ord="txt">Actualización</th><th scope="col"><span class="tl-sr">Acciones</span></th></tr></thead><tbody>
-      ${BAS.map(c => `<tr><td data-orden="${esc(tituloCorto(c))}">${nombreCelda(c, txt(c).cit || '')}</td><td data-label="Fuente">${esc(txt(c).fuente || c.productor || '—')}</td><td data-label="Actualización" data-orden="${esc(frecuencia(c)[0])}">${pildora(frecuencia(c))}</td><td>${acciones(c)}</td></tr>`).join('')}
+      <thead><tr><th scope="col" data-ord="txt">Capa</th><th scope="col" data-ord="txt">Fuente oficial</th><th scope="col" data-ord="txt" title="Última vez que se modificó la ficha de la capa en el portal de datos abiertos">Última actualización en el portal</th><th scope="col"><span class="tl-sr">Acciones</span></th></tr></thead><tbody>
+      ${BAS.map(c => `<tr><td data-orden="${esc(tituloCorto(c))}">${nombreCelda(c, txt(c).cit || '')}</td><td data-label="Fuente">${esc(txt(c).fuente || c.productor || '—')}</td>${celdaFicha(c, "Actualizada en el portal")}<td>${acciones(c)}</td></tr>`).join('')}
       </tbody></table></div>`;
   } else {
     cuerpo = `<div class="tl-tabla-barra">${buscador.replace('<div class="tl-tabla-barra">', '').replace(/<\/div>$/, '')}<span class="tl-tabla-desc"><button type="button" class="tl-btn-mini" id="cap-csv">Descargar metadatos (CSV)</button><button type="button" class="tl-btn-mini ghost" id="cap-json">JSON</button></span></div>
       <div class="table-wrapper" data-tabla="capas"><table class="tl-tabla"><caption class="tl-sr">Metadatos esenciales de las capas del Visor Básico</caption>
-      <thead><tr><th scope="col" data-ord="txt">Clave</th><th scope="col" data-ord="txt">Capa</th><th scope="col" data-ord="txt">Tema</th><th scope="col" data-ord="txt">Fuente</th><th scope="col" data-ord="txt">Fecha del dato</th><th scope="col" data-ord="txt">Descargada</th><th scope="col" data-ord="txt">Actualización</th><th scope="col" data-ord="txt">Licencia</th><th scope="col" data-ord="num" class="n">Registros</th><th scope="col"><span class="tl-sr">Acciones</span></th></tr></thead><tbody>
+      <thead><tr><th scope="col" data-ord="txt">Clave</th><th scope="col" data-ord="txt">Capa</th><th scope="col" data-ord="txt">Tema</th><th scope="col" data-ord="txt">Fuente</th><th scope="col" data-ord="txt">Fecha del dato</th><th scope="col" data-ord="txt">Descargada</th><th scope="col" data-ord="txt" title="Última modificación de la ficha en el portal (metadata_modified)">Ficha actualizada en el portal</th><th scope="col" data-ord="txt">Licencia</th><th scope="col" data-ord="num" class="n">Registros</th><th scope="col"><span class="tl-sr">Acciones</span></th></tr></thead><tbody>
       ${BAS.map(c => { const e = c.clave.slice(0, 2); return `<tr><td class="nw" data-orden="${esc(c.clave)}">${esc(c.clave)}</td><td data-orden="${esc(tituloCorto(c))}">${nombreCelda(c, txt(c).tec || '')}</td>
         <td data-orden="${esc(ejes[e])}"><span class="tl-badge-p" style="--pc:${col[e]}">${esc(ejes[e])}</span></td><td>${esc(txt(c).fuente || c.productor || '—')}</td><td>${esc(fechaDato(c))}</td><td class="nw">${esc(fecha(c.fechas && c.fechas.descarga))}</td>
-        <td data-orden="${esc(frecuencia(c)[0])}">${pildora(frecuencia(c))}</td><td>${c.licencia ? `<span class="tl-badge-p tl-p-gris">${esc(c.licencia)}</span>` : '—'}</td><td class="n" data-orden="${c.registros}">${fn(c.registros)}</td><td>${acciones(c)}</td></tr>`; }).join('')}
+        ${celdaFicha(c)}<td>${c.licencia ? `<span class="tl-badge-p tl-p-gris">${esc(c.licencia)}</span>` : '—'}</td><td class="n" data-orden="${c.registros}">${fn(c.registros)}</td><td>${acciones(c)}</td></tr>`; }).join('')}
       </tbody></table></div>`;
   }
   el.innerHTML = `<p class="tl-capas-intro">${B(`<b>${fn(BAS.length)}</b> capas de datos abiertos de la ciudad, con <b>${fn(regs)}</b> elementos para ver en el mapa. Busca la que necesites y ábrela en el mapa o en su ficha.`, `${fn(BAS.length)} capas en ${Object.keys(ejes).length} temas · ${fn(regs)} registros dibujables. La tabla muestra lo esencial; la ficha y la descarga de metadatos tienen el detalle completo (huellas, paquete, sistema de coordenadas y advertencias).`)}
     ${TL.hu('N2 · HU-04 · N3 · HU-13', 'Lo pidieron las personas entrevistadas: un catálogo con fuente y fechas de cada capa.')}</p>
+    <p class="tl-muted tl-mini-nota">${B('«Última actualización en el portal» es la última vez que se modificó la ficha de la capa; no siempre es la fecha del dato. El portal no indica cada cuánto se actualiza cada capa.', 'La fecha de la ficha es metadata_modified del portal; no equivale a la fecha del dato. El portal no declara frecuencia de actualización (dct:accrualPeriodicity vacío en los 265 conjuntos de la descarga del 17-nov-2026).')}</p>
     ${cuerpo}
     <details class="ps-details"><summary>${B('¿Cómo se prepararon estas capas?', 'Preparación y controles de calidad')}</summary>
       <ol><li>${B('Se descargaron del portal de datos abiertos de la ciudad, sin cambiar los archivos originales.', 'Descarga desde el portal de datos abiertos (CKAN) con su ficha; originales conservados byte a byte.')}</li>
