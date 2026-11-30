@@ -1,0 +1,91 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c7_001_escuelas_privadas",
+ "titulo": "Escuelas privadas — escuelas_privadas",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C7-001",
+  "paquete": "C7_procesados.zip",
+  "paquete_sha256": "e170acd05a13d324ca30c33df8dd3bb421b8882952af8c31f64fa697c48fcd8c",
+  "gpkg": "capas/c7_001_escuelas_privadas/c7_001_escuelas_privadas.gpkg",
+  "gpkg_sha256": "54406d49ac969896a06064794a0ba85d63d4e4b2aed324e51ba030a651760ede",
+  "geojson": "capas/c7_001_escuelas_privadas/c7_001_escuelas_privadas.geojson",
+  "geojson_sha256": "cec7c012bd57f5ce13ab587cfc8a160b46865d85b266260e45d8204d530c0f88",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/escuelas-privadas",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 0.076,
+   "desviacion_maxima_declarada_m": 0.0
+  }
+ ],
+ "simple": "Escuelas privadas — escuelas_privadas: 3,659 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C7-001 v1.0.0 (capas/c7_001_escuelas_privadas/c7_001_escuelas_privadas.gpkg); dibujo completo; atributos originales por registro_id.",
+ "limites": "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición. Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c7_001_escuelas_privadas/ficha.html",
+   "sha256": "606980ec13ca8f4a5963643105d4f6c1b5c7f353865f1dd845af28635f495d3a",
+   "bytes": 4259
+  },
+  {
+   "ruta": "basico/fichas/c7_001_escuelas_privadas/metadata.json",
+   "sha256": "df1c06f6e88eb4b74de15fcb2a2d64015a1570301389a06e2e9f2d5237a7788e",
+   "bytes": 5337
+  },
+  {
+   "ruta": "basico/fichas/c7_001_escuelas_privadas/diccionario.json",
+   "sha256": "8ccc74c69b568b1fad438c27273e77ff47a27ab09d9e8aee802d7561bc1307a9",
+   "bytes": 2539
+  },
+  {
+   "ruta": "basico/geometrias/c7_001_escuelas_privadas.js",
+   "sha256": "6612fc8fc7cb1ef76f8baba32dc0b89345b22c11706a4f3e6203972b057e9f1b",
+   "bytes": 555552
+  },
+  {
+   "ruta": "basico/atributos/c7_001_escuelas_privadas.js",
+   "sha256": "207dfc64f241afbaa6ce390a50fd2f649d3e27b5c971c45bb6e3058156694533",
+   "bytes": 974113
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c7_001_escuelas_privadas",
+ "pid": "urn:x-cartovisor:fdo:sha256:ffb12e63ab04ed1192ccf068630565ea52f99029558f37809a418c169d0e0119",
+ "huella": "ffb12e63ab04ed1192ccf068630565ea52f99029558f37809a418c169d0e0119",
+ "creado": "2026-11-30T02:24:27-06:00"
+}

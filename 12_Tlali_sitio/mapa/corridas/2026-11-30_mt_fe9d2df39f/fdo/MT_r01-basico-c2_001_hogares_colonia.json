@@ -1,0 +1,98 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c2_001_hogares_colonia",
+ "titulo": "Total de hogares por colonia — hogares_colonia",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C2-001",
+  "paquete": "C2_procesados.zip",
+  "paquete_sha256": "c40a1ec7c8dfba7deb6f4ed150ede8f3dc6ae71cea589a8962d0d475223bf4f0",
+  "gpkg": "capas/c2_001_hogares_colonia/c2_001_hogares_colonia.gpkg",
+  "gpkg_sha256": "8c488fca913bf1b5864a8499d1ebc08f257c6cd59311eef8f0137412561906c7",
+  "geojson": "capas/c2_001_hogares_colonia/c2_001_hogares_colonia.geojson",
+  "geojson_sha256": "965e9cb7db7cec553a2268929d0eb46a1402ccc91025aa8258b54c9a27a6a1ed",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/total-de-hogares-por-colonia",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "simplificacion",
+   "tolerancia_m": 1.0,
+   "crs": "EPSG:32614",
+   "preserva_topologia_por_registro": true,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 1.347,
+   "desviacion_maxima_declarada_m": 2.0
+  }
+ ],
+ "simple": "Total de hogares por colonia — hogares_colonia: 1,814 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C2-001 v1.0.0 (capas/c2_001_hogares_colonia/c2_001_hogares_colonia.gpkg); dibujo simplificado; atributos originales por registro_id.",
+ "limites": "1810 geometrías promovidas a tipo múltiple al escribir GPKG; igualdad espacial comprobada. GeoJSON puede conservar el tipo simple equivalente. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c2_001_hogares_colonia/ficha.html",
+   "sha256": "5810d35d3bf9cd59ee153c7bb606be30a683449241695a108d8a19ecd86777d2",
+   "bytes": 4429
+  },
+  {
+   "ruta": "basico/fichas/c2_001_hogares_colonia/metadata.json",
+   "sha256": "943b43cd80c6aa4a3e99875e6ce759a3095bac47199c724b859cc2fd2addd3ce",
+   "bytes": 5435
+  },
+  {
+   "ruta": "basico/fichas/c2_001_hogares_colonia/diccionario.json",
+   "sha256": "e5c530a9e06489ceadcd80394ac173615f78782f26678422adb6e2d7bd237b3c",
+   "bytes": 29655
+  },
+  {
+   "ruta": "basico/geometrias/c2_001_hogares_colonia.js",
+   "sha256": "cac2da52cffd4d766876f942fe80525dd8105da8303248a7db047370c64bc940",
+   "bytes": 1815806
+  },
+  {
+   "ruta": "basico/atributos/c2_001_hogares_colonia.js",
+   "sha256": "631bb8b6648a1498791e0859d769cf4f260658dc91a4206c79f0e3d251278f6a",
+   "bytes": 357728
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c2_001_hogares_colonia",
+ "pid": "urn:x-cartovisor:fdo:sha256:ad02469b39778fcd11fa22b42d4cefd1785033f13c1456012411134debab9d73",
+ "huella": "ad02469b39778fcd11fa22b42d4cefd1785033f13c1456012411134debab9d73",
+ "creado": "2026-11-30T02:22:47-06:00"
+}

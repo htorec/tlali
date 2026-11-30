@@ -1,0 +1,48 @@
+{
+ "tipo": "resultado",
+ "nombre": "puntos_ilustrativos_robos_simulados",
+ "release": "Tlali_r04",
+ "version_esquema": "TL-1.1",
+ "data_kind": "synthetic",
+ "simple": "54,819 puntos ilustrativos de robos SIMULADOS de la Política S, uno por robo simulado, colocados al azar dentro de su cuadro de 300 m y su mes.",
+ "experto": "Origen: datos/sint_robos_mensuales_interferencia.tif (sha256 d84f4eccd43c30a0…) del ZIP de consumo PS_r03; semilla 20261129 por (mes, fila, columna); uniforme dentro del cuadro; EPSG:32614 → EPSG:4326, 5 decimales.",
+ "implicacion": "Permite ver en el mapa cómo cambian los robos simulados mes a mes alrededor de los corredores, sin usar coordenadas de la FGJ.",
+ "limites": "SIMULADO. La posición dentro del cuadro es ilustrativa; sólo el conteo por cuadro y mes viene de la simulación. No son delitos reales ni ubicaciones de la FGJ.",
+ "padres": [
+  "fdo-resultado-panel-sintetico-observado-12d7711f"
+ ],
+ "origen": {
+  "zip": "11_politica_publica/consumo_visor/Tlali_Consumo_PoliticaS_PS_r03.zip",
+  "zip_sha256": "d6a8240749cd8a75ed96bf72c12bd32f9f0a08764fcfba8458fdfd07c6d925f1",
+  "archivo": "datos/sint_robos_mensuales_interferencia.tif",
+  "archivo_sha256": "d84f4eccd43c30a00d583e6a210d5b3dc7f4b59859dfcfee4bfba917b9dac1c5",
+  "fdo_padre": "fdo-resultado-panel-sintetico-observado-12d7711f"
+ },
+ "consistencia": {
+  "corredor_mes_revisados": 687,
+  "coinciden": 687
+ },
+ "salidas": [
+  {
+   "ruta": "12_Tlali_sitio/datos_r04/data_ps_puntos.js",
+   "sha256": "b6fa4ab638de9e55b0522e58f35a36b3a06f649c83ec5a458cb1a19c21bbf248",
+   "bytes": 1140665
+  }
+ ],
+ "fuente_traza": {
+  "script": {
+   "ruta": "12_Tlali_sitio/generadores/simular_eventos_ps.py",
+   "sha256": "44e9bf7dc1fa4163f60db46a6fc0d9e68926cc5215db2f4af1175a2be1da5be7"
+  }
+ },
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "fdo_id": "fdo-tl4-resultado-puntos-ilustrativos-robos-simulados-ea7ef471",
+ "pid": "urn:x-cartovisor:fdo:sha256:ea7ef4714e9132a0bbfd148bda3bf0ff34ad62fe863b40c8eed349793597f84c",
+ "huella": "ea7ef4714e9132a0bbfd148bda3bf0ff34ad62fe863b40c8eed349793597f84c",
+ "creado": "2026-11-30T02:54:47-06:00"
+}

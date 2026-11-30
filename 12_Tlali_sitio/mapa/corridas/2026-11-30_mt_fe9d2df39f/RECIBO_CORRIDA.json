@@ -1,0 +1,312 @@
+{
+ "paquete": "MT_r01",
+ "corrida": "2026-11-30_mt_fe9d2df39f",
+ "inicio": "2026-11-30T02:22:23-06:00",
+ "python": "3.13.18",
+ "sistema": "Linux-6.18.44-fc-v880-x86_64-with-glibc2.39",
+ "codigo_sha256": {
+  "mt_avanzado.py": "c781b6849812743d10f46441b183e72d1c9a8cd0a202108d3d4128de26c4536d",
+  "mt_basico.py": "05dc22b15b7cb8531ba6cf95f7094b248069dde332557d72629711f2ef387b46",
+  "mt_comun.py": "6f79f2b43cc66b0c7731067d7d11586a8bfbd5f9a74cf690e6e372dd2dbebbed",
+  "exportar_mapa_tlali.py": "a4b76be622b583bc4bad88dc1f8e0f709bef5441091b8931bbf6e7df87afde84"
+ },
+ "entradas_sha256": {
+  "procesados_manifiesto": "f9aa8fe34ed5ba56caed6dbe6ce639146d22a05c2b6e0fd63065651467342536",
+  "procesados_catalogo": "d810d9ecd356910f1c7d5ca715ab4a7599b2b80a2b3e535a0eefc0c9b680476a",
+  "visor_config": "c274c81a1791e80d57b189f6ec465c281f8a4e385f8289cc5cdc13d9dcdf318a"
+ },
+ "partes": [
+  "basico",
+  "avanzado"
+ ],
+ "basico": {
+  "capas": 64,
+  "reconstruccion": {
+   "manifiesto_sha256": "f9aa8fe34ed5ba56caed6dbe6ce639146d22a05c2b6e0fd63065651467342536",
+   "paquetes": [
+    {
+     "paquete": "C1_procesados.zip",
+     "sha256_zip": "83fb86dc35a7430d06bf1162ed55af5bc87c06b10f776289cf7d1fdc02b0ab40",
+     "partes": [
+      {
+       "nombre_manifiesto": "C1_procesados.zip.parte001",
+       "archivo": "C1_procesados.zip.parte001.zip",
+       "sha256": "bdbcfe2476b693423a9770755ef28720a379652313decd4e7545d0d68c7b9dc8"
+      },
+      {
+       "nombre_manifiesto": "C1_procesados.zip.parte002",
+       "archivo": "C1_procesados.zip.parte002",
+       "sha256": "b487abff14d4ae128473f89417394c6f92fdec648c2eb76f0b2cba9ec8358d05"
+      }
+     ]
+    },
+    {
+     "paquete": "C2_procesados.zip",
+     "sha256_zip": "c40a1ec7c8dfba7deb6f4ed150ede8f3dc6ae71cea589a8962d0d475223bf4f0",
+     "partes": [
+      {
+       "nombre_manifiesto": "C2_procesados.zip.parte001",
+       "archivo": "C2_procesados.zip.parte001.zip",
+       "sha256": "23f7876fdfa07664bf000b84eea225a6fa7385a58997e913d238bd6a943f8d54"
+      },
+      {
+       "nombre_manifiesto": "C2_procesados.zip.parte002",
+       "archivo": "C2_procesados.zip.parte002",
+       "sha256": "3ef75aa494560bcce52535256a2e4aead798c5674fd07d5eb46096de90d3d0f0"
+      },
+      {
+       "nombre_manifiesto": "C2_procesados.zip.parte003",
+       "archivo": "C2_procesados.zip.parte003",
+       "sha256": "485962f8fb2afa93adee7b2be48a435e2064448ed3105300c2419f228e2adc44"
+      },
+      {
+       "nombre_manifiesto": "C2_procesados.zip.parte004",
+       "archivo": "C2_procesados.zip.parte004",
+       "sha256": "e96b3c6d57e699e8689e377449ec36de9d3b4bc11ad7940c05ee80e8b6721b60"
+      },
+      {
+       "nombre_manifiesto": "C2_procesados.zip.parte005",
+       "archivo": "C2_procesados.zip.parte005",
+       "sha256": "c9ff7968df3b8f0a4820aac19f56bf75ca8f2dcfe2d7f2815686571c6b58a296"
+      }
+     ]
+    },
+    {
+     "paquete": "C3_procesados.zip",
+     "sha256_zip": "05a8055ee79fb1d0e972d967db90ce0c494ed886bee214a9921d9f6a043a8297",
+     "partes": [
+      {
+       "nombre_manifiesto": "C3_procesados.zip.parte001",
+       "archivo": "C3_procesados.zip.parte001.zip",
+       "sha256": "8dfbc18ee51f01f94ff377331559e926facbfeaebca8a3eaf204edf516ffadcc"
+      },
+      {
+       "nombre_manifiesto": "C3_procesados.zip.parte002",
+       "archivo": "C3_procesados.zip.parte002",
+       "sha256": "4267e082618a72dafa366e1d92ec0cdf06e84bc1b3c4a7c67f017bbe2e5156d4"
+      }
+     ]
+    },
+    {
+     "paquete": "C4_procesados.zip",
+     "sha256_zip": "718b599be50df9bf5166e768a3204195098e19257a0d5f48b781391e55796754",
+     "partes": [
+      {
+       "nombre_manifiesto": "C4_procesados.zip.parte001",
+       "archivo": "C4_procesados.zip.parte001.zip",
+       "sha256": "adbb87f0f6da5be9da16a36d27b8d9d825941749604376df7844b14d4cbd3a3d"
+      },
+      {
+       "nombre_manifiesto": "C4_procesados.zip.parte002",
+       "archivo": "C4_procesados.zip.parte002",
+       "sha256": "b124d5a63d35f2d0cd37e094a84be80535aef53df39b6d38fbd59fb09475e927"
+      },
+      {
+       "nombre_manifiesto": "C4_procesados.zip.parte003",
+       "archivo": "C4_procesados.zip.parte003",
+       "sha256": "f55207e85dca0ff1886dd7f6dd866cdcf03e2581816dc62ebdf2925a4ccae24f"
+      },
+      {
+       "nombre_manifiesto": "C4_procesados.zip.parte004",
+       "archivo": "C4_procesados.zip.parte004",
+       "sha256": "ae8e4adba9778e005c04d7efe32bab762d66f739784f00120834df184a8b3428"
+      },
+      {
+       "nombre_manifiesto": "C4_procesados.zip.parte005",
+       "archivo": "C4_procesados.zip.parte005",
+       "sha256": "329dce7c00aa42823339bad0a72fa916ff819140ae66288db4dbbe50b019ebad"
+      },
+      {
+       "nombre_manifiesto": "C4_procesados.zip.parte006",
+       "archivo": "C4_procesados.zip.parte006",
+       "sha256": "93c420fc60d462a40721a36854aefa47a30210941f7c1b8e40203e41be0d7c19"
+      },
+      {
+       "nombre_manifiesto": "C4_procesados.zip.parte007",
+       "archivo": "C4_procesados.zip.parte007",
+       "sha256": "ccefce384b866648cdc7937950d0c44c76c03f9f2e677abe5b28d703f9047fde"
+      },
+      {
+       "nombre_manifiesto": "C4_procesados.zip.parte008",
+       "archivo": "C4_procesados.zip.parte008",
+       "sha256": "c97389af07e0da6e631d5d25bf26ba32ada1b475c3d06eecac34eb3fd60be5be"
+      },
+      {
+       "nombre_manifiesto": "C4_procesados.zip.parte009",
+       "archivo": "C4_procesados.zip.parte009",
+       "sha256": "7ade790674471bd530f2cd5bf6de1c5104cc62492ebae46028b55c0dc9af46c3"
+      },
+      {
+       "nombre_manifiesto": "C4_procesados.zip.parte010",
+       "archivo": "C4_procesados.zip.parte010",
+       "sha256": "34f9627b271d991202cc9cd73fbec341ae7d2167a42ac0ffb274e183945ca9f3"
+      }
+     ]
+    },
+    {
+     "paquete": "C5_procesados.zip",
+     "sha256_zip": "b01978c0ffab4eee2ddbc3d035fa232062036a4b7453b839260cb978c7c95603",
+     "partes": [
+      {
+       "nombre_manifiesto": "C5_procesados.zip.parte001",
+       "archivo": "C5_procesados.zip.parte001.zip",
+       "sha256": "f5c8709aa17a56dfeb9d73eba5dc965941f6825c52b518da7daeb6c574b4a43e"
+      },
+      {
+       "nombre_manifiesto": "C5_procesados.zip.parte002",
+       "archivo": "C5_procesados.zip.parte002",
+       "sha256": "0ad6e4101ed7844d5a41e33b95419ade770fc58c86bf63c5dd9bc6e17040cab7"
+      }
+     ]
+    },
+    {
+     "paquete": "C6_procesados.zip",
+     "sha256_zip": "29ba79d386efd1e5508bbf55f4cc164486d34bef3fffc935d3cdd0da37c2dc0a",
+     "partes": [
+      {
+       "nombre_manifiesto": "C6_procesados.zip.parte001",
+       "archivo": "C6_procesados.zip.parte001.zip",
+       "sha256": "2af23faeeae04263ec98fa279c9b4ad75e92af9f4f438de3becd8c7011726824"
+      },
+      {
+       "nombre_manifiesto": "C6_procesados.zip.parte002",
+       "archivo": "C6_procesados.zip.parte002",
+       "sha256": "1f0ce065c9fb2b1ced72968416420b3e032625c6bc9918c582290d2a0513ecba"
+      }
+     ]
+    },
+    {
+     "paquete": "C7_procesados.zip",
+     "sha256_zip": "e170acd05a13d324ca30c33df8dd3bb421b8882952af8c31f64fa697c48fcd8c",
+     "partes": [
+      {
+       "nombre_manifiesto": "C7_procesados.zip",
+       "archivo": "C7_procesados.zip",
+       "sha256": "e170acd05a13d324ca30c33df8dd3bb421b8882952af8c31f64fa697c48fcd8c"
+      }
+     ]
+    },
+    {
+     "paquete": "C8_procesados.zip",
+     "sha256_zip": "509d48e4bf87858b4736a94f8c602a19e40545ff86d9ad30c63e5dc3de2c10b0",
+     "partes": [
+      {
+       "nombre_manifiesto": "C8_procesados.zip.parte001",
+       "archivo": "C8_procesados.zip.parte001.zip",
+       "sha256": "1ef11e94508b81e25de5895cf844a579ea1757547cee43b068961c013c5f2fd7"
+      },
+      {
+       "nombre_manifiesto": "C8_procesados.zip.parte002",
+       "archivo": "C8_procesados.zip.parte002",
+       "sha256": "3c29249d5e138b14bcdec0da8f31106ff9f26d918dd560d70b42fb921f9b5036"
+      },
+      {
+       "nombre_manifiesto": "C8_procesados.zip.parte003",
+       "archivo": "C8_procesados.zip.parte003",
+       "sha256": "c5cf168f6e375962cfea2a091415cc8d3d38ef7515bceed25e6a3f5477baf254"
+      },
+      {
+       "nombre_manifiesto": "C8_procesados.zip.parte004",
+       "archivo": "C8_procesados.zip.parte004",
+       "sha256": "ba2caba41c7ece75e3c68aefc9cb81f356acf566fcb5a4206b0d441b4c92f345"
+      },
+      {
+       "nombre_manifiesto": "C8_procesados.zip.parte005",
+       "archivo": "C8_procesados.zip.parte005",
+       "sha256": "13211729aae8523d7fd251614ca39b812fa16f503b606bcb66869b1435c2495e"
+      }
+     ]
+    },
+    {
+     "paquete": "C9_procesados.zip",
+     "sha256_zip": "724db49480c3bbdef1409337e6c48f66dd7d879a51191f0c0f6ffce0ec6a24ad",
+     "partes": [
+      {
+       "nombre_manifiesto": "C9_procesados.zip",
+       "archivo": "C9_procesados.zip",
+       "sha256": "724db49480c3bbdef1409337e6c48f66dd7d879a51191f0c0f6ffce0ec6a24ad"
+      }
+     ]
+    },
+    {
+     "paquete": "00_Documentacion_y_codigo.zip",
+     "sha256_zip": "297ab0a81c655225d6d5ec07e06fcf402ec085c9ca1dad9b854914e6a756c25e",
+     "partes": [
+      {
+       "nombre_manifiesto": "00_Documentacion_y_codigo.zip",
+       "archivo": "00_Documentacion_y_codigo.zip",
+       "sha256": "297ab0a81c655225d6d5ec07e06fcf402ec085c9ca1dad9b854914e6a756c25e"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "avanzado": {
+  "opciones": 583,
+  "rejillas": 310,
+  "familias": {
+   "ssc": 1092,
+   "superficie": 5876,
+   "sensibilidad": 1,
+   "optico": 1,
+   "cobertura_dw": 1,
+   "lluvia": 1,
+   "relieve": 1,
+   "topografia": 1,
+   "sismo": 1,
+   "aire": 4200,
+   "conteos": 2463,
+   "transporte": 869,
+   "revisiones": 86,
+   "modelos": 70,
+   "vialidades_alvaro_obregon": 14795,
+   "vialidades_azcapotzalco": 6331,
+   "vialidades_benito_juarez": 5452,
+   "vialidades_coyoacan": 10459,
+   "vialidades_cuajimalpa": 4391,
+   "vialidades_cuauhtemoc": 6131,
+   "vialidades_gustavo_a_madero": 21961,
+   "vialidades_iztacalco": 6182,
+   "vialidades_iztapalapa": 33600,
+   "vialidades_magdalena_contreras": 5530,
+   "vialidades_miguel_hidalgo": 6304,
+   "vialidades_milpa_alta": 5773,
+   "vialidades_tlahuac": 10072,
+   "vialidades_tlalpan": 17080,
+   "vialidades_venustiano_carranza": 7098,
+   "vialidades_xochimilco": 14266
+  },
+  "datos": {
+   "entrega_i27": "/home/claude/work/visor/data/entrega_i27",
+   "entrega_i32": "/home/claude/work/visor/data/entrega_i32",
+   "entrega_i33": "/home/claude/work/visor/data/entrega_i33",
+   "entrega_i34": "/home/claude/work/visor/data/entrega_i34",
+   "entrega_i36": "/home/claude/work/visor/data/entrega_i36",
+   "entrega_i37": "/home/claude/work/visor/data/entrega_i37",
+   "entrega_i39": "/home/claude/work/visor/data/entrega_i39",
+   "entrega_i40": "/home/claude/work/visor/data/entrega_i40",
+   "entrega_i42": "/home/claude/work/visor/data/entrega_i42",
+   "entrega_i43": "/home/claude/work/visor/data/entrega_i43",
+   "entrega_i54": "/home/claude/work/visor/data/entrega_i54",
+   "entrega_i55": "/home/claude/work/visor/data/entrega_i55",
+   "entrega_i56": "/home/claude/work/visor/data/entrega_i56",
+   "entrega_i57": "/home/claude/work/visor/data/entrega_i57",
+   "entrega_i58": "/home/claude/work/visor/data/entrega_i58",
+   "leyendas_i34_v1_1": "/home/claude/work/visor/data/leyendas_i34_v1_1",
+   "leyendas_i40_v1_1": "/home/claude/work/visor/data/leyendas_i40_v1_1",
+   "originales": "/home/claude/work/visor/data/originales",
+   "seguridad_y_transporte": "/home/claude/work/visor/data/seguridad_y_transporte",
+   "vialidades": "/home/claude/work/visor/data/vialidades"
+  },
+  "gwr_incluida": false
+ },
+ "fin": "2026-11-30T02:26:57-06:00",
+ "duracion_s": 273.8,
+ "peso_bytes": {
+  "basico": 260180710,
+  "avanzado": 201878234
+ },
+ "fdos": 647,
+ "fdo_corrida": "MT_r01-corrida-2026-11-30_mt_fe9d2df39f"
+}

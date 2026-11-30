@@ -1,0 +1,91 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c6_019_mercados_adip",
+ "titulo": "Mercados públicos — MERCADOS_ADIP",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C6-019",
+  "paquete": "C6_procesados.zip",
+  "paquete_sha256": "29ba79d386efd1e5508bbf55f4cc164486d34bef3fffc935d3cdd0da37c2dc0a",
+  "gpkg": "capas/c6_019_mercados_adip/c6_019_mercados_adip.gpkg",
+  "gpkg_sha256": "df303f5ae1d95fcf2fff59b86a59cc7aa46d52167e340f6a1acfa0fa4b2c6a85",
+  "geojson": "capas/c6_019_mercados_adip/c6_019_mercados_adip.geojson",
+  "geojson_sha256": "8800042526ac20ef78619f997b1eea68e190eb2b973f1d171baf3d7c7d499c0f",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/mercados-publicos",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 0.056,
+   "desviacion_maxima_declarada_m": 0.0
+  }
+ ],
+ "simple": "Mercados públicos — MERCADOS_ADIP: 329 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C6-019 v1.0.0 (capas/c6_019_mercados_adip/c6_019_mercados_adip.gpkg); dibujo completo; atributos originales por registro_id.",
+ "limites": "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c6_019_mercados_adip/ficha.html",
+   "sha256": "c6b1b4a66e6c271a9210afcb6dcf941c2728b4de60f44a6902b16a00cd48bd15",
+   "bytes": 5309
+  },
+  {
+   "ruta": "basico/fichas/c6_019_mercados_adip/metadata.json",
+   "sha256": "14ff3e360c1eb191f2196bfe834fd81327f1c5c2f61a24ffee1be2fc059b83b6",
+   "bytes": 6635
+  },
+  {
+   "ruta": "basico/fichas/c6_019_mercados_adip/diccionario.json",
+   "sha256": "ae63002205029af08abbd9b37a4888d4b14e608f9dcae3d52ba59250aa59017a",
+   "bytes": 14281
+  },
+  {
+   "ruta": "basico/geometrias/c6_019_mercados_adip.js",
+   "sha256": "fee73016eb762469e2c4d98ef0933c97cc0ffe36889707f278b175a74a4534c4",
+   "bytes": 50087
+  },
+  {
+   "ruta": "basico/atributos/c6_019_mercados_adip.js",
+   "sha256": "7906b9420b8e93a378421708016fd38040687a3c5d57f27d23314b38f061e684",
+   "bytes": 112102
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c6_019_mercados_adip",
+ "pid": "urn:x-cartovisor:fdo:sha256:0de3bce3b31ea0e11b205a9d735d2bc77e0645b9f3b4927e48ad5b6989c5a4e2",
+ "huella": "0de3bce3b31ea0e11b205a9d735d2bc77e0645b9f3b4927e48ad5b6989c5a4e2",
+ "creado": "2026-11-30T02:24:23-06:00"
+}

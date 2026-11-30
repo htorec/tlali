@@ -1,0 +1,91 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c9_010_coordinaciones",
+ "titulo": "Coordinaciones territoriales de seguridad — coordinaciones",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C9-010",
+  "paquete": "C9_procesados.zip",
+  "paquete_sha256": "724db49480c3bbdef1409337e6c48f66dd7d879a51191f0c0f6ffce0ec6a24ad",
+  "gpkg": "capas/c9_010_coordinaciones/c9_010_coordinaciones.gpkg",
+  "gpkg_sha256": "bad65ea1c06ea126f43cc44cadaab769716512370893bd4b07b4ccbb74047731",
+  "geojson": "capas/c9_010_coordinaciones/c9_010_coordinaciones.geojson",
+  "geojson_sha256": "ce72c5dbbbee3af3629db7c50d8bb18adf488bd9f12cf10661cbb771cf28ad3e",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/coordinaciones",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 0.073,
+   "desviacion_maxima_declarada_m": 0.0
+  }
+ ],
+ "simple": "Coordinaciones territoriales de seguridad — coordinaciones: 71 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C9-010 v1.0.0 (capas/c9_010_coordinaciones/c9_010_coordinaciones.gpkg); dibujo completo; atributos originales por registro_id.",
+ "limites": "La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c9_010_coordinaciones/ficha.html",
+   "sha256": "991eba4793a462945f6162fde933f5cafc536627a568a000c8950658f80c9936",
+   "bytes": 4766
+  },
+  {
+   "ruta": "basico/fichas/c9_010_coordinaciones/metadata.json",
+   "sha256": "14e681d306b1d882b7d56d9f6ca6ddb1f0447e6f201389e24cab56b3ec405a30",
+   "bytes": 4445
+  },
+  {
+   "ruta": "basico/fichas/c9_010_coordinaciones/diccionario.json",
+   "sha256": "dbc5f086ed658dfdb2614ef9773eef5889b99abdddb541c6237959bd3c099b92",
+   "bytes": 3876
+  },
+  {
+   "ruta": "basico/geometrias/c9_010_coordinaciones.js",
+   "sha256": "c68e9bdeb76a1b68eec859fd0f22ec7fedd90676d310617c641bbed7176f277b",
+   "bytes": 283627
+  },
+  {
+   "ruta": "basico/atributos/c9_010_coordinaciones.js",
+   "sha256": "688ae2897cd14c78e4b525289bb2f525fe268ebfbfc1e044b39ca6e2ae502a28",
+   "bytes": 12706
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c9_010_coordinaciones",
+ "pid": "urn:x-cartovisor:fdo:sha256:695ccc8b5ada2d98cf5de23eff5c571dd07ce3d97a5ed09fc8e47ef2f8cd5598",
+ "huella": "695ccc8b5ada2d98cf5de23eff5c571dd07ce3d97a5ed09fc8e47ef2f8cd5598",
+ "creado": "2026-11-30T02:24:39-06:00"
+}

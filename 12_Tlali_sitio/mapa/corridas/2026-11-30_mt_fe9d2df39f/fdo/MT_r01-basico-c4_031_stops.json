@@ -1,0 +1,91 @@
+{
+ "tipo": "capa_mapa",
+ "funcion": "basico",
+ "nombre": "c4_031_stops",
+ "titulo": "GTFS estático (General Transit Feed Specification) de la Ciudad de México — stops",
+ "release": "MT_r01",
+ "version_esquema": "TL-1.1 (TL-1.0 + origen, huellas de archivo fuente y transformaciones aplicadas)",
+ "data_kind": "real",
+ "origen": {
+  "clave": "C4-031",
+  "paquete": "C4_procesados.zip",
+  "paquete_sha256": "718b599be50df9bf5166e768a3204195098e19257a0d5f48b781391e55796754",
+  "gpkg": "capas/c4_031_stops/c4_031_stops.gpkg",
+  "gpkg_sha256": "015abeb3e74fbc72dcfd93b763b3772a404e8497a700c43741780f68d9117845",
+  "geojson": "capas/c4_031_stops/c4_031_stops.geojson",
+  "geojson_sha256": "3b7cd3872e8a9cfd8381d9db6aecbc472389eb175cd977269117114136af69a6",
+  "version": "1.0.0",
+  "campana": "2026-11-18",
+  "catalogo": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/catalogo_cartovisor.json",
+  "fuente_ckan": "https://datos.cdmx.gob.mx/dataset/gtfs",
+  "licencia": "CC-BY-4.0-ESP",
+  "evidencia_versionamiento": "05_Datos_geograficos/02_Procesados/2026-11-18_Alta_v1.0.0_Procesados/EVIDENCIA_VERSIONAMIENTO.json"
+ },
+ "transformaciones": [
+  {
+   "paso": "reproyeccion",
+   "de": "EPSG:32614",
+   "a": "EPSG:4326",
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "redondeo",
+   "decimales": 6,
+   "aprox_m": 0.11,
+   "uso": "solo dibujar"
+  },
+  {
+   "paso": "2D",
+   "detalle": "se quita la coordenada Z sólo para dibujar"
+  },
+  {
+   "paso": "control_hausdorff",
+   "muestra": 300,
+   "max_m": 0.054,
+   "desviacion_maxima_declarada_m": 0.0
+  }
+ ],
+ "simple": "GTFS estático (General Transit Feed Specification) de la Ciudad de México — stops: 11,362 registros para ver en el mapa (Visor Tlali Básico).",
+ "experto": "Capa C4-031 v1.0.0 (capas/c4_031_stops/c4_031_stops.gpkg); dibujo completo; atributos originales por registro_id.",
+ "limites": "Hay geometrías exactamente coincidentes; no se eliminaron. Evitar contar entidades sin revisar claves y definición. Hay entidades fuera del límite de referencia; se conserva la cobertura oficial, que puede ser metropolitana. GTFS: paradas y trazos derivados. Calendarios mezclan vigencias; no se afirma que todas las rutas estén activas hoy. Se conservan tablas GTFS para auditoría. La ficha declara CC-BY-4.0-ESP sin URL jurídica; se conserva esta declaración. Falta confirmar enlace exacto. isopen=False es el valor CKAN, no una conclusión legal propia.",
+ "padres": [],
+ "salidas": [
+  {
+   "ruta": "basico/fichas/c4_031_stops/ficha.html",
+   "sha256": "2a70ef10ebc999325441c3555b4411f19052c1f6500cfc9441ebb031b5f2ac6d",
+   "bytes": 7202
+  },
+  {
+   "ruta": "basico/fichas/c4_031_stops/metadata.json",
+   "sha256": "55040c005a1f572a7062264124a061766e022b68aa0ed57e346827099a3c9738",
+   "bytes": 7405
+  },
+  {
+   "ruta": "basico/fichas/c4_031_stops/diccionario.json",
+   "sha256": "4ebbc5b74469a66fa4ff32da6681c0147fac96107d41943bb955117887c25378",
+   "bytes": 2029
+  },
+  {
+   "ruta": "basico/geometrias/c4_031_stops.js",
+   "sha256": "7afef35ba1964a3fc2a0e9f8414960761391d704a96e3d80498d30253255d115",
+   "bytes": 1705922
+  },
+  {
+   "ruta": "basico/atributos/c4_031_stops.js",
+   "sha256": "3fdf5f843ce91a6cf5ab180de1f28117b7a0c961f8a48e80f0447b099bc439c9",
+   "bytes": 2110628
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "licencia": "CC-BY-4.0-ESP",
+ "acceso": "restringido",
+ "fdo_id": "MT_r01-basico-c4_031_stops",
+ "pid": "urn:x-cartovisor:fdo:sha256:2f2c7fdbb7dd51919cd70d935219ece40be864e9d88c898dc9ca77c7d5e3fe4e",
+ "huella": "2f2c7fdbb7dd51919cd70d935219ece40be864e9d88c898dc9ca77c7d5e3fe4e",
+ "creado": "2026-11-30T02:24:44-06:00"
+}
