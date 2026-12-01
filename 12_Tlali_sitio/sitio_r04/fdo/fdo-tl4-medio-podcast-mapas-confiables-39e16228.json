@@ -1,0 +1,40 @@
+{
+ "tipo": "medio",
+ "nombre": "podcast_mapas_confiables",
+ "release": "Tlali_r04",
+ "version_esquema": "TL-1.1",
+ "data_kind": "real",
+ "simple": "Pódcast «Cómo hacer mapas confiables».",
+ "experto": "Archivo 13_multimedias/Cómo_hacer_mapas_confiables_sin_inventar_datos.m4a copiado sin cambios a sitio_r04/medios/.",
+ "implicacion": "",
+ "limites": "Transcripción pendiente.",
+ "padres": [],
+ "fuente_traza": {
+  "insumos": [
+   {
+    "ruta": "13_multimedias/Cómo_hacer_mapas_confiables_sin_inventar_datos.m4a",
+    "sha256": "73bff5a98d7c3af443598c5908b66d62b7c151c51b8fe9f36faf9ad5bf829da5"
+   }
+  ],
+  "script": {
+   "ruta": "12_Tlali_sitio/build_r04.py",
+   "sha256": "713778200962b2b0398db2b33047fa657b83d3d95a545966f788e5be65f40293"
+  }
+ },
+ "salidas": [
+  {
+   "ruta": "12_Tlali_sitio/sitio_r04/medios/Cómo_hacer_mapas_confiables_sin_inventar_datos.m4a",
+   "sha256": "73bff5a98d7c3af443598c5908b66d62b7c151c51b8fe9f36faf9ad5bf829da5"
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "fdo_id": "fdo-tl4-medio-podcast-mapas-confiables-39e16228",
+ "pid": "urn:x-cartovisor:fdo:sha256:39e16228c486b7a826c063d0d5aa585d79dfbfb8991eac8a980a7d40a46f4d4f",
+ "huella": "39e16228c486b7a826c063d0d5aa585d79dfbfb8991eac8a980a7d40a46f4d4f",
+ "creado": "2026-12-01T16:51:44-06:00"
+}

@@ -1,0 +1,35 @@
+{
+ "tipo": "medio",
+ "nombre": "video_presentacion",
+ "release": "Tlali_r04",
+ "version_esquema": "TL-1.1",
+ "data_kind": "documento",
+ "simple": "Video «Presentación del cartovisor Tlalli» (YouTube).",
+ "experto": "Incrustado desde https://www.youtube.com/watch?v=JTO0iVl-cbs; no se copia al repositorio.",
+ "implicacion": "",
+ "limites": "Necesita internet; al abrir el sitio como archivo YouTube puede bloquear el reproductor incrustado (error 153).",
+ "padres": [],
+ "fuente_traza": {
+  "insumos": [
+   {
+    "ruta": "https://www.youtube.com/watch?v=JTO0iVl-cbs",
+    "sha256": null
+   }
+  ],
+  "script": {
+   "ruta": "12_Tlali_sitio/build_r04.py",
+   "sha256": "713778200962b2b0398db2b33047fa657b83d3d95a545966f788e5be65f40293"
+  }
+ },
+ "salidas": [],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "fdo_id": "fdo-tl4-medio-video-presentacion-0b9131f0",
+ "pid": "urn:x-cartovisor:fdo:sha256:0b9131f099e2ab51e315c82ac2f3fef8c2e47e2229bf3b68de2e19519cb09c1c",
+ "huella": "0b9131f099e2ab51e315c82ac2f3fef8c2e47e2229bf3b68de2e19519cb09c1c",
+ "creado": "2026-12-01T16:51:44-06:00"
+}

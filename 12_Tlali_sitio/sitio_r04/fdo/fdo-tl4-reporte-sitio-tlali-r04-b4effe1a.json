@@ -1,0 +1,126 @@
+{
+ "tipo": "reporte",
+ "nombre": "sitio_tlali_r04",
+ "release": "Tlali_r04",
+ "version_esquema": "TL-1.1",
+ "data_kind": "mixed",
+ "simple": "Sitio Tlali_r04: recorrido del proceso en cuatro pasos, con mapa nativo de dos visores, hallazgos como artículos, catálogo de políticas, dos perfiles de lectura y menú de accesibilidad.",
+ "experto": "index.html autocontenido (2,868,955 caracteres); mapa de la corrida corridas/2026-11-30_mt_fe9d2df39f/; medios en sitio_r04/medios; FDO en sitio_r04/fdo.",
+ "implicacion": "",
+ "limites": "ui_verified=false: requiere revisión humana en navegador y móvil. Uso académico interno; la Política S usa datos simulados.",
+ "padres": [
+  "fdo-tl4-medio-podcast-mapas-confiables-39e16228",
+  "fdo-tl4-medio-video-presentacion-0b9131f0",
+  "fdo-tl4-reporte-hallazgos-articulos-f408d1c6",
+  "fdo-tl4-resultado-puntos-ilustrativos-robos-simulados-ea7ef471",
+  "fdo-tl-reporte-hallazgos-3ba25929"
+ ],
+ "fuente_traza": {
+  "insumos": [
+   {
+    "ruta": "12_Tlali_sitio/datos_r04/data_config.js",
+    "sha256": "b209421032c8f1ba728f21dd38b71a61ee23596830a08797fb8825a4937e30d9"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos_r04/data_politica_s.js",
+    "sha256": "2bf54f35de49de5962c441798ada73ee81e7a387c15b70c013e421efe1d851ef"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos_r04/data_ps_puntos.js",
+    "sha256": "b6fa4ab638de9e55b0522e58f35a36b3a06f649c83ec5a458cb1a19c21bbf248"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos_r04/data_hallazgos_r04.js",
+    "sha256": "e32aae109eb9c322d87219626d09ddf492b96f6583b812ea1b7e29642d3d108b"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos/data_ejemplos.js",
+    "sha256": "815cf62c9b3214a09c73ab021ef2210006e0d4cfd28bad7f5ef86c3816a1274b"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos/data_contactos.js",
+    "sha256": "61a1cb0ba6210a58e126682cc63e7e71ef7adba0e45058ca9974e01c0029d67e"
+   },
+   {
+    "ruta": "12_Tlali_sitio/datos_r04/data_fdo_r04.js",
+    "sha256": "4c924a631fbbf37ce6af8c056846ee6a385056e5f6f6be84aa2dc0b7756eb666"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente/estilo_base.css",
+    "sha256": "1db53b69698b6d7edae91cba3191fe88c559d35b1206bd81e07f44b2a12423ca"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente/estilo_resultados.css",
+    "sha256": "6980b11fd82591a38044c89031be52e83bc2d1feb79211f81ae6996f44efcbf3"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente/estilo_tlali.css",
+    "sha256": "403e297f2ca01023060984dc1034be482d92b5809e4b8d85964e3825d9c96f41"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente_r04/mapa_tlali.css",
+    "sha256": "43bdea93fa654cc464b73a1f52dea067805833aae30421e54b4a95d7029f2c97"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente_r04/estilo_r04.css",
+    "sha256": "ba1b12e5f5b51d78c823819a8c02bc757e5d424c5b5b1ff2a5ab354b769181bd"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente_r04/mapa_tlali.js",
+    "sha256": "64ec839e1ca5b2c4e51c982117f6d4258e2bb25c88d5117e1cbc69fe9d2e8c5e"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente_r04/graficas.js",
+    "sha256": "26354e83ff8a24001d578c3fda07a8ac31685e1ec674d45c1f3e5612b316763a"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente_r04/accesibilidad.js",
+    "sha256": "e324154442201645b627317b8890793eaba2f39c6cc1ef66ce12242d16f55475"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente_r04/tlali_r04.js",
+    "sha256": "4e22026e8ca50a428015a39db7566a0c87ecc9f42604c3bbff392dd6ec28c241"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente_r04/resultados_r04.js",
+    "sha256": "ec41145df62769c1204ab192efdfaeb7ec7c7c8dac7b85d2a24195ca247e3dfc"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente_r04/body_r04.html",
+    "sha256": "91c43f818b9790c240ff390f7bf6666585e011546efa769b8ade81b0aaa41b6e"
+   },
+   {
+    "ruta": "12_Tlali_sitio/sitio_config.json",
+    "sha256": "b189ac3b2ef51b0726b06ab9c05a09fe59e758a44edf3201858176c60b20feb9"
+   },
+   {
+    "ruta": "12_Tlali_sitio/fuente_r04/capas_textos.json",
+    "sha256": "b1221a47ed662f46f2256d576ab160135c1eb2f1b5f31ff1cf2fe8e352c11441"
+   },
+   {
+    "ruta": "12_Tlali_sitio/mapa/corridas/2026-11-30_mt_fe9d2df39f/contrato_mapa.js",
+    "sha256": "b438bf5bd76e56b5bd5694c27fa0a1e3955dc6dca67589dab5803e16fb443f95"
+   }
+  ],
+  "script": {
+   "ruta": "12_Tlali_sitio/build_r04.py",
+   "sha256": "713778200962b2b0398db2b33047fa657b83d3d95a545966f788e5be65f40293"
+  }
+ },
+ "salidas": [
+  {
+   "ruta": "12_Tlali_sitio/sitio_r04/index.html",
+   "sha256": "3b3288337fb0755260686931dee4b699b0e79ebf2b1ce6fd39a51a3ee430d80b"
+  }
+ ],
+ "acceptance": {
+  "technical": true,
+  "scientific_eligible": false,
+  "ui_verified": false,
+  "public_release_authorized": false
+ },
+ "fdo_id": "fdo-tl4-reporte-sitio-tlali-r04-b4effe1a",
+ "pid": "urn:x-cartovisor:fdo:sha256:b4effe1a709b6a9014f0329674c5bb8c2241c0c3131b0b665ed4c91a9d82b23c",
+ "huella": "b4effe1a709b6a9014f0329674c5bb8c2241c0c3131b0b665ed4c91a9d82b23c",
+ "creado": "2026-12-01T16:51:45-06:00"
+}
