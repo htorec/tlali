@@ -1,6 +1,6 @@
-# Tlali · Del dato a la decisión
+# Visor - Tlalli · Del dato a la decisión
 
-Sitio de demostración académica del proyecto Carto-Visor / Tlali (Bloque Integrador LTP, Tecnológico de Monterrey, 2026): capas de datos abiertos de la Ciudad de México, mapa con dos visores, hallazgos descriptivos y la evaluación de una política pública **con datos simulados**.
+Sitio de demostración académica del proyecto Carto-Visor / Visor - Tlalli (Bloque Integrador LTP, Tecnológico de Monterrey, 2026): capas de datos abiertos de la Ciudad de México, mapa con dos visores, hallazgos descriptivos y la evaluación de una política pública **con datos simulados**.
 
 - Sitio: https://htorec.github.io/tlali/
 - Este repositorio sólo contiene la versión publicada (generada). El código, los generadores y la documentación viven en el repositorio de trabajo del equipo (`repo-comun/12_Tlali_sitio`, ver `HANDOFF_Tlali_r04.md`).

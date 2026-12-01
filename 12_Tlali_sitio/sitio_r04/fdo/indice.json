@@ -1,9 +1,9 @@
 {
  "vigentes": [
-  "fdo-tl4-medio-podcast-mapas-confiables-e720c37e.json",
-  "fdo-tl4-medio-video-presentacion-3ffac675.json",
+  "fdo-tl4-medio-podcast-mapas-confiables-751ce703.json",
+  "fdo-tl4-medio-video-presentacion-0638bf74.json",
   "fdo-tl4-reporte-hallazgos-articulos-f408d1c6.json",
-  "fdo-tl4-reporte-sitio-tlali-r04-2db52fbf.json",
+  "fdo-tl4-reporte-sitio-tlali-r04-ea5adcbd.json",
   "fdo-tl4-resultado-puntos-ilustrativos-robos-simulados-ea7ef471.json"
  ],
  "padres_en_sitio_r03": [
@@ -12,10 +12,13 @@
  "obsoletos": [
   "fdo-tl4-medio-podcast-mapas-confiables-67fa234b.json",
   "fdo-tl4-medio-podcast-mapas-confiables-c7c03c77.json",
+  "fdo-tl4-medio-podcast-mapas-confiables-e720c37e.json",
+  "fdo-tl4-medio-video-presentacion-3ffac675.json",
   "fdo-tl4-medio-video-presentacion-6d045c14.json",
   "fdo-tl4-medio-video-presentacion-a8b21f32.json",
   "fdo-tl4-reporte-hallazgos-articulos-974d22eb.json",
   "fdo-tl4-reporte-sitio-tlali-r04-0e0a4788.json",
+  "fdo-tl4-reporte-sitio-tlali-r04-2db52fbf.json",
   "fdo-tl4-reporte-sitio-tlali-r04-644ba525.json",
   "fdo-tl4-reporte-sitio-tlali-r04-daede97d.json",
   "fdo-tl4-resultado-puntos-ilustrativos-robos-simulados-63d037f5.json"
